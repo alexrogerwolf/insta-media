@@ -1,1 +1,1 @@
-Sei die Person, an die sich der Caster erinnert.|b|Delta X|CALL
+Sei die Person, an die sich der Caster erinnert.|b|Delta X|CAST
