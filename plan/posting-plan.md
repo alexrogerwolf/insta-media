@@ -56,7 +56,10 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. Drehstart �
 ## Sondertage (normales Format entfällt)
 - Di 22.12.2026 – Karussell Weihnachtsfrage (statt Story-Reel)
 - Do 24.12.2026 – Bilder-Reel Frohe Weihnachten (statt Donnerstags-Format)
+- Mo 28.12.2026 – Karussell „2027 wird dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2026-12-28_kamera-jahr-start/)
 - Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag)
+- Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr/)
+- Di 12.01.2027 – Bilder-Reel „Januar-Start“ (statt Story-Reel, CTA: Call, posts/2027-01-12_januar-start-reel/)
 
 ## Samstags-Warteschlange (vorproduziert)
 | Datum | Post | Dateien |
