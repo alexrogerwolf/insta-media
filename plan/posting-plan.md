@@ -1,0 +1,78 @@
+# Posting-Plan @alexrogerwolf (Stand 15.12.2026, von Alexander freigegeben)
+
+Alle geplanten Aufgaben lesen diese Datei vor dem Posten:
+https://raw.githubusercontent.com/alexrogerwolf/insta-media/main/plan/posting-plan.md
+Bei Widerspruch zu älteren Vorlagen (Radar-Ablauf.md, Bilder-Reel-Ablauf.md, cta-rotation.md) gilt DIESE Datei.
+
+## Grundregel
+- Genau 1 Feed-Post pro Tag (Karussell oder Reel). Storys zählen nicht.
+- Steht ein Datum unten unter „Sondertage“, postet das normale Format an diesem Tag NICHT.
+
+## Wochenplan Feed
+| Tag | Format | Haupt-CTA |
+|---|---|---|
+| Mo | Social Media Radar (Karussell) | Folgen |
+| Di | Story-Reel von Alex | Call |
+| Mi | KI & Acting Radar (Karussell) | Masterclass |
+| Do | Rotation (siehe unten) | je Format |
+| Fr | Ergebnis-Freitag | Call |
+| Sa | Vorproduzierter Post aus der Warteschlange | Folgen |
+| So | Casting Radar | Masterclass |
+
+### Donnerstags-Rotation
+n = (Tage seit 2026-12-17) / 7, davon der Rest bei Teilung durch 3:
+- Rest 0 → Unaware-Karussell (Haupt-CTA Folgen)
+- Rest 1 → Veröffentlichungs-Radar (Haupt-CTA Masterclass)
+- Rest 2 → Drehstart-Radar (Haupt-CTA Folgen)
+Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. Drehstart · 07.01. Unaware · 14.01. Veröffentlichung · 21.01. Drehstart
+
+## Storys
+- Täglich 08:41 Motivations-Story
+- Täglich 19:03 „Neu im Feed“ (auch samstags)
+- Samstag 10:37 Frage-Story
+
+## Aufbau jedes Beitrags
+1. Hook: Neugier oder klare Meinung.
+2. Das WAS, nicht das WIE: Problem und Aha-Moment zeigen, Lösung nur andeuten („Wie das genau geht, zeig ich dir …“). Kein komplettes Wissen weggeben.
+3. Persönliche Erfahrung von Alex.
+4. Genau EIN Haupt-CTA, Formulierung jedes Mal anders:
+   - Call: „15 Min. gratis mit mir: Termin-Link in meiner Bio“
+   - Masterclass: „Kommentiere CAST, dann schick ich dir meine kostenlose Masterclass“
+   - Folgen: „Folg mir, wenn du mehr Jobs vor der Kamera willst“
+   CAST bleibt das einzige Kommentar-Stichwort.
+5. Mitmach-Zeile in jeder Caption (und kurz auf der letzten Folie/Tafel), jedes Mal anders formuliert: liken, teilen/an jemanden schicken, der das braucht, kommentieren, speichern.
+6. Ist ein Song drin: in der Caption genau eine Zeile „Songwriting: Alexander Roger Wolf“ (kein Songtitel, kein Gitarre/Gesang), in Storys/auf Tafeln klein dasselbe.
+7. Zielgruppen-Satz bleibt: „Ich mache Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit, mehr Jobs zu buchen.“
+
+## Sondertage (normales Format entfällt)
+- Di 22.12.2026 – Karussell Weihnachtsfrage (statt Story-Reel)
+- Do 24.12.2026 – Bilder-Reel Frohe Weihnachten (statt Donnerstags-Format)
+- Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag)
+
+## Samstags-Warteschlange (vorproduziert)
+| Datum | Post | Dateien |
+|---|---|---|
+| 19.12.2026 | Bilder-Reel Casting-Flaute | posts/2026-12-21_bilder-reel/ |
+| 26.12.2026 | Reel Gut zu Vögln | posts/2026-12-26_acting-gutzuvoegln/ |
+| 02.01.2027 | Bilder-Reel 2027 wird dein Kamera-Jahr | posts/2027-01-02_bilder-reel/ |
+| 09.01.2027 | Bilder-Reel Neues Jahr, neues Material | posts/2027-01-17_bilder-reel/ |
+| 16.01.2027 | GVL-Reel | posts/2026-12-16_gvl/ |
+| 23.01.2027 | Bilder-Reel Dein Casting-Ziel 2027 | posts/2027-01-23_bilder-reel/ |
+| 30.01.2027 | Reel Collide | posts/2026-12-17_showreel-collide/ |
+| 06.02.2027 | Karussell Sätze | posts/2026-12-19_saetze/ |
+| 13.02.2027 | Reel Erwartungen | posts/2026-12-20_acting-erwartungen/ |
+| 20.02.2027 | GVL-Karussell | posts/2026-12-18_gvl-karussell/ |
+| 27.02.2027 | Reel Hirschbiegel | posts/2026-12-28_showreel-hirschbiegel/ |
+| 06.03.2027 | Bilder-Reel Warum deine Agentur nicht anruft | posts/2026-12-27_bilder-reel/ |
+| 13.03.2027 | Reel George | posts/2026-12-25_showreel-george/ |
+| 20.03.2027 | Bilder-Reel Kein teures Showreel | posts/2026-12-30_bilder-reel/ |
+| 27.03.2027 | Reel BMW IAA | posts/2026-12-21_showreel-bmw-iaa/ |
+| 03.04.2027 | Bilder-Reel So läuft ein Coaching | posts/2027-01-08_bilder-reel/ |
+| 10.04.2027 | Reel Moderation Studio | posts/2027-01-07_acting-moderation-studio/ |
+| 17.04.2027 | Bilder-Reel Talent allein reicht nicht | posts/2027-01-20_bilder-reel/ |
+| 24.04.2027 | Reel Die vierte Macht | posts/2027-01-10_acting-vierte-macht/ |
+| 01.05.2027 | Bilder-Reel Dein erster Werbejob | posts/2027-02-01_bilder-reel/ |
+| 08.05.2027 | Bilder-Reel Keine Schauspielschule, trotzdem gebucht | posts/2027-02-10_bilder-reel/ |
+| 15.05.2027 | Bilder-Reel Coaching – für wen es passt | posts/2027-02-07_bilder-reel/ |
+
+Ohne eigene Aufgabe liegen noch: posts/2027-01-05, -01-11, -01-14, -01-26, -01-29, -02-04 _bilder-reel (können hinten angehängt werden).
