@@ -1,4 +1,4 @@
-# Posting-Plan @alexrogerwolf (Stand 15.12.2026, von Alexander freigegeben)
+# Posting-Plan @alexrogerwolf (Stand 15.12.2026 abends, von Alexander freigegeben; Verkaufs-Quote neu)
 
 Alle geplanten Aufgaben lesen diese Datei vor dem Posten:
 https://raw.githubusercontent.com/alexrogerwolf/insta-media/main/plan/posting-plan.md
@@ -7,22 +7,29 @@ Bei Widerspruch zu älteren Vorlagen (Radar-Ablauf.md, Bilder-Reel-Ablauf.md, ct
 ## Grundregel
 - Genau 1 Feed-Post pro Tag (Karussell oder Reel). Storys zählen nicht.
 - Steht ein Datum unten unter „Sondertage“, postet das normale Format an diesem Tag NICHT.
+- Wenig Werbung im Feed: siehe „Verkaufs-Quote“.
 
 ## Wochenplan Feed
 | Tag | Format | Haupt-CTA |
 |---|---|---|
 | Mo | Social Media Radar (Karussell) | Folgen |
-| Di | Story-Reel von Alex | Call |
-| Mi | KI & Acting Radar (Karussell) | Masterclass |
-| Do | Rotation (siehe unten) | je Format |
+| Di | Story-Reel von Alex | Folgen |
+| Mi | KI & Acting Radar (Karussell) | Folgen |
+| Do | Rotation (siehe unten) | Folgen |
 | Fr | Ergebnis-Freitag | Call |
 | Sa | Vorproduzierter Post aus der Warteschlange | Folgen |
 | So | Casting Radar | Masterclass |
 
+### Verkaufs-Quote (Alexander, 15.12.2026)
+- Nur noch ca. 1 von 5 Feed-Posts verkauft: Verkaufs-CTA (Call oder Masterclass/CAST) NUR freitags (Call), sonntags (Masterclass) und an Sondertagen, bei denen „CTA: Call“ oder „CTA: Masterclass“ steht.
+- Alle anderen Posts unterhalten oder geben Mehrwert: Haupt-CTA Folgen. Kein „Kommentiere CAST“, keine Call-Box, kein Calendly-Link, kein Hinweis auf Coaching, Preise oder GVL-Förderung, kein „Termin-Link in meiner Bio“.
+- Ziel dieser Posts sind Shares und Kommentare: die Mitmach-Zeile ist eine echte Frage oder „Schick das an jemanden, der …“.
+- Das gilt vor den CTA-Angaben in den einzelnen Aufgaben (z. B. „HAUPT-CTA heute: CALL“ am Dienstag oder „MASTERCLASS“ am Mittwoch/Veröffentlichungs-Radar): maßgeblich ist diese Tabelle.
+
 ### Donnerstags-Rotation
 n = (Tage seit 2026-12-17) / 7, davon der Rest bei Teilung durch 3:
 - Rest 0 → Unaware-Karussell (Haupt-CTA Folgen)
-- Rest 1 → Veröffentlichungs-Radar (Haupt-CTA Masterclass)
+- Rest 1 → Veröffentlichungs-Radar (Haupt-CTA Folgen)
 - Rest 2 → Drehstart-Radar (Haupt-CTA Folgen)
 Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. Drehstart · 07.01. Unaware · 14.01. Veröffentlichung · 21.01. Drehstart
 
@@ -42,7 +49,9 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. Drehstart �
    CAST bleibt das einzige Kommentar-Stichwort.
 5. Mitmach-Zeile in jeder Caption (und kurz auf der letzten Folie/Tafel), jedes Mal anders formuliert: liken, teilen/an jemanden schicken, der das braucht, kommentieren, speichern.
 6. Ist ein Song drin: in der Caption genau eine Zeile „Songwriting: Alexander Roger Wolf“ (kein Songtitel, kein Gitarre/Gesang), in Storys/auf Tafeln klein dasselbe.
-7. Zielgruppen-Satz bleibt: „Ich mache Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit, mehr Jobs zu buchen.“
+7. Zielgruppe immer nennen, aber kurz (Alexander, 15.12.2026; gilt vor dem langen Satz in Aufgaben, Leitfaden und Vorlagen):
+   - An Folgen-Tagen nur EINE kurze Zeile, z. B. „Für Best Ager, Werbegesichter, UGC-Creator, Models & Actors 🎬“ (Formulierung darf wechseln, alle fünf Gruppen nennen). Auf der letzten Folie/Tafel klein dasselbe. Nicht „Ich mache … fit, mehr Jobs zu buchen“.
+   - Nur an Verkaufs-Tagen (Call/Masterclass) der volle Satz: „Ich mache Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit, mehr Jobs zu buchen.“
 
 ## Sondertage (normales Format entfällt)
 - Di 22.12.2026 – Karussell Weihnachtsfrage (statt Story-Reel)
