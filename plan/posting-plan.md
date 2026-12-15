@@ -74,5 +74,11 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. Drehstart �
 | 01.05.2027 | Bilder-Reel Dein erster Werbejob | posts/2027-02-01_bilder-reel/ |
 | 08.05.2027 | Bilder-Reel Keine Schauspielschule, trotzdem gebucht | posts/2027-02-10_bilder-reel/ |
 | 15.05.2027 | Bilder-Reel Coaching – für wen es passt | posts/2027-02-07_bilder-reel/ |
+| 22.05.2027 | Bilder-Reel Casting morgen? 24 Stunden | posts/2027-01-05_bilder-reel/ |
+| 29.05.2027 | Bilder-Reel Self-Tape-Setup muss nicht teuer sein | posts/2027-01-11_bilder-reel/ |
+| 05.06.2027 | Bilder-Reel 3 Fehler im E-Casting | posts/2027-01-14_bilder-reel/ |
+| 12.06.2027 | Bilder-Reel Self-Tape in 10 Minuten | posts/2027-01-26_bilder-reel/ |
+| 19.06.2027 | Bilder-Reel Subtext – zwei Takes | posts/2027-01-29_bilder-reel/ |
+| 26.06.2027 | Bilder-Reel Präsenz-Übung 30 Sekunden | posts/2027-02-04_bilder-reel/ |
 
-Ohne eigene Aufgabe liegen noch: posts/2027-01-05, -01-11, -01-14, -01-26, -01-29, -02-04 _bilder-reel (können hinten angehängt werden).
+Danach ist die Warteschlange leer – neue fertige Posts hinten anhängen.
