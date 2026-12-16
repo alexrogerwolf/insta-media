@@ -44,7 +44,10 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. Drehstart �
 ## Aufbau jedes Beitrags
 1. Hook: Neugier oder klare Meinung.
 2. Das WAS, nicht das WIE (verschärft, Alexander 16.12.2026): Problem und Aha-Moment zeigen, Lösung nur andeuten („Wie das genau geht, zeig ich dir …“).
-   - Höchstens EIN Tipp pro Beitrag, lieber gar keiner. Keine Listen mit Schritten, keine Anleitungen, keine Übungen zum Nachmachen, kein „So geht's“, keine „3 Schritte“/„5 Tipps“.
+   - Die meisten Beiträge geben KEINEN Tipp: nur Problem, Fehler, Aha-Moment, persönliche Geschichte oder klare Meinung.
+   - Ungefähr jeder dritte Beitrag bekommt genau EINEN kurzen Tipp (Alexander, 16.12.2026: „ok perfekt“). Nie mehr als einer. Keine Listen mit Schritten, keine Anleitungen, keine Übungen zum Nachmachen, kein „So geht's“, keine „3 Schritte“/„5 Tipps“.
+   - Vor dem Bauen in /channel_private/feed-posting-log.md bzw. radar-posting-log.md schauen: Hatten die letzten zwei Feed-Posts schon einen Tipp, dann heute keinen.
+   - Radar-Formate (Casting, KI & Acting, Social Media, Drehstart, Veröffentlichungen) liefern Infos/News, aber keine Anleitung dazu.
    - Ein erlaubter Tipp ist ein Satz und macht Lust auf mehr, er löst das Problem nicht komplett.
    - Stattdessen: Fehler benennen, Ergebnis/Vorher-nachher zeigen, Geschichte von Alex oder Klienten, klare Meinung. Das WIE gibt es nur im Coaching.
    - Steht in einer Aufgabe, Vorlage oder vorproduzierten Caption mehr als ein Tipp: vor dem Posten auf einen Tipp kürzen.
