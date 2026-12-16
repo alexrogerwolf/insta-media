@@ -43,7 +43,11 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. Drehstart �
 
 ## Aufbau jedes Beitrags
 1. Hook: Neugier oder klare Meinung.
-2. Das WAS, nicht das WIE: Problem und Aha-Moment zeigen, Lösung nur andeuten („Wie das genau geht, zeig ich dir …“). Kein komplettes Wissen weggeben.
+2. Das WAS, nicht das WIE (verschärft, Alexander 16.12.2026): Problem und Aha-Moment zeigen, Lösung nur andeuten („Wie das genau geht, zeig ich dir …“).
+   - Höchstens EIN Tipp pro Beitrag, lieber gar keiner. Keine Listen mit Schritten, keine Anleitungen, keine Übungen zum Nachmachen, kein „So geht's“, keine „3 Schritte“/„5 Tipps“.
+   - Ein erlaubter Tipp ist ein Satz und macht Lust auf mehr, er löst das Problem nicht komplett.
+   - Stattdessen: Fehler benennen, Ergebnis/Vorher-nachher zeigen, Geschichte von Alex oder Klienten, klare Meinung. Das WIE gibt es nur im Coaching.
+   - Steht in einer Aufgabe, Vorlage oder vorproduzierten Caption mehr als ein Tipp: vor dem Posten auf einen Tipp kürzen.
 3. Persönliche Erfahrung von Alex.
 4. Genau EIN Haupt-CTA, Formulierung jedes Mal anders:
    - Call: „15 Min. gratis mit mir: Termin-Link in meiner Bio“
