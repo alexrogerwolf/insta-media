@@ -6,8 +6,8 @@ und erst danach zeitversetzt als normaler Post laut posting-plan.md.
 - Test-Reel = Windsor create_video_post mit trial_params {"graduation_strategy": "MANUAL"}
   (MANUAL, damit Instagram es NICHT selbst an Follower ausspielt – der normale Post kommt ja später).
 - Zeitpunkt: 13:47 (Europe/Berlin), meist am Mittwoch vor dem normalen Samstags-Post.
-- Dateien und Caption: Medien am Commit 35bd44c (inhaltsgleich mit den Commits der normalen Posts):
-  https://raw.githubusercontent.com/alexrogerwolf/insta-media/35bd44c/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
+- Dateien und Caption: Medien am Commit 8326050 (seit 16.12.2026: umgebaute Warteschlangen-Reels mit weniger Wissen):
+  https://raw.githubusercontent.com/alexrogerwolf/insta-media/8326050/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
 - Zählt NICHT als Feed-Post (Follower sehen es nicht), die Regel „1 Feed-Post pro Tag“ bleibt unberührt.
 - Log: /channel_private/test-reel-log.md
 
