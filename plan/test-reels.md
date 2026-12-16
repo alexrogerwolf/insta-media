@@ -1,19 +1,19 @@
 # Test-Reels (Trial Reels) @alexrogerwolf
 
-Alexander, 16.12.2026: Jedes vorproduzierte Reel läuft zuerst als Test-Reel (nur für Nicht-Follower),
-und erst danach zeitversetzt als normaler Post laut posting-plan.md.
+Alexander, 16.12.2026 (abends geändert): Jedes vorproduzierte Reel geht zuerst als Test-Reel online (nur Nicht-Follower).
+Nach drei Tagen schaltet Alexander es SELBST in der Instagram-App für seine Follower frei. Es gibt KEINEN zweiten normalen Upload mehr;
+die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet (Ausnahme Casting-Flaute 19.12., siehe Tabelle).
 
-- Test-Reel = Windsor create_video_post mit trial_params {"graduation_strategy": "MANUAL"}
-  (MANUAL, damit Instagram es NICHT selbst an Follower ausspielt – der normale Post kommt ja später).
-- Zeitpunkt: 13:47 (Europe/Berlin), meist am Mittwoch vor dem normalen Samstags-Post.
-- Dateien und Caption: Medien am Commit 8326050 (seit 16.12.2026: umgebaute Warteschlangen-Reels mit weniger Wissen):
+- Test-Reel = Windsor create_video_post mit trial_params {"graduation_strategy": "MANUAL"}.
+- Aufgabe: täglich 12:23 (Europe/Berlin) postet fällige Test-Reels und schickt am Freischalt-Tag eine Erinnerung.
+- Dateien und Caption: Medien am Commit 8326050 (umgebaute Warteschlangen-Reels mit weniger Wissen):
   https://raw.githubusercontent.com/alexrogerwolf/insta-media/8326050/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
-- Zählt NICHT als Feed-Post (Follower sehen es nicht), die Regel „1 Feed-Post pro Tag“ bleibt unberührt.
+- Das Test-Reel zählt NICHT als Feed-Post; erst das Freischalten macht es für Follower sichtbar.
 - Log: /channel_private/test-reel-log.md
 
-| Test-Reel am | Normaler Post am | Reel | Ordner |
+| Test-Reel am | Freischalten am | Reel | Ordner |
 |---|---|---|---|
-| 16.12.2026 | 19.12.2026 | Bilder-Reel Casting-Flaute | 2026-12-21_bilder-reel |
+| 16.12.2026 | NICHT freischalten (alte Version; die neue Version postet am 19.12.2026 normal) | Bilder-Reel Casting-Flaute | 2026-12-21_bilder-reel |
 | 21.12.2026 | 24.12.2026 | Bilder-Reel Frohe Weihnachten | 2026-12-24_bilder-reel |
 | 23.12.2026 | 26.12.2026 | Reel Gut zu Vögln | 2026-12-26_acting-gutzuvoegln |
 | 29.12.2026 | 01.01.2027 | Reel Rollen-Mix | 2027-01-01_acting-rollenmix |
@@ -43,4 +43,4 @@ und erst danach zeitversetzt als normaler Post laut posting-plan.md.
 | 16.06.2027 | 19.06.2027 | Bilder-Reel Subtext – zwei Takes | 2027-01-29_bilder-reel |
 | 23.06.2027 | 26.06.2027 | Bilder-Reel Präsenz-Übung 30 Sekunden | 2027-02-04_bilder-reel |
 
-Neue Reels, die hinten an die Samstags-Warteschlange kommen: hier eine Zeile anhängen (Test-Reel 3 Tage vorher, Mittwoch).
+Neue Reels für die Samstags-Warteschlange: hier eine Zeile anhängen (Test-Reel 3 Tage vorher, meist Mittwoch, Freischalten am Posttag) statt einer eigenen Posting-Aufgabe.
