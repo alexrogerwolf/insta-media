@@ -33,6 +33,9 @@ n = (Tage seit 2026-12-17) / 7, davon der Rest bei Teilung durch 3:
 - Rest 2 → Drehstart-Radar (Haupt-CTA Folgen)
 Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. Drehstart · 07.01. Unaware · 14.01. Veröffentlichung · 21.01. Drehstart
 
+## Test-Reels (Alexander, 16.12.2026)
+- Jedes vorproduzierte Reel läuft vorher als Test-Reel (nur Nicht-Follower), 13:47, meist mittwochs, 3 Tage vor dem normalen Post. Liste und Regeln: plan/test-reels.md. Test-Reels zählen nicht als Feed-Post.
+
 ## Storys
 - Täglich 08:41 Motivations-Story
 - Täglich 19:03 „Neu im Feed“ (auch samstags)

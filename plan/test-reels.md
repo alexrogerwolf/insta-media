@@ -1,0 +1,46 @@
+# Test-Reels (Trial Reels) @alexrogerwolf
+
+Alexander, 16.12.2026: Jedes vorproduzierte Reel läuft zuerst als Test-Reel (nur für Nicht-Follower),
+und erst danach zeitversetzt als normaler Post laut posting-plan.md.
+
+- Test-Reel = Windsor create_video_post mit trial_params {"graduation_strategy": "MANUAL"}
+  (MANUAL, damit Instagram es NICHT selbst an Follower ausspielt – der normale Post kommt ja später).
+- Zeitpunkt: 13:47 (Europe/Berlin), meist am Mittwoch vor dem normalen Samstags-Post.
+- Dateien und Caption: Medien am Commit 35bd44c (inhaltsgleich mit den Commits der normalen Posts):
+  https://raw.githubusercontent.com/alexrogerwolf/insta-media/35bd44c/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
+- Zählt NICHT als Feed-Post (Follower sehen es nicht), die Regel „1 Feed-Post pro Tag“ bleibt unberührt.
+- Log: /channel_private/test-reel-log.md
+
+| Test-Reel am | Normaler Post am | Reel | Ordner |
+|---|---|---|---|
+| 16.12.2026 | 19.12.2026 | Bilder-Reel Casting-Flaute | 2026-12-21_bilder-reel |
+| 21.12.2026 | 24.12.2026 | Bilder-Reel Frohe Weihnachten | 2026-12-24_bilder-reel |
+| 23.12.2026 | 26.12.2026 | Reel Gut zu Vögln | 2026-12-26_acting-gutzuvoegln |
+| 29.12.2026 | 01.01.2027 | Reel Rollen-Mix | 2027-01-01_acting-rollenmix |
+| 30.12.2026 | 02.01.2027 | Bilder-Reel 2027 wird dein Kamera-Jahr | 2027-01-02_bilder-reel |
+| 06.01.2027 | 09.01.2027 | Bilder-Reel Neues Jahr, neues Material | 2027-01-17_bilder-reel |
+| 09.01.2027 | 12.01.2027 | Bilder-Reel Januar-Start | 2027-01-12_januar-start-reel |
+| 13.01.2027 | 16.01.2027 | GVL-Reel | 2026-12-16_gvl |
+| 20.01.2027 | 23.01.2027 | Bilder-Reel Dein Casting-Ziel 2027 | 2027-01-23_bilder-reel |
+| 27.01.2027 | 30.01.2027 | Reel Collide | 2026-12-17_showreel-collide |
+| 10.02.2027 | 13.02.2027 | Reel Erwartungen | 2026-12-20_acting-erwartungen |
+| 24.02.2027 | 27.02.2027 | Reel Hirschbiegel | 2026-12-28_showreel-hirschbiegel |
+| 03.03.2027 | 06.03.2027 | Bilder-Reel Warum deine Agentur nicht anruft | 2026-12-27_bilder-reel |
+| 10.03.2027 | 13.03.2027 | Reel George | 2026-12-25_showreel-george |
+| 17.03.2027 | 20.03.2027 | Bilder-Reel Kein teures Showreel | 2026-12-30_bilder-reel |
+| 24.03.2027 | 27.03.2027 | Reel BMW IAA | 2026-12-21_showreel-bmw-iaa |
+| 31.03.2027 | 03.04.2027 | Bilder-Reel So läuft ein Coaching | 2027-01-08_bilder-reel |
+| 07.04.2027 | 10.04.2027 | Reel Moderation Studio | 2027-01-07_acting-moderation-studio |
+| 14.04.2027 | 17.04.2027 | Bilder-Reel Talent allein reicht nicht | 2027-01-20_bilder-reel |
+| 21.04.2027 | 24.04.2027 | Reel Die vierte Macht | 2027-01-10_acting-vierte-macht |
+| 28.04.2027 | 01.05.2027 | Bilder-Reel Dein erster Werbejob | 2027-02-01_bilder-reel |
+| 05.05.2027 | 08.05.2027 | Bilder-Reel Keine Schauspielschule, trotzdem gebucht | 2027-02-10_bilder-reel |
+| 12.05.2027 | 15.05.2027 | Bilder-Reel Coaching – für wen es passt | 2027-02-07_bilder-reel |
+| 19.05.2027 | 22.05.2027 | Bilder-Reel Casting morgen? 24 Stunden | 2027-01-05_bilder-reel |
+| 26.05.2027 | 29.05.2027 | Bilder-Reel Self-Tape-Setup muss nicht teuer sein | 2027-01-11_bilder-reel |
+| 02.06.2027 | 05.06.2027 | Bilder-Reel 3 Fehler im E-Casting | 2027-01-14_bilder-reel |
+| 09.06.2027 | 12.06.2027 | Bilder-Reel Self-Tape in 10 Minuten | 2027-01-26_bilder-reel |
+| 16.06.2027 | 19.06.2027 | Bilder-Reel Subtext – zwei Takes | 2027-01-29_bilder-reel |
+| 23.06.2027 | 26.06.2027 | Bilder-Reel Präsenz-Übung 30 Sekunden | 2027-02-04_bilder-reel |
+
+Neue Reels, die hinten an die Samstags-Warteschlange kommen: hier eine Zeile anhängen (Test-Reel 3 Tage vorher, Mittwoch).
