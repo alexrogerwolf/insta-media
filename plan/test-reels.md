@@ -6,8 +6,8 @@ die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet
 
 - Test-Reel = Windsor create_video_post mit trial_params {"graduation_strategy": "MANUAL"}.
 - Aufgabe: täglich 12:23 (Europe/Berlin) postet fällige Test-Reels und schickt am Freischalt-Tag eine Erinnerung.
-- Dateien und Caption: Medien am Commit 8326050 (umgebaute Warteschlangen-Reels mit weniger Wissen):
-  https://raw.githubusercontent.com/alexrogerwolf/insta-media/8326050/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
+- Dateien und Caption: Medien am Commit 836c3b4 (= Stand 8326050 mit den umgebauten Warteschlangen-Reels, plus Story-Reel Profi im Business vom 17.12.2026):
+  https://raw.githubusercontent.com/alexrogerwolf/insta-media/836c3b4/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
 - Das Test-Reel zählt NICHT als Feed-Post; erst das Freischalten macht es für Follower sichtbar.
 - Log: /channel_private/test-reel-log.md
 
@@ -16,6 +16,7 @@ die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet
 | 16.12.2026 | NICHT freischalten (alte Version; die neue Version postet am 19.12.2026 normal) | Bilder-Reel Casting-Flaute | 2026-12-21_bilder-reel |
 | 21.12.2026 | 24.12.2026 | Bilder-Reel Frohe Weihnachten | 2026-12-24_bilder-reel |
 | 23.12.2026 | 26.12.2026 | Reel Gut zu Vögln | 2026-12-26_acting-gutzuvoegln |
+| 26.12.2026 | 29.12.2026 | Story-Reel Profi im Business | 2026-12-29_story-reel-profi |
 | 29.12.2026 | 01.01.2027 | Reel Rollen-Mix | 2027-01-01_acting-rollenmix |
 | 30.12.2026 | 02.01.2027 | Bilder-Reel 2027 wird dein Kamera-Jahr | 2027-01-02_bilder-reel |
 | 06.01.2027 | 09.01.2027 | Bilder-Reel Neues Jahr, neues Material | 2027-01-17_bilder-reel |
