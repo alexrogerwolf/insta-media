@@ -20,6 +20,14 @@ Alex ist nicht nur Casting-Coach. Er macht Best Ager, Werbegesichter, UGC-Creato
 
 Zielgruppen-Wechsel: Jeder Beitrag spricht im Hook oder in der Geschichte EINE der fünf Gruppen konkret an (z. B. „Du bist über 50 und willst in die Werbung?“, „Du drehst UGC, aber Marken melden sich nicht?“, „Models: Warum Fotos allein nicht mehr reichen“). Gruppen gleichmäßig abwechseln. Die Zielgruppen-Zeile am Ende nennt trotzdem alle fünf.
 
+Kernbotschaft Social Media (Alexander, 19.12.2026): „Ich muss da sein“ ist nicht dasselbe wie „es bringt am Ende was“. Nur da sein rutscht schnell ab in etwas, das jeder hat. Was Jobs bringt, sind eigene Formate, die den Menschen und seinen Account abheben und besonders machen. Diese Botschaft in Bereich 3 und 5 immer wieder erzählen (Problem und Aha zeigen, das WIE nur im Coaching).
+
+Dasselbe gilt für Alex' eigene Beiträge (Pflicht ab 19.12.2026):
+- Kein Beitrag, den jeder Coach so posten könnte. Vor dem Bauen fragen: Könnte das genauso bei einem anderen Account stehen? Wenn ja, umbauen.
+- Jeder Beitrag braucht mindestens ein Merkmal, das nur Alex hat: eigene Geschichte vom Set, eigenes Showreel-/Moderations-Material, eigene Songs, eigene klare Meinung, echte Klienten-Ergebnisse oder ein wiederkehrendes eigenes Format mit festem Namen und Look.
+- Keine austauschbaren Stock-Sprüche, keine generischen Motivations-Zitate, keine Trend-Vorlagen ohne eigenen Dreh.
+- Lieber eigene Serien mit Wiedererkennung (wie die Radar-Formate, „Quereinsteiger vor der Kamera“, Ergebnis-Freitag) als Einzelposts nach Schema F.
+
 So fließt das in den Content ein:
 - Themen über die sechs Bereiche streuen. Nicht mehr als zwei Feed-Posts hintereinander nur zum Thema Casting; vor dem Bauen im feed-posting-log/radar-posting-log schauen, welche Bereiche zuletzt dran waren.
 - Pro Woche mindestens ein Feed-Post zu Bereich 2, 3 oder 4 (Material, Social Media, Webseite). Social Media Radar (Mo) und Ergebnis-Freitag (Fr) passen besonders: z. B. Vorher-nachher eines Profils, einer Bio, einer Webseite oder eines Showreels (nur mit Einverständnis, sonst anonymisiert oder Alex' eigenes Material).
