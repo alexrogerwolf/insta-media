@@ -10,13 +10,15 @@ Bei Widerspruch zu älteren Vorlagen (Radar-Ablauf.md, Bilder-Reel-Ablauf.md, ct
 - Wenig Werbung im Feed: siehe „Verkaufs-Quote“.
 
 ## Positionierung: der komplette Auftritt (Alexander, 19.12.2026)
-Alex ist nicht nur Casting-Coach. Er macht Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit für ihren KOMPLETTEN Auftritt und hilft ihnen, ihre Karriere selbst in die Hand zu nehmen. Die sechs Bereiche:
-1. Wirkung vor der Kamera (Präsenz, Ausdruck, Stimme, Casting/E-Casting/Self-Tape)
-2. Casting-Material (Fotos, Showreel, Sedcard, Vita, Self-Tape-Look)
-3. Social Media mit Analyse (Profil, Bio, Feed-Wirkung, was Caster und Kunden dort sehen)
-4. Eigene Webseite optimieren (erster Eindruck, Material, Kontakt)
-5. Kreative Anregungen, mehr selbst zu machen (eigene Clips, Ideen, Selbstvermarktung)
-6. Karriere selbst in die Hand nehmen (nicht auf Agentur oder Zufall warten)
+Alex ist nicht nur Casting-Coach. Er macht Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit für ihren KOMPLETTEN Auftritt und hilft ihnen, ihre Karriere selbst in die Hand zu nehmen. Die sechs Bereiche, immer aus Sicht der Zielgruppe erzählen:
+1. Wirkung vor der Kamera: Best Ager wirken souverän statt „zu alt“, Werbegesichter natürlich statt gestellt, UGC-Creator echt und nahbar in die Handykamera, Models lebendig im Bewegtbild (nicht nur Foto), Actors präsent im Casting/E-Casting/Self-Tape.
+2. Casting-Material: aktuelle Fotos, die zum echten Alter und Typ passen (Best Ager!), Sedcard und Setkarte (Models, Werbegesichter), Showreel ohne teure Produktion (Actors, Quereinsteiger), UGC-Portfolio mit Beispielclips (UGC-Creator).
+3. Social Media mit Analyse: Instagram als zweite Sedcard. Was Caster, Marken und Agenturen in Profil, Bio und Feed sehen; bei UGC-Creatorn entscheidet das Profil direkt über Marken-Deals.
+4. Webseite: erster Eindruck in 5 Sekunden, Material und Kontakt sofort findbar; für Best Ager und Quereinsteiger oft der Profi-Nachweis.
+5. Kreative Anregungen, mehr selbst zu machen: eigene Clips, Mini-Spots, Self-Tapes oder UGC-Probeclips selbst drehen statt auf Aufträge zu warten.
+6. Karriere selbst in die Hand nehmen: Best Ager und Quereinsteiger fangen nicht „zu spät“ an; nicht auf Agentur oder Zufall warten, sichtbar werden.
+
+Zielgruppen-Wechsel: Jeder Beitrag spricht im Hook oder in der Geschichte EINE der fünf Gruppen konkret an (z. B. „Du bist über 50 und willst in die Werbung?“, „Du drehst UGC, aber Marken melden sich nicht?“, „Models: Warum Fotos allein nicht mehr reichen“). Gruppen abwechseln, Best Ager und Werbegesichter am häufigsten (Kernzielgruppe). Die Zielgruppen-Zeile am Ende nennt trotzdem alle fünf.
 
 So fließt das in den Content ein:
 - Themen über die sechs Bereiche streuen. Nicht mehr als zwei Feed-Posts hintereinander nur zum Thema Casting; vor dem Bauen im feed-posting-log/radar-posting-log schauen, welche Bereiche zuletzt dran waren.
