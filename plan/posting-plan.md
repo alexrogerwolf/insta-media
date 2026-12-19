@@ -18,7 +18,7 @@ Alex ist nicht nur Casting-Coach. Er macht Best Ager, Werbegesichter, UGC-Creato
 5. Kreative Anregungen, mehr selbst zu machen: eigene Clips, Mini-Spots, Self-Tapes oder UGC-Probeclips selbst drehen statt auf Aufträge zu warten.
 6. Karriere selbst in die Hand nehmen: Best Ager und Quereinsteiger fangen nicht „zu spät“ an; nicht auf Agentur oder Zufall warten, sichtbar werden.
 
-Zielgruppen-Wechsel: Jeder Beitrag spricht im Hook oder in der Geschichte EINE der fünf Gruppen konkret an (z. B. „Du bist über 50 und willst in die Werbung?“, „Du drehst UGC, aber Marken melden sich nicht?“, „Models: Warum Fotos allein nicht mehr reichen“). Gruppen abwechseln, Best Ager und Werbegesichter am häufigsten (Kernzielgruppe). Die Zielgruppen-Zeile am Ende nennt trotzdem alle fünf.
+Zielgruppen-Wechsel: Jeder Beitrag spricht im Hook oder in der Geschichte EINE der fünf Gruppen konkret an (z. B. „Du bist über 50 und willst in die Werbung?“, „Du drehst UGC, aber Marken melden sich nicht?“, „Models: Warum Fotos allein nicht mehr reichen“). Gruppen gleichmäßig abwechseln. Die Zielgruppen-Zeile am Ende nennt trotzdem alle fünf.
 
 So fließt das in den Content ein:
 - Themen über die sechs Bereiche streuen. Nicht mehr als zwei Feed-Posts hintereinander nur zum Thema Casting; vor dem Bauen im feed-posting-log/radar-posting-log schauen, welche Bereiche zuletzt dran waren.
