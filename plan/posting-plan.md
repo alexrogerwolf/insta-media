@@ -1,4 +1,4 @@
-# Posting-Plan @alexrogerwolf (Stand 15.12.2026 abends, von Alexander freigegeben; Verkaufs-Quote neu)
+# Posting-Plan @alexrogerwolf (Stand 19.12.2026; Positionierung „Komplett-Auftritt“ neu)
 
 Alle geplanten Aufgaben lesen diese Datei vor dem Posten:
 https://raw.githubusercontent.com/alexrogerwolf/insta-media/main/plan/posting-plan.md
@@ -8,6 +8,23 @@ Bei Widerspruch zu älteren Vorlagen (Radar-Ablauf.md, Bilder-Reel-Ablauf.md, ct
 - Genau 1 Feed-Post pro Tag (Karussell oder Reel). Storys zählen nicht.
 - Steht ein Datum unten unter „Sondertage“, postet das normale Format an diesem Tag NICHT.
 - Wenig Werbung im Feed: siehe „Verkaufs-Quote“.
+
+## Positionierung: der komplette Auftritt (Alexander, 19.12.2026)
+Alex ist nicht nur Casting-Coach. Er macht Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit für ihren KOMPLETTEN Auftritt und hilft ihnen, ihre Karriere selbst in die Hand zu nehmen. Die sechs Bereiche:
+1. Wirkung vor der Kamera (Präsenz, Ausdruck, Stimme, Casting/E-Casting/Self-Tape)
+2. Casting-Material (Fotos, Showreel, Sedcard, Vita, Self-Tape-Look)
+3. Social Media mit Analyse (Profil, Bio, Feed-Wirkung, was Caster und Kunden dort sehen)
+4. Eigene Webseite optimieren (erster Eindruck, Material, Kontakt)
+5. Kreative Anregungen, mehr selbst zu machen (eigene Clips, Ideen, Selbstvermarktung)
+6. Karriere selbst in die Hand nehmen (nicht auf Agentur oder Zufall warten)
+
+So fließt das in den Content ein:
+- Themen über die sechs Bereiche streuen. Nicht mehr als zwei Feed-Posts hintereinander nur zum Thema Casting; vor dem Bauen im feed-posting-log/radar-posting-log schauen, welche Bereiche zuletzt dran waren.
+- Pro Woche mindestens ein Feed-Post zu Bereich 2, 3 oder 4 (Material, Social Media, Webseite). Social Media Radar (Mo) und Ergebnis-Freitag (Fr) passen besonders: z. B. Vorher-nachher eines Profils, einer Bio, einer Webseite oder eines Showreels (nur mit Einverständnis, sonst anonymisiert oder Alex' eigenes Material).
+- Kreative Anregungen sind Impulse und Ideen („Was wäre, wenn du dein eigenes Material drehst?“), KEINE Anleitung. Sie zählen als der eine erlaubte Tipp (siehe „Aufbau“ Punkt 2). Das WIE bleibt im Coaching.
+- Leitgedanke in Hooks und Geschichten: Caster, Kunden und Agenturen sehen nicht nur dein Casting, sie sehen deinen ganzen Auftritt (Instagram, Webseite, Fotos, Showreel). Die Lücke zwischen Talent und Auftritt kostet Jobs.
+- Verkaufs-Tage: Das Coaching wird als Rundum-Paket beschrieben (Kamera-Wirkung, Casting-Material, Social-Media-Analyse, Webseite), nicht nur als Casting-Training.
+- Vorproduzierte Posts (Warteschlange, Sondertage) werden nicht neu gebaut. Nur die Zielgruppen-Zeile bzw. der Zielgruppen-Satz in der Caption wird beim Posten nach Punkt 7 unten angepasst.
 
 ## Wochenplan Feed
 | Tag | Format | Haupt-CTA |
@@ -60,8 +77,8 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. Drehstart �
 5. Mitmach-Zeile in jeder Caption (und kurz auf der letzten Folie/Tafel), jedes Mal anders formuliert: liken, teilen/an jemanden schicken, der das braucht, kommentieren, speichern.
 6. Ist ein Song drin: in der Caption genau eine Zeile „Songwriting: Alexander Roger Wolf“ (kein Songtitel, kein Gitarre/Gesang), in Storys/auf Tafeln klein dasselbe.
 7. Zielgruppe immer nennen, aber kurz (Alexander, 15.12.2026; gilt vor dem langen Satz in Aufgaben, Leitfaden und Vorlagen):
-   - An Folgen-Tagen nur EINE kurze Zeile, z. B. „Für Best Ager, Werbegesichter, UGC-Creator, Models & Actors 🎬“ (Formulierung darf wechseln, alle fünf Gruppen nennen). Auf der letzten Folie/Tafel klein dasselbe. Nicht „Ich mache … fit, mehr Jobs zu buchen“.
-   - Nur an Verkaufs-Tagen (Call/Masterclass) der volle Satz: „Ich mache Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit, mehr Jobs zu buchen.“
+   - An Folgen-Tagen nur EINE kurze Zeile, z. B. „Für Best Ager, Werbegesichter, UGC-Creator, Models & Actors 🎬“ oder „Für Best Ager, Werbegesichter, UGC-Creator, Models & Actors: dein ganzer Auftritt, nicht nur das Casting 🎬“ (Formulierung darf wechseln, alle fünf Gruppen nennen; etwa jedes zweite Mal den Komplett-Auftritt andeuten). Auf der letzten Folie/Tafel klein dasselbe. Nicht „Ich mache … fit, mehr Jobs zu buchen“.
+   - Nur an Verkaufs-Tagen (Call/Masterclass) der volle Satz (Stand 19.12.2026): „Ich mache Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit für ihren kompletten Auftritt: vor der Kamera, im Casting-Material, auf Social Media und auf der eigenen Webseite. Damit du mehr Jobs buchst und deine Karriere selbst in die Hand nimmst.“
 
 ## Sondertage (normales Format entfällt)
 - Di 22.12.2026 – Karussell Weihnachtsfrage (statt Story-Reel)
