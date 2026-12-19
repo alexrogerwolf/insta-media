@@ -36,6 +36,19 @@ So fließt das in den Content ein:
 - Verkaufs-Tage: Das Coaching wird als Rundum-Paket beschrieben (Kamera-Wirkung, Casting-Material, Social-Media-Analyse, Webseite), nicht nur als Casting-Training.
 - Vorproduzierte Posts (Warteschlange, Sondertage) werden nicht neu gebaut. Nur die Zielgruppen-Zeile bzw. der Zielgruppen-Satz in der Caption wird beim Posten nach Punkt 7 unten angepasst.
 
+## Alex' Stimme: so schreiben, wie er redet (Alexander, 19.12.2026: „klingt immer noch KI“)
+Gilt für ALLE Texte (Folien, Tafeln, Captions, Storys) und vor jeder Vorlage. Quelle: seine gesprochenen Reels (Augenringe/Zucker, Wetten dass, Profi im Business).
+- Gesprochenes Deutsch, wie zu Freunden. In Folien und Captions oft „ihr/euch“ wie in seinen Videos („Wie sieht das bei euch aus?“, „Folgt mir gerne“), „du“ nur, wo es sich wie ein Gespräch unter vier Augen anfühlt.
+- Seine Wörter: ja, mal, halt, einfach, tatsächlich, jedenfalls, ehrlich, ganz ehrlich, finde ich, keine Frage. Seine Ausrufe sparsam: „Alter Schwede!“, „Hut ab“, „richtig geil“, „Vollkatastrophe“, „Quatsch“.
+- Selbstironie über sich: „ich bin ja ein bisschen älter“, „ich bin kein Arzt“, „ich hätte fast genau den Fehler gemacht“. Er gibt zu, was er nicht weiß, und sagt „finde ich“ bei Meinungen.
+- Einstieg mit einem echten Moment: „Ich wünschte wirklich, das hätte ich früher gewusst“, „Wer von euch hat gestern … gesehen?“. Konkrete Alltagsdetails (Arzt gefragt, Steuerberater vom Sport, Mediathek).
+- Sätze dürfen holpern und lang sein, mit „und dann“, „also“, „jedenfalls“. Nicht glattpoliert.
+- Schluss: echte Frage an die Leute + „Folgt mir gerne …“.
+VERBOTEN (klingt nach KI): Dreiwort-Stakkato und Merksatz-Paare („Mit Geschichte. Mit Leben drin.“), Gegensatz-Formeln („Nicht X. Sondern Y.“, „Dein Alter ist kein Nachteil, es ist dein Plus“), „Fakt ist“, „Spoiler:“, „Hier ist der Punkt“, „Die Wahrheit ist“, „Lass uns …“, Gedankenstriche, Werbesprech („Game-Changer“, „next level“, „unschlagbar“), Kalendersprüche.
+Test vor dem Posten: Laut lesen. Würde Alex das genau so in die Handykamera sagen? Wenn nein, umschreiben.
+Ausnahme Grafik-Headlines: kurz sein dürfen sie, aber in seinen Worten („Gebracht hat's null.“ statt „Präsenz ohne Wirkung.“).
+Neue Sprach-Beispiele von Alex (Sprachmemos, neue Reels) in /mnt/project-files/vorlagen/Alex-Stimme.md sammeln.
+
 ## Wochenplan Feed
 | Tag | Format | Haupt-CTA |
 |---|---|---|
