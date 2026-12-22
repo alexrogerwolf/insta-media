@@ -17,7 +17,7 @@ Diese Prüfung macht JEDE wiederkehrende Feed-Aufgabe vor dem Bauen und noch ein
 3. Test-Reels zählen NICHT. Sie stehen in derselben Liste, darum abziehen: Media-IDs aus /channel_private/test-reel-log.md und Reels, deren Caption zu einem heute fälligen Test-Reel aus plan/test-reels.md gehört. Storys zählen auch nicht.
 4. Bleibt ein Reel übrig: NICHT posten. Kein Ersatz am selben Tag, nächste Woche läuft das Format normal weiter. Hat Alex das Reel selbst gepostet und es steht noch nicht im extra-reel-log.md, dort anhängen: „- <JJJJ-MM-TT> Reel selbst gepostet: <Anfang der Caption> – Media-ID <id>“. PushNotification: „<Format> entfällt heute, dein eigenes Reel hat Vorrang.“ Ende.
 5. Ist die Windsor-Abfrage nicht möglich, nur nach dem Log entscheiden.
-Ausnahme: fest datierte Kampagnen-Posts unter „Sondertage“ mit „CTA: Call“ (28.12., 04.01.) laufen trotzdem.
+Ausnahme: fertige Posts mit eigener, fest terminierter Aufgabe (28.12., 04.01., 07.01., 06.02., 20.02.) laufen trotzdem. Das Karussell am 30.12. prüft selbst.
 Die Abend-Story „Neu im Feed“ nimmt an solchen Tagen das eigene Reel, wenn seine Dateien im Repo liegen. Sonst entfällt sie.
 
 ### Serie „Echt oder KI?“ (Alexander, 22.12.2026)
@@ -122,6 +122,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. Drehstart �
 - Do 24.12.2026 – Bilder-Reel Frohe Weihnachten (statt Donnerstags-Format)
 - Fr 25.12.2026 – KEIN Feed-Post (1. Weihnachtstag; Ergebnis-Freitag fällt aus, der nächste läuft normal am 08.01.2027)
 - Mo 28.12.2026 – Karussell „2027 wird dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2026-12-28_kamera-jahr-start/)
+- Mi 30.12.2026 – Karussell „Echt oder KI?“, Hook „Keiner will von KI-Models kaufen?“ (statt KI & Acting Radar, CTA: Folgen, posts/2026-12-30_echt-oder-ki/)
 - Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag)
 - Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr/)
 - Do 07.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ (statt Unaware-Karussell, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell/)
