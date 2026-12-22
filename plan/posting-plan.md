@@ -1,4 +1,4 @@
-# Posting-Plan @alexrogerwolf (Stand 19.12.2026; Positionierung „Komplett-Auftritt“ neu)
+# Posting-Plan @alexrogerwolf (Stand 22.12.2026; neu: Vorrang für Alex' eigene Reels, Serie „Echt oder KI?“, 25.12. frei)
 
 Alle geplanten Aufgaben lesen diese Datei vor dem Posten:
 https://raw.githubusercontent.com/alexrogerwolf/insta-media/main/plan/posting-plan.md
@@ -8,6 +8,20 @@ Bei Widerspruch zu älteren Vorlagen (Radar-Ablauf.md, Bilder-Reel-Ablauf.md, ct
 - Genau 1 Feed-Post pro Tag (Karussell oder Reel). Storys zählen nicht.
 - Steht ein Datum unten unter „Sondertage“, postet das normale Format an diesem Tag NICHT.
 - Wenig Werbung im Feed: siehe „Verkaufs-Quote“.
+
+### Vorrang für Alex' eigene Reels (Alexander, 22.12.2026)
+Ist heute schon ein normales Reel von Alex online (selbst in der App gepostet oder als Extra-Reel eingeplant), fällt der geplante Feed-Post an diesem Tag AUS. Grund: Seine eigenen Talking-Head-Reels laufen besser als die Karussells, zwei Posts am Tag nehmen sich Reichweite weg.
+Diese Prüfung macht JEDE wiederkehrende Feed-Aufgabe vor dem Bauen und noch einmal direkt vor dem Posten:
+1. /channel_private/extra-reel-log.md lesen: Eintrag mit heutigem Datum?
+2. mcp__Windsor_ai_for_Social_Media__get_data, connector "instagram", accounts ["17841401625344195"], fields ["timestamp","media_id","media_type","media_permalink","media_caption"], date_from und date_to = heute: ist ein REELS-Beitrag mit heutigem Datum dabei?
+3. Test-Reels zählen NICHT. Sie stehen in derselben Liste, darum abziehen: Media-IDs aus /channel_private/test-reel-log.md und Reels, deren Caption zu einem heute fälligen Test-Reel aus plan/test-reels.md gehört. Storys zählen auch nicht.
+4. Bleibt ein Reel übrig: NICHT posten. Kein Ersatz am selben Tag, nächste Woche läuft das Format normal weiter. Hat Alex das Reel selbst gepostet und es steht noch nicht im extra-reel-log.md, dort anhängen: „- <JJJJ-MM-TT> Reel selbst gepostet: <Anfang der Caption> – Media-ID <id>“. PushNotification: „<Format> entfällt heute, dein eigenes Reel hat Vorrang.“ Ende.
+5. Ist die Windsor-Abfrage nicht möglich, nur nach dem Log entscheiden.
+Ausnahme: fest datierte Kampagnen-Posts unter „Sondertage“ mit „CTA: Call“ (28.12., 04.01.) laufen trotzdem.
+Die Abend-Story „Neu im Feed“ nimmt an solchen Tagen das eigene Reel, wenn seine Dateien im Repo liegen. Sonst entfällt sie.
+
+### Serie „Echt oder KI?“ (Alexander, 22.12.2026)
+Der Titel „ECHT ODER KI?“ bleibt für diese Reihe IMMER gleich, bei Reels und Karussells: als gelbes Label auf dem Startbild und in der Caption (Hashtag #echtoderki). Nicht umbenennen, nicht abwandeln. Der Hook darunter wechselt. Merkmal der Reihe: Alex ist Schauspieler UND Informatiker und nutzt KI selbst. Zahlen nur mit geprüfter Quelle.
 
 ## Positionierung: der komplette Auftritt (Alexander, 19.12.2026)
 Alex ist nicht nur Casting-Coach. Er macht Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit für ihren KOMPLETTEN Auftritt und hilft ihnen, ihre Karriere selbst in die Hand zu nehmen. Die sechs Bereiche, immer aus Sicht der Zielgruppe erzählen:
@@ -104,7 +118,9 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. Drehstart �
 
 ## Sondertage (normales Format entfällt)
 - Di 22.12.2026 – Karussell Weihnachtsfrage (statt Story-Reel)
+- Mi 23.12.2026 – Badewannen-Reel um 08:30, Serie „Echt oder KI?“ (statt KI & Acting Radar, posts/2026-12-23_badewanne-reel/)
 - Do 24.12.2026 – Bilder-Reel Frohe Weihnachten (statt Donnerstags-Format)
+- Fr 25.12.2026 – KEIN Feed-Post (1. Weihnachtstag; Ergebnis-Freitag fällt aus, der nächste läuft normal am 08.01.2027)
 - Mo 28.12.2026 – Karussell „2027 wird dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2026-12-28_kamera-jahr-start/)
 - Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag)
 - Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr/)
