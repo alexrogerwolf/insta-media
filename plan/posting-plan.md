@@ -1,4 +1,4 @@
-# Posting-Plan @alexrogerwolf (Stand 24.12.2026; neu: Themenquelle „Was Caster sich wünschen“, mehr Social Media)
+# Posting-Plan @alexrogerwolf (Stand 24.12.2026; neu: Themenquelle „Was Caster sich wünschen“, mehr Social Media, neuer Karussell-Look)
 
 Alle geplanten Aufgaben lesen diese Datei vor dem Posten:
 https://raw.githubusercontent.com/alexrogerwolf/insta-media/main/plan/posting-plan.md
@@ -51,6 +51,18 @@ So verwenden:
 - Im Log „Social Media“ dazuschreiben, damit die anderen Formate mitzählen können.
 
 Beide Abschnitte gelten für NEUE Beiträge. Fertige Posts (Sondertage, Samstags-Warteschlange, Storys bis 09.01.) bleiben, wie sie sind.
+
+## Karussell-Look
+**Schalter: NEU** (zurückstellen: hier „ALT“ eintragen, mehr ist nicht nötig)
+- NEU = Look von „Echt oder KI?“ (Alexander, 23.12.2026: „behalte das auf jeden Fall bei“). Gilt für alle neu gebauten Karussells: Casting Radar, Social Media Radar, KI & Acting Radar, Drehstart-Radar, Unaware, Ergebnis-Freitag.
+- ALT = Poster-Stil aus /mnt/project-files/vorlagen/Radar-Ablauf.md, Abschnitt „Design“.
+- Bei NEU gilt dieser Abschnitt statt „Design“ in Radar-Ablauf.md und statt aller Design-Angaben zu Karussells in den Aufgaben. Inhalt, Quellen, Fotowechsel, Musik, Caption und Posten bleiben wie dort beschrieben.
+- Bauen mit der Vorlage im Repo: vorlagen/karussell-look/ (README.md lesen, Texte in eine folien.json schreiben, karussell.py starten). Sie erzeugt JPEGs, MP4s mit durchlaufendem Song und eine Vorschau. Vorschau immer ansehen. beispiel.json zeigt nur den Aufbau, die Texte dort nicht posten.
+- Startfolie: gelbes Label mit dem Namen des Formats („CASTING RADAR“, „SOCIAL MEDIA RADAR“, „KI & ACTING RADAR“, „DREHSTART-RADAR“, „ERGEBNIS-FREITAG“), darunter der Hook. Die Namen bleiben, „ECHT ODER KI?“ steht nur auf Beiträgen dieser Serie.
+- Radar-Folien: Castings mit „casting“, Neuerungen und Drehstarts mit „info“, starke Zahlen mit „zahl“. Die Box „Dein Move:“ höchstens auf EINER Folie und nur, wenn der Beitrag einen Tipp haben darf.
+- Schlussfolie: „schluss“ mit dem Haupt-CTA des Tages. An Verkaufs-Tagen den vollen Zielgruppen-Satz bei „zielgruppe“ eintragen.
+- Läuft die Vorlage technisch nicht, für diesen Beitrag ALT nehmen und das in der Meldung sagen.
+- Reels, Storys und fertige Beiträge sind nicht betroffen.
 
 ## Positionierung: der komplette Auftritt (Alexander, 19.12.2026)
 Alex ist nicht nur Casting-Coach. Er macht Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit für ihren KOMPLETTEN Auftritt und hilft ihnen, ihre Karriere selbst in die Hand zu nehmen. Die sechs Bereiche, immer aus Sicht der Zielgruppe erzählen:

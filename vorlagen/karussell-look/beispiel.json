@@ -1,0 +1,10 @@
+[
+  {"art": "start", "foto": "sakko-arme-verschraenkt.jpg", "label": "SOCIAL MEDIA RADAR", "titel": "UNTER 5.000 FOLLOWER? MARKEN SCHAUEN *GENAUER* HIN."},
+  {"art": "info", "label": "INSTAGRAM", "titel": "Serien landen jetzt im *Für-dich-Feed.*", "text": "Wer eine Folge schaut, bekommt die nächste gleich mit angeboten.", "move": "Überleg dir EIN Thema, das du in mehreren Folgen erzählen kannst.", "quelle": "shareabletldr.substack.com"},
+  {"art": "casting", "label": "PLATZ 1", "titel": "Echte *Familie* fürs Werbevideo", "zeilen": [["Gesucht", "Eltern mit 2 Kindern, 1,5 bis 4 Jahre"], ["Ort", "Münster"], ["Dreh", "1 Drehtag"], ["Gage", "2.000 €", true], ["Frist", "noch 3 Tage", true]], "quelle": "jobwork.com » 89569"},
+  {"art": "zahl", "zahl": "+25 %", "titel": "mehr Geld für Werbe-Posts bei *kleinen Accounts.*", "quelle": "Upfluence, via tubefilter.com", "gelb": true},
+  {"art": "text", "label": "ICH SAG NUR:", "titel": "NUR DA SEIN BRINGT DIR *KEINEN JOB.*", "text": "Hab ich selbst lange genug probiert."},
+  {"art": "foto", "foto": "sakko-blau-strasse.jpg", "label": "BEDEUTET:", "titel": "Ein Caster schaut sich dein *ganzes Profil* an.", "text": "Und zwar bevor er dich anruft."},
+  {"art": "schluss", "foto": "sakko-zeigefinger.jpg", "gesicht": [0.52, 0.21, 0.56], "label": "UND DU?", "titel": "Welche Neuerung probierst du *als Erstes?*", "mitmach": "Schreib's mir in die Kommentare.", "cta": "folgen"},
+  {"art": "schluss", "foto": "sakko-zeigefinger.jpg", "gesicht": [0.52, 0.21, 0.56], "label": "CASTING RADAR", "titel": "Wo stehen die *guten* Castings?", "mitmach": "Schick das an jemanden, der 2027 vor die Kamera will.", "cta": "masterclass", "zielgruppe": "Ich mache Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit für ihren kompletten Auftritt: vor der Kamera, im Casting-Material, auf Social Media und auf der eigenen Webseite. Damit du mehr Jobs buchst und deine Karriere selbst in die Hand nimmst."}
+]
