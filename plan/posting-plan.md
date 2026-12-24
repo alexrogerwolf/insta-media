@@ -1,4 +1,4 @@
-# Posting-Plan @alexrogerwolf (Stand 22.12.2026; neu: Vorrang für Alex' eigene Reels, Serie „Echt oder KI?“, 25.12. frei)
+# Posting-Plan @alexrogerwolf (Stand 24.12.2026; neu: Themenquelle „Was Caster sich wünschen“, mehr Social Media)
 
 Alle geplanten Aufgaben lesen diese Datei vor dem Posten:
 https://raw.githubusercontent.com/alexrogerwolf/insta-media/main/plan/posting-plan.md
@@ -23,6 +23,35 @@ Die Abend-Story „Neu im Feed“ nimmt an solchen Tagen das eigene Reel, wenn s
 ### Serie „Echt oder KI?“ (Alexander, 22.12.2026)
 Der Titel „ECHT ODER KI?“ bleibt für diese Reihe IMMER gleich, bei Reels und Karussells: als gelbes Label auf dem Startbild und in der Caption (Hashtag #echtoderki). Nicht umbenennen, nicht abwandeln. Der Hook darunter wechselt. Merkmal der Reihe: Alex ist Schauspieler UND Informatiker und nutzt KI selbst. Zahlen nur mit geprüfter Quelle.
 
+### Themenquelle „Was Caster sich wünschen“ (Alexander, 24.12.2026)
+Diese acht Gedanken fließen in neue Beiträge ein, etwa EINER pro Woche:
+1. Caster hoffen bei jedem, der reinkommt, dass er der Richtige ist.
+2. Die ersten Sekunden zählen am meisten.
+3. Nervosität stört sie nicht, ständiges Entschuldigen schon.
+4. Spiel die Szene, an die du glaubst, und rate nicht, was sie sehen wollen.
+5. Ein Nein heute gilt nicht für immer. Gute Arbeit bleibt in Erinnerung.
+6. Gut führbar zu sein kann so viel zählen wie Talent.
+7. Nicht auf eine Rolle zu passen ist kein Scheitern, so funktioniert Casting.
+8. Am Ende bleiben oft die, die immer wiederkommen.
+So verwenden:
+- Pro Beitrag EIN Gedanke, nie die Achter-Liste und nie wörtlich übersetzt. Er zählt nur dann als Tipp, wenn er dem Zuschauer sagt, was er tun soll.
+- Immer mit einer echten Geschichte von Alex aus Leitfaden, Buch oder Logs (z. B. zu 5 und 8: erstes Casting mit 36, „Danke und tschüss“, dann doch die Zusage, danach viele Absagen und trotzdem weitergemacht). Gibt es keine passende, als seine Meinung schreiben („Wenn du mich fragst …“). Nichts erfinden, keine Zitate von Castern.
+- Auch auf Werbegesichter, Best Ager, Models und UGC-Creator übertragen, nicht nur auf Schauspieler.
+- Passende Plätze: Story-Reel (Di), Acting-Teil im KI & Acting Radar (Mi), Unaware-Karussell (Do), Frage-Story (Sa), Drehplan (So). Nicht im Casting Radar, dort zählen die Inserate.
+- Im radar-posting-log „Caster-Gedanke Nr. X“ dazuschreiben. Erst alle acht durchgehen, dann von vorn. Lief diese Woche schon einer, heute keinen.
+
+### Mehr Social Media (Alexander, 24.12.2026: „immer mehr auch Social-Media-Tipps reinbringen und Infos“)
+- Ziel: jede Woche mindestens ZWEI neue Feed-Posts mit Social-Media-Inhalt (Montags-Radar plus ein weiterer). Lief diese Woche erst einer oder keiner, nimmt das nächste passende Format einen Social-Media-Aufhänger.
+- Mo Social Media Radar: jede Woche genau ein Tipp auf einer Folie („Dein Move:“), die anderen Folien bleiben Infos mit Einordnung. Hier gilt die Pause nach zwei Tipp-Posts nicht.
+- Mi KI & Acting Radar: mindestens eine der fünf Folien ist eine Social-Media-Info (z. B. neue KI-Funktion bei Instagram, TikTok oder YouTube). Fällt das Montags-Radar in dieser Woche aus (Sondertag), sind es zwei.
+- Di Story-Reel, Do Unaware, Frage-Story und Drehplan: regelmäßig ein Social-Media-Thema aus Sicht der Zielgruppe (Was sieht ein Caster oder eine Marke zuerst auf deinem Profil? Warum bringt tägliches Posten keine Jobs?).
+- Darf ein Beitrag laut „Aufbau“ Punkt 2 einen Tipp haben, ist es etwa jedes zweite Mal ein Social-Media-Tipp.
+- Infos aktuell und mit geöffneter Quelle. Dieselbe Neuerung nicht im Montags- UND im Mittwochs-Radar bringen (Log prüfen).
+- Es bleibt bei höchstens EINEM Tipp pro Beitrag, keine Listen und Anleitungen. Das komplette WIE und die Profil-Analyse gibt es nur im Coaching.
+- Im Log „Social Media“ dazuschreiben, damit die anderen Formate mitzählen können.
+
+Beide Abschnitte gelten für NEUE Beiträge. Fertige Posts (Sondertage, Samstags-Warteschlange, Storys bis 09.01.) bleiben, wie sie sind.
+
 ## Positionierung: der komplette Auftritt (Alexander, 19.12.2026)
 Alex ist nicht nur Casting-Coach. Er macht Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit für ihren KOMPLETTEN Auftritt und hilft ihnen, ihre Karriere selbst in die Hand zu nehmen. Die sechs Bereiche, immer aus Sicht der Zielgruppe erzählen:
 1. Wirkung vor der Kamera: Best Ager wirken souverän statt „zu alt“, Werbegesichter natürlich statt gestellt, UGC-Creator echt und nahbar in die Handykamera, Models lebendig im Bewegtbild (nicht nur Foto), Actors präsent im Casting/E-Casting/Self-Tape.
@@ -44,7 +73,7 @@ Dasselbe gilt für Alex' eigene Beiträge (Pflicht ab 19.12.2026):
 
 So fließt das in den Content ein:
 - Themen über die sechs Bereiche streuen. Nicht mehr als zwei Feed-Posts hintereinander nur zum Thema Casting; vor dem Bauen im feed-posting-log/radar-posting-log schauen, welche Bereiche zuletzt dran waren.
-- Pro Woche mindestens ein Feed-Post zu Bereich 2, 3 oder 4 (Material, Social Media, Webseite). Social Media Radar (Mo) und Ergebnis-Freitag (Fr) passen besonders: z. B. Vorher-nachher eines Profils, einer Bio, einer Webseite oder eines Showreels (nur mit Einverständnis, sonst anonymisiert oder Alex' eigenes Material).
+- Pro Woche mindestens ein Feed-Post zu Bereich 2 oder 4 (Material, Webseite); für Bereich 3 gilt „Mehr Social Media“ oben. Social Media Radar (Mo) und Ergebnis-Freitag (Fr) passen besonders: z. B. Vorher-nachher eines Profils, einer Bio, einer Webseite oder eines Showreels (nur mit Einverständnis, sonst anonymisiert oder Alex' eigenes Material).
 - Kreative Anregungen sind Impulse und Ideen („Was wäre, wenn du dein eigenes Material drehst?“), KEINE Anleitung. Sie zählen als der eine erlaubte Tipp (siehe „Aufbau“ Punkt 2). Das WIE bleibt im Coaching.
 - Leitgedanke in Hooks und Geschichten: Caster, Kunden und Agenturen sehen nicht nur dein Casting, sie sehen deinen ganzen Auftritt (Instagram, Webseite, Fotos, Showreel). Die Lücke zwischen Talent und Auftritt kostet Jobs.
 - Verkaufs-Tage: Das Coaching wird als Rundum-Paket beschrieben (Kamera-Wirkung, Casting-Material, Social-Media-Analyse, Webseite), nicht nur als Casting-Training.
@@ -99,7 +128,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. Drehstart �
 2. Das WAS, nicht das WIE (verschärft, Alexander 16.12.2026): Problem und Aha-Moment zeigen, Lösung nur andeuten („Wie das genau geht, zeig ich dir …“).
    - Die meisten Beiträge geben KEINEN Tipp: nur Problem, Fehler, Aha-Moment, persönliche Geschichte oder klare Meinung.
    - Ungefähr jeder dritte Beitrag bekommt genau EINEN kurzen Tipp (Alexander, 16.12.2026: „ok perfekt“). Nie mehr als einer. Keine Listen mit Schritten, keine Anleitungen, keine Übungen zum Nachmachen, kein „So geht's“, keine „3 Schritte“/„5 Tipps“.
-   - Vor dem Bauen in /channel_private/feed-posting-log.md bzw. radar-posting-log.md schauen: Hatten die letzten zwei Feed-Posts schon einen Tipp, dann heute keinen.
+   - Vor dem Bauen in /channel_private/feed-posting-log.md bzw. radar-posting-log.md schauen: Hatten die letzten zwei Feed-Posts schon einen Tipp, dann heute keinen (Ausnahme: Social Media Radar am Montag).
    - Radar-Formate (Casting, KI & Acting, Social Media, Drehstart, Veröffentlichungen) liefern Infos/News, aber keine Anleitung dazu.
    - Ein erlaubter Tipp ist ein Satz und macht Lust auf mehr, er löst das Problem nicht komplett.
    - Stattdessen: Fehler benennen, Ergebnis/Vorher-nachher zeigen, Geschichte von Alex oder Klienten, klare Meinung. Das WIE gibt es nur im Coaching.
