@@ -125,7 +125,7 @@ n = (Tage seit 2026-12-17) / 7, davon der Rest bei Teilung durch 3:
 - Rest 0 → Unaware-Karussell (Haupt-CTA Folgen)
 - Rest 1 → Veröffentlichungs-Radar (Haupt-CTA Folgen)
 - Rest 2 → Drehstart-Radar (Haupt-CTA Folgen)
-Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. Drehstart · 07.01. Unaware · 14.01. Veröffentlichung · 21.01. Drehstart
+Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag Gagen-Check, Drehstart entfällt) · 07.01. Unaware · 14.01. Veröffentlichung · 21.01. Drehstart
 
 ## Test-Reels (Alexander, 16.12.2026)
 - Vorproduzierte Reels (Samstags-Warteschlange + Reel-Sondertage) laufen 3 Tage vorher als Test-Reel (nur Nicht-Follower). Am Posttag schaltet Alexander sie selbst in der App für Follower frei; KEIN zweiter Upload. Liste: plan/test-reels.md. Ausnahme 19.12. Casting-Flaute: normaler Post (neue Version).
@@ -165,6 +165,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. Drehstart �
 - Mo 28.12.2026 – Karussell „2027 wird dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2026-12-28_kamera-jahr-start/)
 - Di 29.12.2026 – Reel „Camera Catalyst“ (statt Story-Reel, CTA: Folgen; läuft seit 25.12. als Test-Reel, Alexander schaltet es selbst in der App frei, KEIN zweiter Upload, posts/2026-12-29_camera-catalyst/)
 - Mi 30.12.2026 – Karussell „Echt oder KI?“, Hook „Keiner will von KI-Models kaufen?“ (statt KI & Acting Radar, CTA: Folgen, posts/2026-12-30_echt-oder-ki/)
+- Do 31.12.2026 – Karussell „Gagen-Check: Wer verdient was vor der Kamera?“ um 12:30 (statt Drehstart-Radar, CTA: Folgen, posts/2026-12-31_gagen-check/, Medien-Commit a46d9de)
 - Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag)
 - Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr/)
 - Do 07.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ (statt Unaware-Karussell, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell/)
