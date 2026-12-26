@@ -161,7 +161,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Di 22.12.2026 – Karussell Weihnachtsfrage (statt Story-Reel)
 - Mi 23.12.2026 – Badewannen-Reel um 08:30, Serie „Echt oder KI?“ (statt KI & Acting Radar, posts/2026-12-23_badewanne-reel/)
 - Do 24.12.2026 – Bilder-Reel Frohe Weihnachten (statt Donnerstags-Format)
-- Fr 25.12.2026 – KEIN Feed-Post (1. Weihnachtstag; Ergebnis-Freitag fällt aus, der nächste läuft normal am 08.01.2027)
+- Fr 25.12.2026 – KEIN Feed-Post (1. Weihnachtstag; Ergebnis-Freitag fällt aus, die nächsten zwei Freitage zeigen Kunden-Feedback, das normale Karussell läuft wieder am 22.01.2027)
 - Mo 28.12.2026 – Karussell „2027 wird dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2026-12-28_kamera-jahr-start/)
 - Di 29.12.2026 – Reel „Camera Catalyst“ (statt Story-Reel, CTA: Folgen; läuft seit 25.12. als Test-Reel, Alexander schaltet es selbst in der App frei, KEIN zweiter Upload, posts/2026-12-29_camera-catalyst/)
 - Mi 30.12.2026 – Karussell „Echt oder KI?“, Hook „Keiner will von KI-Models kaufen?“ (statt KI & Acting Radar, CTA: Folgen, posts/2026-12-30_echt-oder-ki/)
@@ -169,7 +169,9 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag)
 - Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr/)
 - Do 07.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ (statt Unaware-Karussell, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell/)
+- Fr 08.01.2027 – Ergebnis-Freitag als Feedback-Reel Beate Langbein um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-08_feedback-beate/, Medien-Commit d85e9cc)
 - Di 12.01.2027 – Bilder-Reel „Januar-Start“ (statt Story-Reel, CTA: Call, posts/2027-01-12_januar-start-reel/)
+- Fr 15.01.2027 – Ergebnis-Freitag als Feedback-Reel Bernd Reichert um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-15_feedback-bernd/, Medien-Commit d85e9cc)
 
 ## Samstags-Warteschlange (vorproduziert)
 | Datum | Post | Dateien |
