@@ -11,7 +11,7 @@ Bei Widerspruch zu älteren Vorlagen (Radar-Ablauf.md, Bilder-Reel-Ablauf.md, ct
 
 ### Vorrang für Alex' eigene Reels (Alexander, 22.12.2026)
 Ist heute schon ein normales Reel von Alex online (selbst in der App gepostet oder als Extra-Reel eingeplant), fällt der geplante Feed-Post an diesem Tag AUS. Grund: Seine eigenen Talking-Head-Reels laufen besser als die Karussells, zwei Posts am Tag nehmen sich Reichweite weg.
-**Zusatz für Kunden-Feedback-Reels (Beate, Jarka, Bernd, Bettina, Tobias, später weitere; Alexander, 26.12.2026):** Die Kunden dürfen ihr Video jederzeit selbst als Reel posten und laden Alex als Kooperationspartner ein. Dann steht es schon auf seinem Profil. Jede Feedback-Aufgabe prüft das direkt vor dem Posten, zusätzlich zu den Punkten unten:
+**Zusatz für Kunden-Feedback-Reels (Jarka, Bernd, Bettina, Tobias, später weitere; Alexander, 26.12.2026):** Die Kunden dürfen ihr Video jederzeit selbst als Reel posten und laden Alex als Kooperationspartner ein. Dann steht es schon auf seinem Profil. Jede Feedback-Aufgabe prüft das direkt vor dem Posten, zusätzlich zu den Punkten unten:
    a) /channel_private/feedback-reels-termine.md lesen. Steht die Person dort unter „Schon als Kooperation online“: NICHT posten.
    b) Windsor get_data, connector "instagram", accounts ["17841401625344195"], date_preset "last_29dT", fields ["timestamp","media_permalink","media_caption","media_owner_username","media_relationship"], options {"media_relationship": "collaborative"}. Ist ein Beitrag dabei, dessen Konto oder Caption zur Person passt: NICHT posten. Passt etwas nur vielleicht: auch nicht posten, sondern nachfragen.
    c) Dieselbe Abfrage ohne options (eigene Beiträge): Steht der volle Name der Person in der Caption eines Reels der letzten 29 Tage: NICHT posten.
@@ -178,11 +178,10 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Mi 30.12.2026 – Karussell „Echt oder KI?“, Hook „Keiner will von KI-Models kaufen?“ (statt KI & Acting Radar, CTA: Folgen, posts/2026-12-30_echt-oder-ki/)
 - Do 31.12.2026 – Karussell „Gagen-Check: Wer verdient was vor der Kamera?“ um 12:30 (statt Drehstart-Radar, CTA: Folgen, posts/2026-12-31_gagen-check/, Medien-Commit 78ea9da)
 - Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag)
-- So 03.01.2027 – Feedback-Reel Beate Langbein um 10:07 (statt Casting Radar, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-08_feedback-beate/, Medien-Commit b061453)
 - Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr/)
 - Do 07.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ (statt Unaware-Karussell, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell/)
 - Fr 08.01.2027 – Feedback-Reel Jarka Weisbach um 17:27 (statt Ergebnis-Freitag, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, @von_tempelhoff_fotografie im Reel markieren, posts/2027-01-08_feedback-jarka/, Medien-Commit b061453)
-- Sa 09.01.2027 – Casting Radar um 10:07 (weil der Sonntag 03.01. und der Freitag 08.01. belegt sind; CTA: Masterclass/CAST, eigene Einmal-Aufgabe). Das Bilder-Reel „Neues Jahr, neues Material“ ist auf Fr 15.01. verschoben.
+- Sa 09.01.2027 – Casting Radar um 10:07 (weil der Sonntag 10.01. mit dem Feedback-Reel Bernd belegt ist; CTA: Masterclass/CAST, eigene Einmal-Aufgabe). Das Bilder-Reel „Neues Jahr, neues Material“ ist auf Fr 15.01. verschoben.
 - So 10.01.2027 – Feedback-Reel Bernd Reichert um 10:07 (statt Casting Radar, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-15_feedback-bernd/, Medien-Commit b061453)
 - Di 12.01.2027 – Bilder-Reel „Januar-Start“ (statt Story-Reel, CTA: Call, posts/2027-01-12_januar-start-reel/)
 - Fr 15.01.2027 – Bilder-Reel „Neues Jahr, neues Material“ (statt Ergebnis-Freitag; Test-Reel am 12.01., Alex schaltet es am 15.01. selbst frei; CTA: Folgen, posts/2027-01-17_bilder-reel/). Kein zusätzliches Casting Radar, das nächste kommt normal am So 17.01.
