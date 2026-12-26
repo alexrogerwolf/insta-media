@@ -11,7 +11,7 @@ Bei Widerspruch zu älteren Vorlagen (Radar-Ablauf.md, Bilder-Reel-Ablauf.md, ct
 
 ### Vorrang für Alex' eigene Reels (Alexander, 22.12.2026)
 Ist heute schon ein normales Reel von Alex online (selbst in der App gepostet oder als Extra-Reel eingeplant), fällt der geplante Feed-Post an diesem Tag AUS. Grund: Seine eigenen Talking-Head-Reels laufen besser als die Karussells, zwei Posts am Tag nehmen sich Reichweite weg.
-**Zusatz für Kunden-Feedback-Reels (Beate, Bernd, Bettina, später weitere; Alexander, 26.12.2026):** Die Kunden dürfen ihr Video jederzeit selbst als Reel posten und laden Alex als Kooperationspartner ein. Dann steht es schon auf seinem Profil. Jede Feedback-Aufgabe prüft das direkt vor dem Posten, zusätzlich zu den Punkten unten:
+**Zusatz für Kunden-Feedback-Reels (Beate, Bernd, Bettina, Tobias, später weitere; Alexander, 26.12.2026):** Die Kunden dürfen ihr Video jederzeit selbst als Reel posten und laden Alex als Kooperationspartner ein. Dann steht es schon auf seinem Profil. Jede Feedback-Aufgabe prüft das direkt vor dem Posten, zusätzlich zu den Punkten unten:
    a) /channel_private/feedback-reels-termine.md lesen. Steht die Person dort unter „Schon als Kooperation online“: NICHT posten.
    b) Windsor get_data, connector "instagram", accounts ["17841401625344195"], date_preset "last_29dT", fields ["timestamp","media_permalink","media_caption","media_owner_username","media_relationship"], options {"media_relationship": "collaborative"}. Ist ein Beitrag dabei, dessen Konto oder Caption zur Person passt: NICHT posten. Passt etwas nur vielleicht: auch nicht posten, sondern nachfragen.
    c) Dieselbe Abfrage ohne options (eigene Beiträge): Steht der volle Name der Person in der Caption eines Reels der letzten 29 Tage: NICHT posten.
@@ -182,6 +182,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Di 12.01.2027 – Bilder-Reel „Januar-Start“ (statt Story-Reel, CTA: Call, posts/2027-01-12_januar-start-reel/)
 - Fr 15.01.2027 – Casting Radar um 17:27 (statt Ergebnis-Freitag, weil der Sonntag 10.01. belegt war; CTA: Masterclass/CAST, eigene Einmal-Aufgabe)
 - Fr 22.01.2027 – Ergebnis-Freitag als Feedback-Reel Bettina Nengelken um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-22_feedback-bettina/, Medien-Commit 7d2ff87)
+- Fr 29.01.2027 – Ergebnis-Freitag als Feedback-Reel Tobias Enge um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-29_feedback-tobias/, Medien-Commit af433bc)
 
 ## Samstags-Warteschlange (vorproduziert)
 | Datum | Post | Dateien |
