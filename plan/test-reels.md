@@ -6,8 +6,8 @@ die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet
 
 - Test-Reel = Windsor create_video_post mit trial_params {"graduation_strategy": "MANUAL"}.
 - Aufgabe: täglich 12:23 (Europe/Berlin) postet fällige Test-Reels und schickt am Freischalt-Tag eine Erinnerung.
-- Dateien und Caption: Medien am Commit b7bcdc1 (= Stand b32159a, dazu am 20.12.2026 die Caption von „Gut zu Vögln“ auf Folgen-CTA + kurze Zielgruppen-Zeile umgestellt):
-  https://raw.githubusercontent.com/alexrogerwolf/insta-media/b7bcdc1/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
+- Dateien und Caption: Medien am Commit 706bcb5 (= Stand b7bcdc1 mit Rollen-Mix-Caption ohne Neujahrsgruß; davor b32159a, dazu am 20.12.2026 die Caption von „Gut zu Vögln“ auf Folgen-CTA + kurze Zielgruppen-Zeile umgestellt):
+  https://raw.githubusercontent.com/alexrogerwolf/insta-media/706bcb5/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
 - Das Test-Reel zählt NICHT als Feed-Post; erst das Freischalten macht es für Follower sichtbar.
 - Log: /channel_private/test-reel-log.md
 
@@ -16,11 +16,11 @@ die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet
 | 16.12.2026 | NICHT freischalten (alte Version; die neue Version postet am 19.12.2026 normal) | Bilder-Reel Casting-Flaute | 2026-12-21_bilder-reel |
 | 21.12.2026 | 24.12.2026 | Bilder-Reel Frohe Weihnachten | 2026-12-24_bilder-reel |
 | 23.12.2026 | 26.12.2026 | Reel Gut zu Vögln | 2026-12-26_acting-gutzuvoegln |
-| 25.12.2026 | 29.12.2026 | Reel Camera Catalyst (am 25.12. direkt aus dem Chat als Test-Reel gepostet) | 2026-12-29_camera-catalyst |
-| 29.12.2026 | 01.01.2027 | Reel Rollen-Mix | 2027-01-01_acting-rollenmix |
 | 30.12.2026 | 02.01.2027 | Bilder-Reel 2027 wird dein Kamera-Jahr | 2027-01-02_bilder-reel |
+| 25.12.2026 | 08.01.2027 | Reel Camera Catalyst (am 25.12. direkt aus dem Chat als Test-Reel gepostet) | 2026-12-29_camera-catalyst |
 | 06.01.2027 | 09.01.2027 | Bilder-Reel Neues Jahr, neues Material | 2027-01-17_bilder-reel |
 | 09.01.2027 | 12.01.2027 | Bilder-Reel Januar-Start | 2027-01-12_januar-start-reel |
+| 12.01.2027 | 15.01.2027 | Reel Rollen-Mix | 2027-01-01_acting-rollenmix |
 | 13.01.2027 | 16.01.2027 | GVL-Reel | 2026-12-16_gvl |
 | 20.01.2027 | 23.01.2027 | Bilder-Reel Dein Casting-Ziel 2027 | 2027-01-23_bilder-reel |
 | 27.01.2027 | 30.01.2027 | Reel Collide | 2026-12-17_showreel-collide |
