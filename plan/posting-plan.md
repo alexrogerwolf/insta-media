@@ -11,6 +11,13 @@ Bei Widerspruch zu älteren Vorlagen (Radar-Ablauf.md, Bilder-Reel-Ablauf.md, ct
 
 ### Vorrang für Alex' eigene Reels (Alexander, 22.12.2026)
 Ist heute schon ein normales Reel von Alex online (selbst in der App gepostet oder als Extra-Reel eingeplant), fällt der geplante Feed-Post an diesem Tag AUS. Grund: Seine eigenen Talking-Head-Reels laufen besser als die Karussells, zwei Posts am Tag nehmen sich Reichweite weg.
+**Zusatz für Kunden-Feedback-Reels (Beate, Bernd, Bettina, später weitere; Alexander, 26.12.2026):** Die Kunden dürfen ihr Video jederzeit selbst als Reel posten und laden Alex als Kooperationspartner ein. Dann steht es schon auf seinem Profil. Jede Feedback-Aufgabe prüft das direkt vor dem Posten, zusätzlich zu den Punkten unten:
+   a) /channel_private/feedback-reels-termine.md lesen. Steht die Person dort unter „Schon als Kooperation online“: NICHT posten.
+   b) Windsor get_data, connector "instagram", accounts ["17841401625344195"], date_preset "last_29dT", fields ["timestamp","media_permalink","media_caption","media_owner_username","media_relationship"], options {"media_relationship": "collaborative"}. Ist ein Beitrag dabei, dessen Konto oder Caption zur Person passt: NICHT posten. Passt etwas nur vielleicht: auch nicht posten, sondern nachfragen.
+   c) Dieselbe Abfrage ohne options (eigene Beiträge): Steht der volle Name der Person in der Caption eines Reels der letzten 29 Tage: NICHT posten.
+   d) Gibt b) einen Fehler (Stand 26.12.2026: „available only for accounts connected with Facebook Login“), ist die Kooperation nicht automatisch erkennbar. Dann nach a) und c) entscheiden und normal posten; in der PushNotification dazuschreiben: „Kooperation konnte ich nicht prüfen. Falls das Video schon auf deinem Profil ist, lösch bitte eins.“
+   Wird nicht gepostet: PushNotification „Feedback-Reel <Name> nicht gepostet, es ist schon als Kooperation online“, kein Ersatz am selben Tag.
+
 Diese Prüfung macht JEDE wiederkehrende Feed-Aufgabe vor dem Bauen und noch einmal direkt vor dem Posten:
 1. /channel_private/extra-reel-log.md lesen: Eintrag mit heutigem Datum?
 2. mcp__Windsor_ai_for_Social_Media__get_data, connector "instagram", accounts ["17841401625344195"], fields ["timestamp","media_id","media_type","media_permalink","media_caption"], date_from und date_to = heute: ist ein REELS-Beitrag mit heutigem Datum dabei?
@@ -161,7 +168,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Di 22.12.2026 – Karussell Weihnachtsfrage (statt Story-Reel)
 - Mi 23.12.2026 – Badewannen-Reel um 08:30, Serie „Echt oder KI?“ (statt KI & Acting Radar, posts/2026-12-23_badewanne-reel/)
 - Do 24.12.2026 – Bilder-Reel Frohe Weihnachten (statt Donnerstags-Format)
-- Fr 25.12.2026 – KEIN Feed-Post (1. Weihnachtstag; Ergebnis-Freitag fällt aus, das normale Karussell läuft wieder am 22.01.2027)
+- Fr 25.12.2026 – KEIN Feed-Post (1. Weihnachtstag; Ergebnis-Freitag fällt aus, das normale Karussell läuft wieder ab dem nächsten Freitag, der hier nicht als Sondertag steht)
 - Mo 28.12.2026 – Karussell „2027 wird dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2026-12-28_kamera-jahr-start/)
 - Di 29.12.2026 – Reel „Camera Catalyst“ (statt Story-Reel, CTA: Folgen; läuft seit 25.12. als Test-Reel, Alexander schaltet es selbst in der App frei, KEIN zweiter Upload, posts/2026-12-29_camera-catalyst/)
 - Mi 30.12.2026 – Karussell „Echt oder KI?“, Hook „Keiner will von KI-Models kaufen?“ (statt KI & Acting Radar, CTA: Folgen, posts/2026-12-30_echt-oder-ki/)
@@ -174,6 +181,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - So 10.01.2027 – Feedback-Reel Bernd Reichert um 10:07 (statt Casting Radar, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-15_feedback-bernd/, Medien-Commit 1a5fa0f)
 - Di 12.01.2027 – Bilder-Reel „Januar-Start“ (statt Story-Reel, CTA: Call, posts/2027-01-12_januar-start-reel/)
 - Fr 15.01.2027 – Casting Radar um 17:27 (statt Ergebnis-Freitag, weil der Sonntag 10.01. belegt war; CTA: Masterclass/CAST, eigene Einmal-Aufgabe)
+- Fr 22.01.2027 – Ergebnis-Freitag als Feedback-Reel Bettina Nengelken um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-22_feedback-bettina/, Medien-Commit 7d2ff87)
 
 ## Samstags-Warteschlange (vorproduziert)
 | Datum | Post | Dateien |
