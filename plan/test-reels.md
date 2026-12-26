@@ -19,8 +19,8 @@ die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet
 | 25.12.2026 | NICHT freischalten (Test schwach, Alexander 26.12.2026) | Reel Camera Catalyst (am 25.12. direkt aus dem Chat als Test-Reel gepostet) | 2026-12-29_camera-catalyst |
 | 29.12.2026 | 01.01.2027 | Reel Rollen-Mix | 2027-01-01_acting-rollenmix |
 | 30.12.2026 | 02.01.2027 | Bilder-Reel 2027 wird dein Kamera-Jahr | 2027-01-02_bilder-reel |
-| 06.01.2027 | 09.01.2027 | Bilder-Reel Neues Jahr, neues Material | 2027-01-17_bilder-reel |
 | 09.01.2027 | 12.01.2027 | Bilder-Reel Januar-Start | 2027-01-12_januar-start-reel |
+| 12.01.2027 | 15.01.2027 | Bilder-Reel Neues Jahr, neues Material | 2027-01-17_bilder-reel |
 | 13.01.2027 | 16.01.2027 | GVL-Reel | 2026-12-16_gvl |
 | 20.01.2027 | 23.01.2027 | Bilder-Reel Dein Casting-Ziel 2027 | 2027-01-23_bilder-reel |
 | 27.01.2027 | 30.01.2027 | Reel Collide | 2026-12-17_showreel-collide |

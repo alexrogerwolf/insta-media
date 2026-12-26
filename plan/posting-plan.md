@@ -181,10 +181,11 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - So 03.01.2027 – Feedback-Reel Beate Langbein um 10:07 (statt Casting Radar, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-08_feedback-beate/, Medien-Commit 1a5fa0f)
 - Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr/)
 - Do 07.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ (statt Unaware-Karussell, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell/)
-- Fr 08.01.2027 – Casting Radar um 17:27 (statt Ergebnis-Freitag, weil der Sonntag 03.01. belegt war; CTA: Masterclass/CAST, eigene Einmal-Aufgabe)
+- Fr 08.01.2027 – Casting Radar um 17:27 (statt Ergebnis-Freitag, weil der Sonntag 03.01. belegt war; CTA: Masterclass/CAST, eigene Einmal-Aufgabe). Vorgemerkt für ein weiteres Feedback-Reel: Erst wenn die Freigabe da ist, wird diese Zeile darauf umgeschrieben. Solange hier Casting Radar steht, läuft das Casting Radar.
+- Sa 09.01.2027 – Casting Radar um 10:07, NUR wenn es am Fr 08.01. nicht gelaufen ist (CTA: Masterclass/CAST, eigene Einmal-Aufgabe). Das Bilder-Reel „Neues Jahr, neues Material“ ist auf Fr 15.01. verschoben.
 - So 10.01.2027 – Feedback-Reel Bernd Reichert um 10:07 (statt Casting Radar, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-15_feedback-bernd/, Medien-Commit 1a5fa0f)
 - Di 12.01.2027 – Bilder-Reel „Januar-Start“ (statt Story-Reel, CTA: Call, posts/2027-01-12_januar-start-reel/)
-- Fr 15.01.2027 – Casting Radar um 17:27 (statt Ergebnis-Freitag, weil der Sonntag 10.01. belegt war; CTA: Masterclass/CAST, eigene Einmal-Aufgabe)
+- Fr 15.01.2027 – Bilder-Reel „Neues Jahr, neues Material“ (statt Ergebnis-Freitag; Test-Reel am 12.01., Alex schaltet es am 15.01. selbst frei; CTA: Folgen, posts/2027-01-17_bilder-reel/). Kein zusätzliches Casting Radar, das nächste kommt normal am So 17.01.
 - Fr 22.01.2027 – Ergebnis-Freitag als Feedback-Reel Bettina Nengelken um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-22_feedback-bettina/, Medien-Commit 7d2ff87)
 - Fr 29.01.2027 – Ergebnis-Freitag als Feedback-Reel Tobias Enge um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-29_feedback-tobias/, Medien-Commit 1c56027)
 
@@ -194,7 +195,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 | 19.12.2026 | Bilder-Reel Casting-Flaute | posts/2026-12-21_bilder-reel/ |
 | 26.12.2026 | Reel Gut zu Vögln | posts/2026-12-26_acting-gutzuvoegln/ |
 | 02.01.2027 | Bilder-Reel 2027 wird dein Kamera-Jahr | posts/2027-01-02_bilder-reel/ |
-| 09.01.2027 | Bilder-Reel Neues Jahr, neues Material | posts/2027-01-17_bilder-reel/ |
+| 15.01.2027 (Fr, statt Sa 09.01.) | Bilder-Reel Neues Jahr, neues Material | posts/2027-01-17_bilder-reel/ |
 | 16.01.2027 | GVL-Reel | posts/2026-12-16_gvl/ |
 | 23.01.2027 | Bilder-Reel Dein Casting-Ziel 2027 | posts/2027-01-23_bilder-reel/ |
 | 30.01.2027 | Reel Collide | posts/2026-12-17_showreel-collide/ |
