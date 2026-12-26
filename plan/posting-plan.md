@@ -35,6 +35,9 @@ Der Titel „ECHT ODER KI?“ bleibt für diese Reihe IMMER gleich, bei Reels un
 - Erste Folge kommt im Drehplan vom So 27.12.2026, Ziel: Alex postet sie am Di 29.12.2026 selbst.
 - Di 29.12.2026: KEIN Sondertag mehr. „Camera Catalyst“ wird NICHT für Follower freigeschaltet (Test-Reel schwach: 107 Reichweite, 82 % Skip; Alexander, 26.12.2026). Postet Alex an dem Tag sein Talking-Head-Reel, gilt „Vorrang für Alex' eigene Reels“ und das Story-Reel entfällt. Sonst läuft das Story-Reel normal (CTA laut Verkaufs-Quote).
 
+### Freigegebene Ideen aus dem Lern-Loop (26.12.2026)
+Der Drehplan (So) liest zusätzlich /mnt/project-files/lern-loop/Ideen-Pool.md. Steht dort eine Idee mit Status FREIGEGEBEN und Umsetzung „Drehplan“, bekommt sie einen Platz im nächsten Drehplan (Reel 1 oder ein Story-Clip, Reel 2 bleibt „Echt oder KI?“). Der CTA aus der Idee gilt dafür. Ideen mit Status VORSCHLAG nie verwenden.
+
 ### Themenquelle „Was Caster sich wünschen“ (Alexander, 24.12.2026)
 Diese acht Gedanken fließen in neue Beiträge ein, etwa EINER pro Woche:
 1. Caster hoffen bei jedem, der reinkommt, dass er der Richtige ist.
