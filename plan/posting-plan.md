@@ -30,6 +30,11 @@ Die Abend-Story „Neu im Feed“ nimmt an solchen Tagen das eigene Reel, wenn s
 ### Serie „Echt oder KI?“ (Alexander, 22.12.2026)
 Der Titel „ECHT ODER KI?“ bleibt für diese Reihe IMMER gleich, bei Reels und Karussells: als gelbes Label auf dem Startbild und in der Caption (Hashtag #echtoderki). Nicht umbenennen, nicht abwandeln. Der Hook darunter wechselt. Merkmal der Reihe: Alex ist Schauspieler UND Informatiker und nutzt KI selbst. Zahlen nur mit geprüfter Quelle.
 
+**Talking-Head-Reihe (Alexander, 26.12.2026 freigegeben):** Das Badewannen-Reel (23.12.) lief als zweitbester Beitrag, darum wird „Echt oder KI?“ eine Talking-Head-Reihe von Alex.
+- Drehplan (So): Bis auf Weiteres ist REEL 2 im Drehplan IMMER eine Folge „Echt oder KI?“ als Talking-Head (Alex spricht in die Kamera, 30–45 s, CTA Folgen). Dazu 3 Hook-Varianten zum Split-Test: gleicher Inhalt, nur die ersten 3 Sekunden anders (Text-, Verbal- und Visual-Hook je Variante). Alex dreht alle drei Anfänge, sie laufen als Test-Reels, die Variante mit der niedrigsten Skip-Rate schaltet er für die Follower frei.
+- Erste Folge kommt im Drehplan vom So 27.12.2026, Ziel: Alex postet sie am Di 29.12.2026 selbst.
+- Di 29.12.2026: KEIN Sondertag mehr. „Camera Catalyst“ wird NICHT für Follower freigeschaltet (Test-Reel schwach: 107 Reichweite, 82 % Skip; Alexander, 26.12.2026). Postet Alex an dem Tag sein Talking-Head-Reel, gilt „Vorrang für Alex' eigene Reels“ und das Story-Reel entfällt. Sonst läuft das Story-Reel normal (CTA laut Verkaufs-Quote).
+
 ### Themenquelle „Was Caster sich wünschen“ (Alexander, 24.12.2026)
 Diese acht Gedanken fließen in neue Beiträge ein, etwa EINER pro Woche:
 1. Caster hoffen bei jedem, der reinkommt, dass er der Richtige ist.
@@ -170,7 +175,6 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Do 24.12.2026 – Bilder-Reel Frohe Weihnachten (statt Donnerstags-Format)
 - Fr 25.12.2026 – KEIN Feed-Post (1. Weihnachtstag; Ergebnis-Freitag fällt aus, das normale Karussell läuft wieder ab dem nächsten Freitag, der hier nicht als Sondertag steht)
 - Mo 28.12.2026 – Karussell „2027 wird dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2026-12-28_kamera-jahr-start/)
-- Di 29.12.2026 – Reel „Camera Catalyst“ (statt Story-Reel, CTA: Folgen; läuft seit 25.12. als Test-Reel, Alexander schaltet es selbst in der App frei, KEIN zweiter Upload, posts/2026-12-29_camera-catalyst/)
 - Mi 30.12.2026 – Karussell „Echt oder KI?“, Hook „Keiner will von KI-Models kaufen?“ (statt KI & Acting Radar, CTA: Folgen, posts/2026-12-30_echt-oder-ki/)
 - Do 31.12.2026 – Karussell „Gagen-Check: Wer verdient was vor der Kamera?“ um 12:30 (statt Drehstart-Radar, CTA: Folgen, posts/2026-12-31_gagen-check/, Medien-Commit 78ea9da)
 - Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag)
