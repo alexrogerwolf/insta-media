@@ -177,12 +177,12 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Mi 23.12.2026 – Badewannen-Reel um 08:30, Serie „Echt oder KI?“ (statt KI & Acting Radar, posts/2026-12-23_badewanne-reel/)
 - Do 24.12.2026 – Bilder-Reel Frohe Weihnachten (statt Donnerstags-Format)
 - Fr 25.12.2026 – KEIN Feed-Post (1. Weihnachtstag; Ergebnis-Freitag fällt aus, das normale Karussell läuft wieder ab dem nächsten Freitag, der hier nicht als Sondertag steht)
-- Mo 28.12.2026 – Karussell „2027 wird dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2026-12-28_kamera-jahr-start/)
+- Mo 28.12.2026 – Karussell „2027 wird dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2026-12-28_kamera-jahr-start_neuer-look/)
 - Mi 30.12.2026 – Karussell „Echt oder KI?“, Hook „Keiner will von KI-Models kaufen?“ (statt KI & Acting Radar, CTA: Folgen, posts/2026-12-30_echt-oder-ki/)
 - Do 31.12.2026 – Karussell „Gagen-Check: Wer verdient was vor der Kamera?“ um 12:30 (statt Drehstart-Radar, CTA: Folgen, posts/2026-12-31_gagen-check/, Medien-Commit 78ea9da)
 - Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag)
-- Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr/)
-- Do 07.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ (statt Unaware-Karussell, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell/)
+- Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr_neuer-look/)
+- Do 07.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ (statt Unaware-Karussell, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell_neuer-look/)
 - Fr 08.01.2027 – Feedback-Reel Jarka Weisbach um 17:27 (statt Ergebnis-Freitag, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, @von_tempelhoff_fotografie im Reel markieren, posts/2027-01-08_feedback-jarka/, Medien-Commit b061453)
 - Sa 09.01.2027 – Casting Radar um 10:07 (weil der Sonntag 10.01. mit dem Feedback-Reel Bernd belegt ist; CTA: Masterclass/CAST, eigene Einmal-Aufgabe). Das Bilder-Reel „Neues Jahr, neues Material“ ist auf Fr 15.01. verschoben.
 - So 10.01.2027 – Feedback-Reel Bernd Reichert um 10:07 (statt Casting Radar, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-15_feedback-bernd/, Medien-Commit b061453)
@@ -201,9 +201,9 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 | 16.01.2027 | GVL-Reel | posts/2026-12-16_gvl/ |
 | 23.01.2027 | Bilder-Reel Dein Casting-Ziel 2027 | posts/2027-01-23_bilder-reel/ |
 | 30.01.2027 | Reel Collide | posts/2026-12-17_showreel-collide/ |
-| 06.02.2027 | Karussell Sätze | posts/2026-12-19_saetze/ |
+| 06.02.2027 | Karussell Sätze | posts/2026-12-19_saetze_neuer-look/ |
 | 13.02.2027 | Reel Erwartungen | posts/2026-12-20_acting-erwartungen/ |
-| 20.02.2027 | GVL-Karussell | posts/2026-12-18_gvl-karussell/ |
+| 20.02.2027 | GVL-Karussell | posts/2026-12-18_gvl-karussell_neuer-look/ |
 | 27.02.2027 | Reel Hirschbiegel | posts/2026-12-28_showreel-hirschbiegel/ |
 | 06.03.2027 | Bilder-Reel Warum deine Agentur nicht anruft | posts/2026-12-27_bilder-reel/ |
 | 13.03.2027 | Reel George | posts/2026-12-25_showreel-george/ |
