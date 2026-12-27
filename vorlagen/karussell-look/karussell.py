@@ -330,7 +330,7 @@ def folie_casting(s):
 
 def folie_cta(s, song):
     bild, d = flaeche()
-    zeile1, zeile2 = CTA[s.get("cta", "folgen")]
+    zeile1, zeile2 = s.get("cta_zeilen") or CTA[s.get("cta", "folgen")]
     zielgruppe = s.get("zielgruppe", ZIELGRUPPE)
     ziel_groesse = 29 if len(zielgruppe) < 90 else 25
     titel = Titel(s["titel"], 68, 920, 250)

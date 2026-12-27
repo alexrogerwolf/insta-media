@@ -1,0 +1,36 @@
+[
+ {
+  "art": "start",
+  "foto": "sakko-zeigefinger.jpg",
+  "titel": "DU WIRST, WAS DU *SCROLLST.*"
+ },
+ {
+  "art": "text",
+  "titel": "KNIE ZITTERN? SUPER. DANN HAST DU WENIGSTENS *RHYTHMUS.*",
+  "gelb": true
+ },
+ {
+  "art": "foto",
+  "foto": "schwarz-lacht-arme.jpg",
+  "titel": "REGIE FÜHRST DU. NICHT DEIN INNERER *KRITIKER.*"
+ },
+ {
+  "art": "foto",
+  "foto": "tennis-gruen.jpg",
+  "titel": "WER STEHT WIE EIN BÜGELBRETT, BEWEGT *NIEMANDEN.*"
+ },
+ {
+  "art": "schluss",
+  "foto": "polo-blau-portrait.jpg",
+  "label": "UND JETZT?",
+  "titel": "*Du.*",
+  "mitmach": "Du willst, dass Caster dich nicht mehr übersehen? 15 Minuten mit mir, gratis, ohne Verkaufsshow.",
+  "cta": "call",
+  "zielgruppe": "Bis zu 960 € Förderung über die GVL",
+  "gesicht": [
+   0.5,
+   0.27,
+   0.62
+  ]
+ }
+]

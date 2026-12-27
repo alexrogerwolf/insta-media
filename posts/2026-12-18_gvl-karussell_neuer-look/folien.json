@@ -1,0 +1,80 @@
+[
+ {
+  "art": "start",
+  "foto": "sakko-arme-verschraenkt.jpg",
+  "label": "FÖRDERUNG",
+  "titel": "*BIS ZU 960 €* FÜR DEIN COACHING.",
+  "text": "Die GVL zahlt mit. Teilweise bekommst du meine Hilfe umsonst."
+ },
+ {
+  "art": "text",
+  "titel": "GUTES COACHING IST EINE *INVESTITION.*",
+  "text": "Viele zögern wegen des Geldes. Verständlich. Aber was, wenn ein Teil davon gar nicht von dir kommen muss?"
+ },
+ {
+  "art": "text",
+  "titel": "DIE GVL *ZAHLT MIT.*",
+  "gelb": true,
+  "label": "#1 DIE GVL",
+  "text": "Die GVL fördert die Weiterbildung von ausübenden Künstlern. Mein Coaching wird mit bis zu 960 € brutto gefördert."
+ },
+ {
+  "art": "text",
+  "titel": "MEINE HILFE, TEILWEISE *UMSONST.*",
+  "label": "#2 DEIN VORTEIL",
+  "text": "Je nach Coaching übernimmt die Förderung einen großen Teil der Kosten. Du investierst in dich und zahlst deutlich weniger."
+ },
+ {
+  "art": "text",
+  "titel": "FÜR DICH, WENN DU *VOR DIE KAMERA* WILLST.",
+  "label": "#3 FÜR WEN",
+  "text": "Schauspieler, Models, Werbegesichter, Newcomer wie Best Ager. Ob du förderfähig bist, klären wir gemeinsam."
+ },
+ {
+  "art": "foto",
+  "foto": "sofa-tablet.jpg",
+  "titel": "Dein Kanal *bucht dir Jobs.*",
+  "fx": 0.5,
+  "label": "#4 DEIN SOCIAL KANAL",
+  "text": "Ich mache eine komplette Social-Media-Analyse und baue deinen Kanal neu auf, so dass er für dich arbeitet. Und ich zeig dir, wie du damit Jobs buchst.",
+  "zoom": 1.35,
+  "fy": 0.95
+ },
+ {
+  "art": "text",
+  "titel": "MIT *KI* EINEN SCHRITT VORAUS.",
+  "label": "#5 DER UNTERSCHIED",
+  "text": "Ich zeig dir, wie du KI für Content, Bewerbungen und Sichtbarkeit nutzt. Das macht den Unterschied, die meisten haben das noch nicht verstanden."
+ },
+ {
+  "art": "foto",
+  "foto": "studio-schwarz-arme.jpg",
+  "titel": "Dein *kompletter* Auftritt.",
+  "label": "#6 ALLES AUS EINER HAND",
+  "text": "Sedcard, eCastings, Kamera-Präsenz, Bewerbungsstrategie. Mit 1:1-Mentoring persönlich, meinem Online-Kurs und dem Wissen aus meinen 6 Büchern."
+ },
+ {
+  "art": "text",
+  "titel": "DIE BESTE AUSREDE IST *WEG.*",
+  "gelb": true,
+  "label": "MERKSATZ",
+  "text": "„Zu teuer“ zählt nicht mehr. Jetzt zählt nur noch, ob du willst."
+ },
+ {
+  "art": "schluss",
+  "foto": "brille-lacht.jpg",
+  "label": "FÖRDERUNG",
+  "titel": "Willst du *gefördert* durchstarten?",
+  "mitmach": "Schreib mir CAST in die Kommentare oder per DM. Ich zeig dir, welches Coaching passt und ob die GVL-Förderung für dich gilt.",
+  "cta_zeilen": [
+   "15 MIN. GRATIS MIT MIR",
+   "Kommentiere CAST, ich melde mich bei dir."
+  ],
+  "zielgruppe": "Oder hol dir direkt deinen Termin: calendly.com/alexrogerwolf/30min",
+  "gesicht": [
+   0.5,
+   0.42,
+   0.42
+  ]
+ }
+]

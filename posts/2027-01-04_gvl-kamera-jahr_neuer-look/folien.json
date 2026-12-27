@@ -1,0 +1,55 @@
+[
+ {
+  "art": "start",
+  "foto": "schwarz-haende-gefaltet.jpg",
+  "label": "FÖRDERUNG 2027",
+  "titel": "BIS ZU *960 €* FÜR DEIN KAMERA-JAHR.",
+  "text": "Ein großer Teil muss nicht von dir kommen."
+ },
+ {
+  "art": "text",
+  "titel": "„COACHING IST MIR *ZU TEUER.“*",
+  "label": "NEUES JAHR",
+  "text": "Verstehe ich total.|Aber hast du schon mal geschaut,|wer mitzahlt?"
+ },
+ {
+  "art": "text",
+  "titel": "DIE GVL *ZAHLT MIT.*",
+  "gelb": true,
+  "label": "#1 DIE GVL",
+  "text": "Die GVL fördert Einzelcoaching für ausübende Künstler:||12 Coaching-Stunden à 80 € innerhalb von 6 Monaten. Das sind bis zu 960 €."
+ },
+ {
+  "art": "text",
+  "titel": "JANUAR IST DER *BESTE START.*",
+  "label": "#2 WARUM JETZT",
+  "text": "Die Förderung läuft über 6 Monate.||Startest du im Januar, begleite ich dich bis in den Sommer. Du gehst mit Plan durchs halbe Jahr, nicht mit Hoffnung."
+ },
+ {
+  "art": "text",
+  "titel": "FÜR DICH, WENN DU *SCHON GEDREHT* HAST.",
+  "label": "#3 FÜR WEN",
+  "text": "Du bist bei der GVL gemeldet, zum Beispiel weil du schon vor der Kamera standst? Dann lohnt sich ein Blick.||Wichtig: Die Förderung wird vor dem Start beantragt. Ob du förderfähig bist, klären wir gemeinsam."
+ },
+ {
+  "art": "foto",
+  "foto": "lacht-navy-sakko.jpg",
+  "titel": "Hätte ich das *früher* gewusst.",
+  "label": "MEIN WEG",
+  "text": "Ich hab am Anfang alles allein bezahlt und allein ausprobiert.|Heute würde ich mir viel früher einen Coach suchen. Erst recht, wenn jemand mitzahlt."
+ },
+ {
+  "art": "schluss",
+  "foto": "schwarz-gruen-hand-kinn.jpg",
+  "label": "DEIN KAMERA-JAHR",
+  "titel": "Willst du *gefördert* durchstarten?",
+  "mitmach": "Speicher dir das und schick's an jemanden, der das Geld gut brauchen kann.",
+  "cta": "call",
+  "zielgruppe": "Ich mache Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit, mehr Jobs zu buchen.",
+  "gesicht": [
+   0.49,
+   0.23,
+   0.5
+  ]
+ }
+]

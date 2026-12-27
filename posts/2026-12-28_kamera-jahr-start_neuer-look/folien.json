@@ -1,0 +1,55 @@
+[
+ {
+  "art": "start",
+  "foto": "schwarz-lacht-arme.jpg",
+  "label": "ZWISCHEN DEN JAHREN",
+  "titel": "2027 WIRD DEIN *KAMERA-JAHR.*",
+  "text": "Oder wieder ein Jahr warten?"
+ },
+ {
+  "art": "text",
+  "titel": "WARTEN IST *KEIN PLAN.*",
+  "label": "EHRLICH GESAGT",
+  "text": "Im Januar warten viele|auf den richtigen Moment.|Im März warten sie immer noch."
+ },
+ {
+  "art": "text",
+  "titel": "NIMM DIR|*5 MINUTEN.*",
+  "gelb": true,
+  "label": "3 FRAGEN AN DICH",
+  "text": "1. Was willst du 2027 vor der Kamera erreichen?||2. Was hat dich 2026 aufgehalten?||3. Wer hilft dir dabei, dass es diesmal klappt?"
+ },
+ {
+  "art": "text",
+  "titel": "WER IM JANUAR STARTET, IST *FRÜHER BEREIT.*",
+  "label": "FAKT IST",
+  "text": "Typ, Sedcard, Casting-Routine: Das baust du nicht in einer Woche.||Wer jetzt anfängt, ist startklar, wenn die anderen gerade erst aufwachen."
+ },
+ {
+  "art": "foto",
+  "foto": "business-telefon-koffer.jpg",
+  "titel": "Ich hab's *allein* versucht.",
+  "label": "MEIN WEG",
+  "text": "Als Quereinsteiger hab ich viel zu lange|alles selbst ausprobiert.|Mehr als 200 Produktionen später weiß ich:|Mit Plan geht's viel schneller."
+ },
+ {
+  "art": "text",
+  "titel": "WIR MACHEN DEINEN *PLAN FÜR 2027.*",
+  "label": "MEIN JANUAR-START",
+  "text": "Im Januar starte ich mit neuen Leuten ins Coaching: Typ, Sedcard, Castings, Kamera-Präsenz.||Gut zu wissen: Die GVL kann dein Coaching mit bis zu 960 € fördern."
+ },
+ {
+  "art": "schluss",
+  "foto": "sw-nadelstreifen.jpg",
+  "label": "DEIN NÄCHSTER SCHRITT",
+  "titel": "Lass uns deinen *Januar-Start* planen.",
+  "mitmach": "Schick das an jemanden, der 2027 endlich loslegen will.",
+  "cta": "call",
+  "zielgruppe": "Ich mache Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit, mehr Jobs zu buchen.",
+  "gesicht": [
+   0.48,
+   0.28,
+   0.56
+  ]
+ }
+]

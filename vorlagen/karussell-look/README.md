@@ -14,13 +14,13 @@ Liste mit 2 bis 10 Folien, siehe beispiel.json (die Texte dort sind nur Platzhal
 
 | art | Felder | wofür |
 |---|---|---|
-| start | foto, label, titel | Startfolie: Foto vollflächig, Label = Name des Formats |
+| start | foto, label, titel, text? | Startfolie: Foto vollflächig, Label = Name des Formats |
 | foto | foto, titel, label?, text? | Aussage auf Foto |
 | text | titel, label?, text?, gelb? | Aussage auf Schwarz oder Gelb |
 | zahl | zahl, titel, text?, quelle?, gelb? | eine große Zahl mit Quelle |
 | info | label, titel, text, move?, move_titel?, quelle? | eine Neuerung im Radar; `move` nur, wenn die Folie den einen Tipp tragen darf |
 | casting | label, titel, zeilen, quelle? | ein Inserat, Zeilen = [Name, Wert, gelb?] |
-| schluss | foto, label, titel, mitmach, cta, zielgruppe? | cta = folgen, call oder masterclass |
+| schluss | foto, label, titel, mitmach, cta, zielgruppe? | cta = folgen, call oder masterclass; `cta_zeilen` = [groß, klein] für einen eigenen Text im gelben Kasten |
 
 Foto-Feineinstellung: `fx`, `fy` (0 bis 1, Ausschnitt), `zoom`; auf der Schlussfolie `gesicht` = [Mitte x, Mitte y, Größe], relativ zum Foto. Fotos liegen in fotos/pool/, Regeln in fotos/pool/README.md.
 
