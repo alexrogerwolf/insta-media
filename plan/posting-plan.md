@@ -179,7 +179,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Do 24.12.2026 – Bilder-Reel Frohe Weihnachten (statt Donnerstags-Format)
 - Fr 25.12.2026 – KEIN Feed-Post (1. Weihnachtstag; Ergebnis-Freitag fällt aus, das normale Karussell läuft wieder ab dem nächsten Freitag, der hier nicht als Sondertag steht)
 - Mo 28.12.2026 – Karussell „2027 wird dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2026-12-28_kamera-jahr-start_neuer-look/)
-- Di 29.12.2026 – Karussell „KI & Kamera“ um 17:19: Workbook „Finde den Star in dir mit KI“ + Onlinekurs „Creator Confidence“ (statt Story-Reel, CTA: kibuzzer.com, posts/2026-12-29_ki-buch-kurs/, eigene Einmal-Aufgabe)
+- Di 29.12.2026 – Karussell „KI & Kamera“ um 17:19: Workbook „Finde den Star in dir mit KI“ + Onlinekurs „Creator Confidence“ (statt Story-Reel, CTA: „Kommentiere KI“, einmalige Ausnahme vom Stichwort CAST auf Wunsch von Alexander, 28.12.2026, posts/2026-12-29_ki-buch-kurs_codewort-ki/, eigene Einmal-Aufgabe)
 - Mi 30.12.2026 – Karussell „Echt oder KI?“, Hook „Keiner will von KI-Models kaufen?“ (statt KI & Acting Radar, CTA: Folgen, posts/2026-12-30_echt-oder-ki/)
 - Do 31.12.2026 – Karussell „Gagen-Check: Wer verdient was vor der Kamera?“ um 12:30 (statt Drehstart-Radar, CTA: Folgen, posts/2026-12-31_gagen-check/, Medien-Commit 78ea9da)
 - Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag)
