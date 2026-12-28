@@ -1,4 +1,4 @@
-# Posting-Plan @alexrogerwolf (Stand 24.12.2026; neu: Themenquelle „Was Caster sich wünschen“, mehr Social Media, neuer Karussell-Look)
+# Posting-Plan @alexrogerwolf (Stand 29.12.2026; neu: mindestens jeder dritte Feed-Post ist ein Sprech-Reel; davor: Themenquelle „Was Caster sich wünschen“, mehr Social Media, neuer Karussell-Look)
 
 Alle geplanten Aufgaben lesen diese Datei vor dem Posten:
 https://raw.githubusercontent.com/alexrogerwolf/insta-media/main/plan/posting-plan.md
@@ -8,6 +8,28 @@ Bei Widerspruch zu älteren Vorlagen (Radar-Ablauf.md, Bilder-Reel-Ablauf.md, ct
 - Genau 1 Feed-Post pro Tag (Karussell oder Reel). Storys zählen nicht.
 - Steht ein Datum unten unter „Sondertage“, postet das normale Format an diesem Tag NICHT.
 - Wenig Werbung im Feed: siehe „Verkaufs-Quote“.
+
+### Mindestens jeder dritte Feed-Post ist ein Sprech-Reel (Alexander, 28.12.2026)
+Alexander: „mach es bitte immer so, dass die Reels mindestens jeden dritten Post kommen“, „also wo man mich sprechen sieht“.
+- SPRECH-REEL = Alex ist im Bild und spricht in die Kamera. Bilder-Reels, Showreel-/Filmszenen, Tafel-Story-Reels und Kunden-Feedback-Reels zählen NICHT.
+- Zwischen zwei Sprech-Reels liegen höchstens zwei andere Feed-Posts. Storys und Test-Reels zählen nicht mit.
+- Feste Termine, alle drei Tage: 03.01. · 06.01. · 09.01. · 12.01. · 15.01. · 18.01. · 21.01. · 24.01. · 27.01. · 30.01.2027, danach im selben Abstand weiter. Uhrzeit 17:27.
+- Trifft ein Termin auf einen fest zugesagten Post, kommt das Sprech-Reel einen Tag FRÜHER und der Abstand zählt ab da neu.
+- BELEGT ist ein Termin, wenn das Reel unter „Sondertage“ steht. OFFEN heißt: Es gibt noch kein Video. An offenen Terminen läuft das normale Format des Tages, damit kein Tag leer bleibt.
+
+| Offener Termin | Video hochladen bis | Vorgesehenes Skript (/mnt/project-files/drehplan/) | Läuft, solange kein Video da ist |
+|---|---|---|---|
+| Di 12.01.2027 | So 10.01. | „Echt oder KI? Eine KI hat kein Lampenfieber“ (Drehplan 27.12.) | Bilder-Reel Januar-Start |
+| Fr 15.01.2027 | Mi 13.01. | „Zwei Jahre später war das Geld weg“ (Drehplan 27.12.) | Bilder-Reel Neues Jahr, neues Material |
+| Mo 18.01.2027 | Sa 16.01. | „Der Moment, in dem ich aufhören wollte“ (Drehplan 20.12.) | Social Media Radar |
+| Do 21.01.2027 | Di 19.01. | „Da sein bringt nix“ (Drehplan 20.12.) | Drehstart-Radar |
+| So 24.01.2027 | Fr 22.01. | neu, aus dem Drehplan vom 03.01. | Casting Radar |
+| Mi 27.01.2027 | Mo 25.01. | neu, aus dem Drehplan vom 03.01. | KI & Acting Radar |
+| Sa 30.01.2027 | Do 28.01. | neu, aus dem Drehplan vom 10.01. | Reel Collide |
+
+Kommt ein neues Sprech-Video von Alex (Projekt oder meine videos/Rohvideos): im Standard schneiden (/channel_private/reel-schnitt-standard.md), auf den nächsten offenen Termin legen, Sondertag-Zeile mit Medien-Commit eintragen, Einmal-Aufgabe anlegen, Zeile oben streichen. Das verdrängte Format rückt auf einen freien Tag derselben Woche: Casting Radar und KI & Acting Radar sollen jede Woche laufen. Ein verdrängtes Bilder-Reel hängt hinten an die Samstags-Warteschlange, auch in test-reels.md. Dreht Alex ein anderes Thema als vorgesehen, gilt sein Video.
+Das Story-Reel am Dienstag schneidet KEINE Rohvideos von Alex selbst und nimmt keine fertigen Sprech-Reels. Es baut nur Tafeln.
+Der Drehplan (So) liefert ab 03.01.2027 so viele Sprech-Reels, dass die offenen Termine der nächsten zwei Wochen gedeckt sind (meist zwei bis drei pro Woche), und nennt je Reel Termin und Hochlade-Frist. Schon geschriebene, noch nicht gedrehte Skripte zuerst nennen statt neue zu schreiben.
 
 ### Vorrang für Alex' eigene Reels (Alexander, 22.12.2026)
 Ist heute schon ein normales Reel von Alex online (selbst in der App gepostet oder als Extra-Reel eingeplant), fällt der geplante Feed-Post an diesem Tag AUS. Grund: Seine eigenen Talking-Head-Reels laufen besser als die Karussells, zwei Posts am Tag nehmen sich Reichweite weg.
@@ -24,7 +46,7 @@ Diese Prüfung macht JEDE wiederkehrende Feed-Aufgabe vor dem Bauen und noch ein
 3. Test-Reels zählen NICHT. Sie stehen in derselben Liste, darum abziehen: Media-IDs aus /channel_private/test-reel-log.md und Reels, deren Caption zu einem heute fälligen Test-Reel aus plan/test-reels.md gehört. Storys zählen auch nicht.
 4. Bleibt ein Reel übrig: NICHT posten. Kein Ersatz am selben Tag, nächste Woche läuft das Format normal weiter. Hat Alex das Reel selbst gepostet und es steht noch nicht im extra-reel-log.md, dort anhängen: „- <JJJJ-MM-TT> Reel selbst gepostet: <Anfang der Caption> – Media-ID <id>“. PushNotification: „<Format> entfällt heute, dein eigenes Reel hat Vorrang.“ Ende.
 5. Ist die Windsor-Abfrage nicht möglich, nur nach dem Log entscheiden.
-Ausnahme: fertige Posts mit eigener, fest terminierter Aufgabe (28.12., 04.01., 07.01., 06.02., 20.02.) laufen trotzdem. Das Karussell am 30.12. prüft selbst.
+Ausnahme: fertige Posts mit eigener, fest terminierter Aufgabe (28.12., 04.01., 16.01., 06.02., 20.02.) laufen trotzdem. Das Karussell am 30.12. prüft selbst.
 Die Abend-Story „Neu im Feed“ nimmt an solchen Tagen das eigene Reel, wenn seine Dateien im Repo liegen. Sonst entfällt sie.
 
 ### Serie „Echt oder KI?“ (Alexander, 22.12.2026)
@@ -141,7 +163,7 @@ n = (Tage seit 2026-12-17) / 7, davon der Rest bei Teilung durch 3:
 - Rest 0 → Unaware-Karussell (Haupt-CTA Folgen)
 - Rest 1 → Veröffentlichungs-Radar (Haupt-CTA Folgen)
 - Rest 2 → Drehstart-Radar (Haupt-CTA Folgen)
-Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag Gagen-Check, Drehstart entfällt) · 07.01. Unaware · 14.01. Veröffentlichung · 21.01. Drehstart
+Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag Gagen-Check, Drehstart entfällt) · 07.01. (Sondertag Casting Radar, Unaware entfällt) · 14.01. Veröffentlichung · 21.01. Drehstart
 
 ## Test-Reels (Alexander, 16.12.2026)
 - Vorproduzierte Reels (Samstags-Warteschlange + Reel-Sondertage) laufen 3 Tage vorher als Test-Reel (nur Nicht-Follower). Am Posttag schaltet Alexander sie selbst in der App für Follower frei; KEIN zweiter Upload. Liste: plan/test-reels.md. Ausnahme 19.12. Casting-Flaute: normaler Post (neue Version).
@@ -183,17 +205,19 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Mi 30.12.2026 – Karussell „Echt oder KI?“, Hook „Keiner will von KI-Models kaufen?“ (statt KI & Acting Radar, CTA: Folgen, posts/2026-12-30_echt-oder-ki/)
 - Do 31.12.2026 – Karussell „Gagen-Check: Wer verdient was vor der Kamera?“ um 12:30 (statt Drehstart-Radar, CTA: Folgen, posts/2026-12-31_gagen-check/, Medien-Commit 78ea9da)
 - Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag)
+- Sa 02.01.2027 – Casting Radar um 10:07 (statt Bilder-Reel „2027 wird dein Kamera-Jahr“, weil am So 03.01. ein Sprech-Reel läuft; CTA: Masterclass/CAST, eigene Einmal-Aufgabe)
+- So 03.01.2027 – Sprech-Reel „300 Euro“ um 17:27 (statt Casting Radar, das läuft am 02.01.; CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-19_300-euro/, Medien-Commit 1576bea, eigene Einmal-Aufgabe)
 - Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr_neuer-look/)
-- Di 05.01.2027 – Talking-Head-Reel „Palmenblatt“ um 17:27 (statt Story-Reel, CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-05_palmenblatt/, Medien-Commit df2c4bb, eigene Einmal-Aufgabe)
-- Do 07.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ (statt Unaware-Karussell, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell_neuer-look/)
+- Di 05.01.2027 – KI & Acting Radar um 17:19 (statt Story-Reel, weil am Mi 06.01. ein Sprech-Reel läuft; CTA: Folgen, eigene Einmal-Aufgabe)
+- Mi 06.01.2027 – Sprech-Reel „Palmenblatt“ um 17:27 (statt KI & Acting Radar, das läuft am 05.01.; CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-05_palmenblatt/, Medien-Commit df2c4bb, eigene Einmal-Aufgabe)
+- Do 07.01.2027 – Casting Radar um 17:21 (statt Unaware-Karussell, weil am Sa 09.01. ein Sprech-Reel und am So 10.01. das Feedback-Reel Bernd läuft; CTA: Masterclass/CAST, eigene Einmal-Aufgabe). Das Quereinsteiger-Karussell ist auf Sa 16.01. verschoben.
 - Fr 08.01.2027 – Feedback-Reel Jarka Weisbach um 17:27 (statt Ergebnis-Freitag, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, @von_tempelhoff_fotografie im Reel markieren, posts/2027-01-08_feedback-jarka/, Medien-Commit b061453)
-- Sa 09.01.2027 – Casting Radar um 10:07 (weil der Sonntag 10.01. mit dem Feedback-Reel Bernd belegt ist; CTA: Masterclass/CAST, eigene Einmal-Aufgabe). Das Bilder-Reel „Neues Jahr, neues Material“ ist auf Fr 15.01. verschoben.
+- Sa 09.01.2027 – Sprech-Reel „Null Euro Gage“ um 17:27 (statt Casting Radar, das läuft am 07.01.; CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-26_null-euro-gage/, Medien-Commit cb10823, eigene Einmal-Aufgabe). Das Bilder-Reel „Neues Jahr, neues Material“ ist auf Fr 15.01. verschoben.
 - So 10.01.2027 – Feedback-Reel Bernd Reichert um 10:07 (statt Casting Radar, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-15_feedback-bernd/, Medien-Commit b061453)
 - Di 12.01.2027 – Bilder-Reel „Januar-Start“ (statt Story-Reel, CTA: Call, posts/2027-01-12_januar-start-reel/)
 - Fr 15.01.2027 – Bilder-Reel „Neues Jahr, neues Material“ (statt Ergebnis-Freitag; Test-Reel am 12.01., Alex schaltet es am 15.01. selbst frei; CTA: Folgen, posts/2027-01-17_bilder-reel/). Kein zusätzliches Casting Radar, das nächste kommt normal am So 17.01.
-- Di 19.01.2027 – Talking-Head-Reel „300 Euro“ um 17:27 (statt Story-Reel, CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-19_300-euro/, Medien-Commit 1576bea, eigene Einmal-Aufgabe)
+- Sa 16.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ um 12:30 (statt GVL-Reel, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell_neuer-look/, eigene Einmal-Aufgabe)
 - Fr 22.01.2027 – Ergebnis-Freitag als Feedback-Reel Bettina Nengelken um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-22_feedback-bettina/, Medien-Commit b061453)
-- Di 26.01.2027 – Talking-Head-Reel „Null Euro Gage“ um 17:27 (statt Story-Reel, CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-26_null-euro-gage/, Medien-Commit cb10823, eigene Einmal-Aufgabe)
 - Fr 29.01.2027 – Ergebnis-Freitag als Feedback-Reel Tobias Enge um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-29_feedback-tobias/, Medien-Commit b061453)
 
 ## Samstags-Warteschlange (vorproduziert)
@@ -201,9 +225,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 |---|---|---|
 | 19.12.2026 | Bilder-Reel Casting-Flaute | posts/2026-12-21_bilder-reel/ |
 | 26.12.2026 | Reel Gut zu Vögln | posts/2026-12-26_acting-gutzuvoegln/ |
-| 02.01.2027 | Bilder-Reel 2027 wird dein Kamera-Jahr | posts/2027-01-02_bilder-reel/ |
 | 15.01.2027 (Fr, statt Sa 09.01.) | Bilder-Reel Neues Jahr, neues Material | posts/2027-01-17_bilder-reel/ |
-| 16.01.2027 | GVL-Reel | posts/2026-12-16_gvl/ |
 | 23.01.2027 | Bilder-Reel Dein Casting-Ziel 2027 | posts/2027-01-23_bilder-reel/ |
 | 30.01.2027 | Reel Collide | posts/2026-12-17_showreel-collide/ |
 | 06.02.2027 | Karussell Sätze | posts/2026-12-19_saetze_neuer-look/ |
@@ -227,5 +249,6 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 | 12.06.2027 | Bilder-Reel Self-Tape in 10 Minuten | posts/2027-01-26_bilder-reel/ |
 | 19.06.2027 | Bilder-Reel Subtext – zwei Takes | posts/2027-01-29_bilder-reel/ |
 | 26.06.2027 | Bilder-Reel Präsenz-Übung 30 Sekunden | posts/2027-02-04_bilder-reel/ |
+| 03.07.2027 | GVL-Reel | posts/2026-12-16_gvl/ |
 
 Danach ist die Warteschlange leer – neue fertige Posts hinten anhängen.

@@ -18,10 +18,9 @@ die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet
 | 23.12.2026 | 26.12.2026 | Reel Gut zu Vögln | 2026-12-26_acting-gutzuvoegln |
 | 25.12.2026 | NICHT freischalten (Test schwach, Alexander 26.12.2026) | Reel Camera Catalyst (am 25.12. direkt aus dem Chat als Test-Reel gepostet) | 2026-12-29_camera-catalyst |
 | 29.12.2026 | 01.01.2027 | Reel Rollen-Mix | 2027-01-01_acting-rollenmix |
-| 30.12.2026 | 02.01.2027 | Bilder-Reel 2027 wird dein Kamera-Jahr | 2027-01-02_bilder-reel |
+| 30.12.2026 | NICHT freischalten (am 02.01.2027 läuft das Casting Radar, Plan-Umbau 28.12.2026) | Bilder-Reel 2027 wird dein Kamera-Jahr | 2027-01-02_bilder-reel |
 | 09.01.2027 | 12.01.2027 | Bilder-Reel Januar-Start | 2027-01-12_januar-start-reel |
 | 12.01.2027 | 15.01.2027 | Bilder-Reel Neues Jahr, neues Material | 2027-01-17_bilder-reel |
-| 13.01.2027 | 16.01.2027 | GVL-Reel | 2026-12-16_gvl |
 | 20.01.2027 | 23.01.2027 | Bilder-Reel Dein Casting-Ziel 2027 | 2027-01-23_bilder-reel |
 | 27.01.2027 | 30.01.2027 | Reel Collide | 2026-12-17_showreel-collide |
 | 10.02.2027 | 13.02.2027 | Reel Erwartungen | 2026-12-20_acting-erwartungen |
@@ -43,5 +42,6 @@ die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet
 | 09.06.2027 | 12.06.2027 | Bilder-Reel Self-Tape in 10 Minuten | 2027-01-26_bilder-reel |
 | 16.06.2027 | 19.06.2027 | Bilder-Reel Subtext – zwei Takes | 2027-01-29_bilder-reel |
 | 23.06.2027 | 26.06.2027 | Bilder-Reel Präsenz-Übung 30 Sekunden | 2027-02-04_bilder-reel |
+| 30.06.2027 | 03.07.2027 | GVL-Reel | 2026-12-16_gvl |
 
 Neue Reels für die Samstags-Warteschlange: hier eine Zeile anhängen (Test-Reel 3 Tage vorher, meist Mittwoch, Freischalten am Posttag) statt einer eigenen Posting-Aufgabe.
