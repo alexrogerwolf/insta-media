@@ -193,7 +193,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Fr 15.01.2027 – Bilder-Reel „Neues Jahr, neues Material“ (statt Ergebnis-Freitag; Test-Reel am 12.01., Alex schaltet es am 15.01. selbst frei; CTA: Folgen, posts/2027-01-17_bilder-reel/). Kein zusätzliches Casting Radar, das nächste kommt normal am So 17.01.
 - Di 19.01.2027 – Talking-Head-Reel „300 Euro“ um 17:27 (statt Story-Reel, CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-19_300-euro/, Medien-Commit 1576bea, eigene Einmal-Aufgabe)
 - Fr 22.01.2027 – Ergebnis-Freitag als Feedback-Reel Bettina Nengelken um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-22_feedback-bettina/, Medien-Commit b061453)
-- Di 26.01.2027 – Talking-Head-Reel „Null Euro Gage“ um 17:27 (statt Story-Reel, CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-26_null-euro-gage/, Medien-Commit 1576bea, eigene Einmal-Aufgabe)
+- Di 26.01.2027 – Talking-Head-Reel „Null Euro Gage“ um 17:27 (statt Story-Reel, CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-26_null-euro-gage/, Medien-Commit cb10823, eigene Einmal-Aufgabe)
 - Fr 29.01.2027 – Ergebnis-Freitag als Feedback-Reel Tobias Enge um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-29_feedback-tobias/, Medien-Commit b061453)
 
 ## Samstags-Warteschlange (vorproduziert)
