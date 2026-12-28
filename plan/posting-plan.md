@@ -184,7 +184,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Do 31.12.2026 – Karussell „Gagen-Check: Wer verdient was vor der Kamera?“ um 12:30 (statt Drehstart-Radar, CTA: Folgen, posts/2026-12-31_gagen-check/, Medien-Commit 78ea9da)
 - Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag)
 - Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr_neuer-look/)
-- Di 05.01.2027 – Talking-Head-Reel „Palmenblatt“ um 17:27 (statt Story-Reel, CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-05_palmenblatt/, Medien-Commit 1576bea, eigene Einmal-Aufgabe)
+- Di 05.01.2027 – Talking-Head-Reel „Palmenblatt“ um 17:27 (statt Story-Reel, CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-05_palmenblatt/, Medien-Commit df2c4bb, eigene Einmal-Aufgabe)
 - Do 07.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ (statt Unaware-Karussell, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell_neuer-look/)
 - Fr 08.01.2027 – Feedback-Reel Jarka Weisbach um 17:27 (statt Ergebnis-Freitag, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, @von_tempelhoff_fotografie im Reel markieren, posts/2027-01-08_feedback-jarka/, Medien-Commit b061453)
 - Sa 09.01.2027 – Casting Radar um 10:07 (weil der Sonntag 10.01. mit dem Feedback-Reel Bernd belegt ist; CTA: Masterclass/CAST, eigene Einmal-Aufgabe). Das Bilder-Reel „Neues Jahr, neues Material“ ist auf Fr 15.01. verschoben.
