@@ -17,8 +17,8 @@ die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet
 | 21.12.2026 | 24.12.2026 | Bilder-Reel Frohe Weihnachten | 2026-12-24_bilder-reel |
 | 23.12.2026 | 26.12.2026 | Reel Gut zu Vögln | 2026-12-26_acting-gutzuvoegln |
 | 25.12.2026 | NICHT freischalten (Test schwach, Alexander 26.12.2026) | Reel Camera Catalyst (am 25.12. direkt aus dem Chat als Test-Reel gepostet) | 2026-12-29_camera-catalyst |
-| 29.12.2026 | 01.01.2027 | Reel Rollen-Mix | 2027-01-01_acting-rollenmix |
-| 30.12.2026 | NICHT freischalten (am 02.01.2027 läuft das Casting Radar, Plan-Umbau 28.12.2026) | Bilder-Reel 2027 wird dein Kamera-Jahr | 2027-01-02_bilder-reel |
+| 31.12.2026 | 01.01.2027 | Reel Rollen-Mix | 2027-01-01_acting-rollenmix |
+| entfällt (Alexander, 29.12.2026: Song-Reel braucht Raum) | entfällt | Bilder-Reel 2027 wird dein Kamera-Jahr | 2027-01-02_bilder-reel |
 | 09.01.2027 | 12.01.2027 | Bilder-Reel Januar-Start | 2027-01-12_januar-start-reel |
 | 12.01.2027 | 15.01.2027 | Bilder-Reel Neues Jahr, neues Material | 2027-01-17_bilder-reel |
 | 20.01.2027 | 23.01.2027 | Bilder-Reel Dein Casting-Ziel 2027 | 2027-01-23_bilder-reel |

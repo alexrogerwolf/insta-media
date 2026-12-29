@@ -46,7 +46,7 @@ Diese Prüfung macht JEDE wiederkehrende Feed-Aufgabe vor dem Bauen und noch ein
 3. Test-Reels zählen NICHT. Sie stehen in derselben Liste, darum abziehen: Media-IDs aus /channel_private/test-reel-log.md und Reels, deren Caption zu einem heute fälligen Test-Reel aus plan/test-reels.md gehört. Storys zählen auch nicht.
 4. Bleibt ein Reel übrig: NICHT posten. Kein Ersatz am selben Tag, nächste Woche läuft das Format normal weiter. Hat Alex das Reel selbst gepostet und es steht noch nicht im extra-reel-log.md, dort anhängen: „- <JJJJ-MM-TT> Reel selbst gepostet: <Anfang der Caption> – Media-ID <id>“. PushNotification: „<Format> entfällt heute, dein eigenes Reel hat Vorrang.“ Ende.
 5. Ist die Windsor-Abfrage nicht möglich, nur nach dem Log entscheiden.
-Ausnahme: fertige Posts mit eigener, fest terminierter Aufgabe (28.12., 04.01., 16.01., 06.02., 20.02.) laufen trotzdem. Das Karussell am 30.12. prüft selbst.
+Ausnahme: fertige Posts mit eigener, fest terminierter Aufgabe (28.12., 04.01., 16.01., 06.02., 20.02.) laufen trotzdem. Das Karussell „Echt oder KI?“ am 05.01. prüft selbst.
 Die Abend-Story „Neu im Feed“ nimmt an solchen Tagen das eigene Reel, wenn seine Dateien im Repo liegen. Sonst entfällt sie.
 
 ### Serie „Echt oder KI?“ (Alexander, 22.12.2026)
@@ -55,7 +55,7 @@ Der Titel „ECHT ODER KI?“ bleibt für diese Reihe IMMER gleich, bei Reels un
 **Talking-Head-Reihe (Alexander, 26.12.2026 freigegeben):** Das Badewannen-Reel (23.12.) lief als zweitbester Beitrag, darum wird „Echt oder KI?“ eine Talking-Head-Reihe von Alex.
 - Drehplan (So): Bis auf Weiteres ist REEL 2 im Drehplan IMMER eine Folge „Echt oder KI?“ als Talking-Head (Alex spricht in die Kamera, 30–45 s, CTA Folgen). Dazu 3 Hook-Varianten zum Split-Test: gleicher Inhalt, nur die ersten 3 Sekunden anders (Text-, Verbal- und Visual-Hook je Variante). Alex dreht alle drei Anfänge, sie laufen als Test-Reels, die Variante mit der niedrigsten Skip-Rate schaltet er für die Follower frei.
 - Erste Folge kommt im Drehplan vom So 27.12.2026, Ziel: Alex postet sie am Di 29.12.2026 selbst.
-- Di 29.12.2026: „Camera Catalyst“ wird NICHT für Follower freigeschaltet (Test-Reel schwach: 107 Reichweite, 82 % Skip; Alexander, 26.12.2026). NEU (Alexander, 28.12.2026): Der Tag ist wieder ein Sondertag, das Karussell „KI & Kamera“ (Workbook + Onlinekurs) ersetzt das Story-Reel, siehe „Sondertage“.
+- Di 29.12.2026: „Camera Catalyst“ sollte nicht freigeschaltet werden (Alexander, 26.12.2026). ERSETZT am 29.12.2026: Alexander hat das Song-Reel morgens selbst für Follower freigeschaltet. Es ist der einzige Feed-Post des Tages, siehe „Sondertage“.
 
 ### Freigegebene Ideen aus dem Lern-Loop (26.12.2026)
 Der Drehplan (So) liest zusätzlich /mnt/project-files/lern-loop/Ideen-Pool.md. Steht dort eine Idee mit Status FREIGEGEBEN und Umsetzung „Drehplan“, bekommt sie einen Platz im nächsten Drehplan (Reel 1 oder ein Story-Clip, Reel 2 bleibt „Echt oder KI?“). Der CTA aus der Idee gilt dafür. Ideen mit Status VORSCHLAG nie verwenden.
@@ -201,15 +201,15 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Do 24.12.2026 – Bilder-Reel Frohe Weihnachten (statt Donnerstags-Format)
 - Fr 25.12.2026 – KEIN Feed-Post (1. Weihnachtstag; Ergebnis-Freitag fällt aus, das normale Karussell läuft wieder ab dem nächsten Freitag, der hier nicht als Sondertag steht)
 - Mo 28.12.2026 – Karussell „2027 wird dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2026-12-28_kamera-jahr-start_neuer-look/)
-- Di 29.12.2026 – Karussell „KI & Kamera“ um 17:19: Workbook „Finde den Star in dir mit KI“ + Onlinekurs „Creator Confidence“ (statt Story-Reel, CTA: „Kommentiere KI“, einmalige Ausnahme vom Stichwort CAST auf Wunsch von Alexander, 28.12.2026, posts/2026-12-29_ki-buch-kurs_codewort-ki/, eigene Einmal-Aufgabe)
-- Mi 30.12.2026 – Karussell „Echt oder KI?“, Hook „Keiner will von KI-Models kaufen?“ (statt KI & Acting Radar, CTA: Folgen, posts/2026-12-30_echt-oder-ki/)
+- Di 29.12.2026 – KEIN geplanter Feed-Post und KEIN Test-Reel (Alexander, 29.12.2026: Er hat morgens sein Song-Reel „Der Song für die Menschen, die vor der Kamera stehen“ (posts/2026-12-26_camera-catalyst-lang/) selbst für Follower freigeschaltet, es soll Raum bekommen. Auch das Story-Reel entfällt)
+- Mi 30.12.2026 – Karussell „KI & Kamera“ um 17:19: Workbook „Finde den Star in dir mit KI“ + Onlinekurs „Creator Confidence“ (vom 29.12. verschoben, statt KI & Acting Radar, CTA: „Kommentiere KI“, einmalige Ausnahme vom Stichwort CAST auf Wunsch von Alexander, 28.12.2026, posts/2026-12-29_ki-buch-kurs_codewort-ki/, eigene Einmal-Aufgabe)
 - Do 31.12.2026 – Karussell „Gagen-Check: Wer verdient was vor der Kamera?“ um 12:30 (statt Drehstart-Radar, CTA: Folgen, posts/2026-12-31_gagen-check/, Medien-Commit 78ea9da)
-- Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag)
+- Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag; Test-Reel am 31.12., Alex schaltet es am 01.01. selbst frei)
 - Sa 02.01.2027 – Casting Radar um 10:07 (statt Bilder-Reel „2027 wird dein Kamera-Jahr“, weil am So 03.01. ein Sprech-Reel läuft; CTA: Masterclass/CAST, eigene Einmal-Aufgabe)
 - So 03.01.2027 – Sprech-Reel „300 Euro“ um 17:27 (statt Casting Radar, das läuft am 02.01.; CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-19_300-euro/, Medien-Commit 1576bea, eigene Einmal-Aufgabe)
 - Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr_neuer-look/)
-- Di 05.01.2027 – KI & Acting Radar um 17:19 (statt Story-Reel, weil am Mi 06.01. ein Sprech-Reel läuft; CTA: Folgen, eigene Einmal-Aufgabe)
-- Mi 06.01.2027 – Sprech-Reel „Palmenblatt“ um 17:27 (statt KI & Acting Radar, das läuft am 05.01.; CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-05_palmenblatt/, Medien-Commit df2c4bb, eigene Einmal-Aufgabe)
+- Di 05.01.2027 – Karussell „Echt oder KI?“ um 17:19, Hook „Keiner will von KI-Models kaufen?“ (vom 30.12. verschoben, statt Story-Reel; CTA: Folgen, posts/2026-12-30_echt-oder-ki/, Medien-Commit f09f7d9, eigene Einmal-Aufgabe). Das KI & Acting Radar entfällt in dieser Woche, das nächste kommt am Mi 13.01.
+- Mi 06.01.2027 – Sprech-Reel „Palmenblatt“ um 17:27 (statt KI & Acting Radar, am 05.01. läuft dafür „Echt oder KI?“; CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-05_palmenblatt/, Medien-Commit df2c4bb, eigene Einmal-Aufgabe)
 - Do 07.01.2027 – Casting Radar um 17:21 (statt Unaware-Karussell, weil am Sa 09.01. ein Sprech-Reel und am So 10.01. das Feedback-Reel Bernd läuft; CTA: Masterclass/CAST, eigene Einmal-Aufgabe). Das Quereinsteiger-Karussell ist auf Sa 16.01. verschoben.
 - Fr 08.01.2027 – Feedback-Reel Jarka Weisbach um 17:27 (statt Ergebnis-Freitag, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, @von_tempelhoff_fotografie im Reel markieren, posts/2027-01-08_feedback-jarka/, Medien-Commit b061453)
 - Sa 09.01.2027 – Sprech-Reel „Null Euro Gage“ um 17:27 (statt Casting Radar, das läuft am 07.01.; CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-26_null-euro-gage/, Medien-Commit cb10823, eigene Einmal-Aufgabe). Das Bilder-Reel „Neues Jahr, neues Material“ ist auf Fr 15.01. verschoben.
