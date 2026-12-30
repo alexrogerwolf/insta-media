@@ -205,7 +205,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Di 29.12.2026 – KEIN geplanter Feed-Post und KEIN Test-Reel (Alexander, 29.12.2026: Er hat morgens sein Song-Reel „Der Song für die Menschen, die vor der Kamera stehen“ (posts/2026-12-26_camera-catalyst-lang/) selbst für Follower freigeschaltet, es soll Raum bekommen. Auch das Story-Reel entfällt)
 - Mi 30.12.2026 – Sprech-Reel „Palmenblatt“ um 17:27 (statt KI & Acting Radar; Alexander, 29.12.2026: wieder ein Talking-Head, mehr Menschliches; CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-05_palmenblatt/, Medien-Commit df2c4bb, eigene Einmal-Aufgabe)
 - Do 31.12.2026 – Karussell „Gagen-Check: Wer verdient was vor der Kamera?“ um 12:30 (statt Drehstart-Radar, CTA: Folgen, posts/2026-12-31_gagen-check/, Medien-Commit 78ea9da)
-- Fr 01.01.2027 – Reel Rollen-Mix (statt Ergebnis-Freitag; Test-Reel am 31.12., Alex schaltet es am 01.01. selbst frei)
+- Fr 01.01.2027 – Karussell „Neujahrswünsche“ um 12:30, Hook „Ich wünsch dir 2027 ein Casting, das schiefgeht“ (statt Ergebnis-Freitag und statt Reel Rollen-Mix; Alexander, 30.12.2026; CTA: Folgen, posts/2027-01-01_neujahrswuensche/, Medien-Commit fd00899, eigene Einmal-Aufgabe)
 - Sa 02.01.2027 – Casting Radar um 10:07 (statt Bilder-Reel „2027 wird dein Kamera-Jahr“, weil am So 03.01. ein Sprech-Reel läuft; CTA: Masterclass/CAST, FERTIG GEBAUT mit Hook „Zu alt mit 60?“, nur 3 Folien, Liste per CAST, posts/2027-01-02_casting-radar/, Medien-Commit db59e9d, eigene Einmal-Aufgabe)
 - So 03.01.2027 – Sprech-Reel „300 Euro“ um 17:27 (statt Casting Radar, das läuft am 02.01.; CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-19_300-euro/, Medien-Commit 519df98, eigene Einmal-Aufgabe)
 - Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr_neuer-look/)
@@ -218,6 +218,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Di 12.01.2027 – Bilder-Reel „Januar-Start“ (statt Story-Reel, CTA: Call, posts/2027-01-12_januar-start-reel/)
 - Fr 15.01.2027 – Bilder-Reel „Neues Jahr, neues Material“ (statt Ergebnis-Freitag; Test-Reel am 12.01., Alex schaltet es am 15.01. selbst frei; CTA: Folgen, posts/2027-01-17_bilder-reel/). Kein zusätzliches Casting Radar, das nächste kommt normal am So 17.01.
 - Sa 16.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ um 12:30 (statt GVL-Reel, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell_neuer-look/, eigene Einmal-Aufgabe)
+- Di 19.01.2027 – Reel Rollen-Mix (statt Story-Reel, vom 01.01. verschoben; Test-Reel am 31.12.2026, Alex schaltet es am 19.01. selbst frei)
 - Fr 22.01.2027 – Ergebnis-Freitag als Feedback-Reel Bettina Nengelken um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-22_feedback-bettina/, Medien-Commit b061453)
 - Fr 29.01.2027 – Ergebnis-Freitag als Feedback-Reel Tobias Enge um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-29_feedback-tobias/, Medien-Commit b061453)
 
