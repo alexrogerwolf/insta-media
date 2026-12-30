@@ -1,0 +1,29 @@
+[
+ {
+  "art": "start",
+  "foto": "sakko-zeigt.jpg",
+  "label": "CASTING RADAR",
+  "titel": "ZU ALT MIT 60?|HIER GIBT'S *900 €*|*AM TAG* + BUYOUT."
+ },
+ {
+  "art": "text",
+  "gelb": true,
+  "label": "AUCH GESUCHT:",
+  "titel": "EIN KASSIERER,|HOCHZEITSGÄSTE|*UND EINE LEICHE.*",
+  "text": "Kein Witz. Die Leiche kriegt 600 €."
+ },
+ {
+  "art": "schluss",
+  "foto": "sakko-blau-strasse.jpg",
+  "gesicht": [
+   0.6,
+   0.2,
+   0.5
+  ],
+  "label": "CASTING RADAR",
+  "titel": "Und wo stehen|*solche Castings?*",
+  "mitmach": "Zeig ich dir in meiner Masterclass.",
+  "zielgruppe": "Für Best Ager, Werbegesichter, UGC-Creator, Models & Actors",
+  "cta": "masterclass"
+ }
+]
