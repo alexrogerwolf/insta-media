@@ -1,9 +1,51 @@
 [
- {"art":"start","foto":"sakko-hand-vorn.jpg","label":"NEUJAHRSWÜNSCHE","titel":"ICH WÜNSCH DIR 2027 EIN CASTING, DAS *SCHIEFGEHT.*"},
- {"art":"text","label":"MEIN ERSTES CASTING, MIT 36:","titel":"NACH DER HALBEN SZENE WAR *SCHLUSS.*","text":"„Danke und tschüss! Don’t call us, we’ll call you.“ Ein paar Tage später hatte ich den Job."},
- {"art":"foto","foto":"telefon-lila.jpg","titel":"Ich wünsch dir den Anruf: „Kannst du *morgen* einspringen?“","text":"Kam bei mir kurz vor Weihnachten. Am nächsten Tag stand ich am Set."},
- {"art":"text","gelb":true,"titel":"ICH WÜNSCH DIR, DASS DU DICH MAL RICHTIG ZUM *AFFEN* MACHST.","text":"Ich stand beim Casting mit einem Palmenblatt da. Gebucht."},
- {"art":"foto","foto":"nahaufnahme-augen.jpg","titel":"Ich wünsch dir eine Rolle, für die du *genau alt genug* bist.","text":"Die Falten bringst du ja schon mit."},
- {"art":"text","label":"UND NÄCHSTES WEIHNACHTEN","titel":"FRAGT KEINER MEHR: „BIST DU JETZT IM *FERNSEHEN?*“","text":"Weil sie dich im Werbeblock gesehen haben. Zwischen Waschmittel und Baumarkt."},
- {"art":"schluss","foto":"sakko-studio-knopf.jpg","gesicht":[0.5,0.21,0.46],"label":"FROHES NEUES!","titel":"Und was wünschst *du dir* für 2027?","mitmach":"Schreib’s mir in die Kommentare.","cta":"folgen"}
+ {
+  "art": "start",
+  "foto": "sakko-hand-vorn.jpg",
+  "label": "NEUJAHRSWÜNSCHE",
+  "titel": "ICH WÜNSCH DIR 2027 EIN CASTING, DAS *SCHIEFGEHT.*"
+ },
+ {
+  "art": "text",
+  "label": "MEIN ERSTES CASTING, MIT 36:",
+  "titel": "NACH DER HALBEN SZENE WAR *SCHLUSS.*",
+  "text": "„Danke und tschüss! Don’t call us, we’ll call you.“ Ein paar Tage später hatte ich den Job."
+ },
+ {
+  "art": "foto",
+  "foto": "telefon-lila.jpg",
+  "titel": "Ich wünsch dir den Anruf: „Kannst du *morgen* einspringen?“",
+  "text": "Kam bei mir kurz vor Weihnachten. Am nächsten Tag stand ich am Set."
+ },
+ {
+  "art": "text",
+  "gelb": true,
+  "titel": "ICH WÜNSCH DIR, DASS DU DICH MAL RICHTIG ZUM *AFFEN* MACHST.",
+  "text": "Ich stand beim Casting mit einem Palmenblatt da. Gebucht. Fürs erste Date würd ich was anderes mitbringen."
+ },
+ {
+  "art": "foto",
+  "foto": "nahaufnahme-augen.jpg",
+  "titel": "Ich wünsch dir eine Rolle, für die du *genau alt genug* bist.",
+  "text": "Die Falten bringst du ja schon mit."
+ },
+ {
+  "art": "text",
+  "label": "UND NÄCHSTES WEIHNACHTEN",
+  "titel": "FRAGT KEINER MEHR: „BIST DU JETZT IM *FERNSEHEN?*“",
+  "text": "Weil sie dich im Werbeblock gesehen haben. Zwischen Waschmittel und Baumarkt."
+ },
+ {
+  "art": "schluss",
+  "foto": "sakko-studio-knopf.jpg",
+  "gesicht": [
+   0.5,
+   0.21,
+   0.46
+  ],
+  "label": "FROHES NEUES!",
+  "titel": "Und was wünschst *du dir* für 2027?",
+  "mitmach": "Vor der Kamera, auf Insta oder im echten Leben. Schreib’s mir in die Kommentare.",
+  "cta": "folgen"
+ }
 ]
