@@ -1,0 +1,51 @@
+[
+ {
+  "art": "start",
+  "foto": "lacht-navy-sakko.jpg",
+  "label": "NUR MAL SO UNTER UNS",
+  "titel": "DU BIST RICHTIG GUT. AUF INSTAGRAM SIEHT DAS *KEINER.*",
+  "text": "Keine Zeit zum Posten? Kein Problem."
+ },
+ {
+  "art": "text",
+  "label": "KENNST DU DAS?",
+  "titel": "MONTAG WOLLTEST DU *WAS POSTEN.*",
+  "text": "Dann kam die Arbeit, dann das Telefon,|dann war Donnerstag.||Und auf deinem Profil steht immer noch der Weihnachtsbaum."
+ },
+ {
+  "art": "text",
+  "gelb": true,
+  "label": "DAS MACH ICH FÜR DICH",
+  "titel": "SCHICK MIR, WAS DU *EH SCHON HAST.*",
+  "text": "Handyvideos, Fotos, ein paar Sätze zu dir.||Ich mach daraus Reels und Storys,|die nach dir aussehen, und poste sie für dich."
+ },
+ {
+  "art": "foto",
+  "foto": "sofa-tablet.jpg",
+  "label": "WARUM ICH?",
+  "titel": "Ich bin Schauspieler *und* Informatiker.",
+  "text": "Ich weiß, wie man vor der Kamera rüberkommt. Und wo KI dabei hilft.",
+  "fx": 0.38,
+  "fy": 0.5
+ },
+ {
+  "art": "text",
+  "label": "UND NOCH WAS",
+  "titel": "DU MUSST *NICHT TANZEN.*",
+  "text": "Versprochen. Du zeigst einfach,|wer du bist und was du kannst.||Und wenn dir die Kamera noch Angst macht,|kriegen wir das auch hin. Ich war selbst mal scheu."
+ },
+ {
+  "art": "schluss",
+  "foto": "schwarz-gruen-hand-kinn.jpg",
+  "gesicht": [
+   0.49,
+   0.23,
+   0.5
+  ],
+  "label": "LASS UNS REDEN",
+  "titel": "Was kannst du *richtig* gut?",
+  "mitmach": "Schreib's in die Kommentare. Angeben ist heute erlaubt.",
+  "cta": "call",
+  "zielgruppe": "Für Best Ager, Werbegesichter, UGC-Creator, Models und Actors: vor der Kamera, auf Social Media und im Leben."
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "art": "start",
+  "foto": "tennis-schlag.jpg",
+  "label": "SOCIAL MEDIA",
+  "titel": "JEDEN TAG POSTEN BRINGT DIR *KEINEN JOB.*",
+  "text": "Und das sagt dir einer, der jeden Tag postet."
+ },
+ {
+  "art": "text",
+  "label": "KENNST DU DEN SATZ?",
+  "titel": "„ICH MUSS HALT *DA SEIN.“*",
+  "text": "Also Foto rein, Spruch drunter, fertig.||Blöd nur: Das machen alle anderen auch."
+ },
+ {
+  "art": "zahl",
+  "zahl": "17.000",
+  "titel": "Leute haben mein Reel über „Wetten, dass..?“ *gesehen.*",
+  "text": "Und jetzt rate mal, warum."
+ },
+ {
+  "art": "text",
+  "gelb": true,
+  "label": "GANZ EINFACH",
+  "titel": "ICH HAB EINFACH *MEINE MEINUNG* GESAGT.",
+  "text": "Mit guter Laune und ohne Anleitung.||Den Beitrag hätte so kein anderer posten können."
+ },
+ {
+  "art": "foto",
+  "foto": "telefon-lila.jpg",
+  "label": "UND JETZT DU",
+  "titel": "Was sieht man *nur* bei dir?",
+  "text": "Wenn dir da sofort was einfällt: Her damit.|So bleibst du hängen, auch beim Caster.",
+  "fx": 0.6
+ },
+ {
+  "art": "schluss",
+  "foto": "sakko-blau-strasse.jpg",
+  "gesicht": [
+   0.6,
+   0.2,
+   0.6
+  ],
+  "label": "JETZT MAL EHRLICH",
+  "titel": "Was hast du *zuletzt* gepostet?",
+  "mitmach": "Sonnenuntergang zählt auch. Schreib's in die Kommentare.",
+  "cta": "folgen",
+  "cta_zeilen": [
+   "FOLG MIR GERNE",
+   "für mehr Social Media, das zu dir passt"
+  ],
+  "zielgruppe": "Für Best Ager, Werbegesichter, UGC-Creator, Models & Actors: dein ganzer Auftritt"
+ }
+]

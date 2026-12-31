@@ -1,0 +1,54 @@
+[
+ {
+  "art": "start",
+  "foto": "business-telefon-koffer.jpg",
+  "fy": 0.0,
+  "label": "DEIN SOCIAL MEDIA",
+  "titel": "DEIN LETZTER POST IST VON *AUGUST?*",
+  "text": "Schick mir dein Material. Den Rest mach ich.",
+  "zoom": 1.25,
+  "fx": 0.6
+ },
+ {
+  "art": "text",
+  "label": "KENNST DU DAS?",
+  "titel": "DER CASTER WILL *MEHR* VON DIR SEHEN.",
+  "text": "Dein E-Casting war gut, also klickt er|auf dein Instagram.||Und da ist dann: Urlaub, Kaffee, Sonnenuntergang."
+ },
+ {
+  "art": "foto",
+  "foto": "kueche-tablet.jpg",
+  "fx": 0.93,
+  "fy": 0.5,
+  "label": "MEIN WEG",
+  "titel": "40 % von meinem Shortreel hab ich *selbst* gedreht.",
+  "text": "Mit Freunden. Und genau das hat mir unter anderem eine Rolle in „The Same Sky“ gebracht."
+ },
+ {
+  "art": "text",
+  "gelb": true,
+  "label": "DAS MACH ICH FÜR DICH",
+  "titel": "10 REELS UND|10 STORYS.|*JEDEN MONAT.*",
+  "text": "Du schickst mir Videos, Fotos|und deine Geschichten.||Ich schneide, gestalte, texte und poste."
+ },
+ {
+  "art": "text",
+  "label": "UND WER BIST DU DARIN?",
+  "titel": "JEDER KRIEGT SEINEN *EIGENEN LOOK.*",
+  "text": "Bevor ich irgendwas baue, legen wir fest,|wofür man dich bucht|und wie das aussehen soll.||Nur mein Gelb kriegst du nicht. Das ist meins."
+ },
+ {
+  "art": "schluss",
+  "foto": "polo-blau-portrait.jpg",
+  "gesicht": [
+   0.5,
+   0.27,
+   0.75
+  ],
+  "label": "LASS UNS REDEN",
+  "titel": "Wann war dein *letzter* Post?",
+  "mitmach": "Schreib's ehrlich in die Kommentare. Ich lach auch nicht.",
+  "cta": "call",
+  "zielgruppe": "Für Best Ager, Werbegesichter, UGC-Creator, Models und Actors: vor der Kamera, auf Social Media und im Leben."
+ }
+]
