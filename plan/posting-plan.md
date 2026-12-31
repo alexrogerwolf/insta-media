@@ -251,9 +251,9 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 | 15.01.2027 (Fr, statt Sa 09.01.) | Bilder-Reel Neues Jahr, neues Material | posts/2027-01-17_bilder-reel/ |
 | 23.01.2027 | Bilder-Reel Dein Casting-Ziel 2027 | posts/2027-01-23_bilder-reel/ |
 | 30.01.2027 | Reel Collide | posts/2026-12-17_showreel-collide/ |
-| 06.02.2027 | Karussell Sätze | posts/2026-12-19_saetze_neuer-look/ |
+| 06.02.2027 | Karussell Sätze | posts/2026-12-19_saetze_neuer-look/ (Medien-Commit 334bc09) |
 | 13.02.2027 | Reel Erwartungen | posts/2026-12-20_acting-erwartungen/ |
-| 20.02.2027 | GVL-Karussell | posts/2026-12-18_gvl-karussell_neuer-look/ |
+| 20.02.2027 | GVL-Karussell | posts/2026-12-18_gvl-karussell_neuer-look/ (Medien-Commit 334bc09) |
 | 27.02.2027 | Reel Hirschbiegel | posts/2026-12-28_showreel-hirschbiegel/ |
 | 06.03.2027 | Bilder-Reel Warum deine Agentur nicht anruft | posts/2026-12-27_bilder-reel/ |
 | 13.03.2027 | Reel George | posts/2026-12-25_showreel-george/ |
