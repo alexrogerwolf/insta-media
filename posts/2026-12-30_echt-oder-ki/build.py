@@ -40,7 +40,7 @@ def full(name,fx=.5,fy=.2,zoom=1.0,dark=700):
     p.paste(Image.new('RGB',(W,190),(6,6,6)),(0,0),Image.linear_gradient('L').resize((W,190)).transpose(1).point(lambda v:int(v*.7)))
     return p
 S=[
- dict(k='photo',img='sakko-arme-verschraenkt.jpg',fy=.0,lab='ECHT ODER KI?',ls=52,head='KEINER WILL|VON KI-MODELS|*KAUFEN?*',hs=108,y=738),
+ dict(k='photo',img='sw-nadelstreifen.jpg',fy=.0,lab='ECHT ODER KI?',ls=52,head='KEINER WILL|VON KI-MODELS|*KAUFEN?*',hs=108,y=738),
  dict(k='text',lab='HEY, WERBEGESICHTER:',head='ICH HAB MIR|MAL WIRKLICH|DIE *ZAHLEN*|ANGESCHAUT.',hs=104,sub='Worauf Leute Bock haben.|Und worauf so gar nicht.'),
  dict(k='num',bg=Y,num='82 %',head='der Werbechefs glauben:|Junge Leute finden|KI-Werbung *gut.*'),
  dict(k='num',bg=BK,num='45 %',head='der jungen Leute|sagen das *selbst.*',sub='Alter Schwede, was für eine Lücke.'),
