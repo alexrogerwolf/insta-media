@@ -6,8 +6,8 @@ die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet
 
 - Test-Reel = Windsor create_video_post mit trial_params {"graduation_strategy": "MANUAL"}.
 - Aufgabe: täglich 12:23 (Europe/Berlin) postet fällige Test-Reels und schickt am Freischalt-Tag eine Erinnerung.
-- Dateien und Caption: Medien am Commit b7bcdc1 (= Stand b32159a, dazu am 20.12.2026 die Caption von „Gut zu Vögln“ auf Folgen-CTA + kurze Zielgruppen-Zeile umgestellt):
-  https://raw.githubusercontent.com/alexrogerwolf/insta-media/b7bcdc1/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
+- Dateien und Caption: Medien am Commit d741ab0 (Stand 31.12.2026, Captions mit rotem Faden, von Alexander freigegeben; Reels und Cover unverändert):
+  https://raw.githubusercontent.com/alexrogerwolf/insta-media/d741ab0/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
 - Das Test-Reel zählt NICHT als Feed-Post; erst das Freischalten macht es für Follower sichtbar.
 - Log: /channel_private/test-reel-log.md
 
