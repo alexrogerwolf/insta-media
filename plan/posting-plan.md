@@ -1,4 +1,4 @@
-# Posting-Plan @alexrogerwolf (Stand 29.12.2026; neu: mindestens jeder dritte Feed-Post ist ein Sprech-Reel; davor: Themenquelle „Was Caster sich wünschen“, mehr Social Media, neuer Karussell-Look)
+# Posting-Plan @alexrogerwolf (Stand 31.12.2026; neu: roter Faden „Wie präsentiere ich mich erfolgreich?“; davor: mindestens jeder dritte Feed-Post ist ein Sprech-Reel; davor: Themenquelle „Was Caster sich wünschen“, mehr Social Media, neuer Karussell-Look)
 
 Alle geplanten Aufgaben lesen diese Datei vor dem Posten:
 https://raw.githubusercontent.com/alexrogerwolf/insta-media/main/plan/posting-plan.md
@@ -101,6 +101,27 @@ Beide Abschnitte gelten für NEUE Beiträge. Fertige Posts (Sondertage, Samstags
 - Schlussfolie: „schluss“ mit dem Haupt-CTA des Tages. An Verkaufs-Tagen den vollen Zielgruppen-Satz bei „zielgruppe“ eintragen.
 - Läuft die Vorlage technisch nicht, für diesen Beitrag ALT nehmen und das in der Meldung sagen.
 - Reels, Storys und fertige Beiträge sind nicht betroffen.
+
+## Roter Faden: Wie präsentiere ich mich erfolgreich? (Alexander, 31.12.2026)
+Alexander: Alle Beiträge und alle Informationen, auch die Karussells, sollen darum gehen, „wie man sich erfolgreich präsentiert vor der Kamera, auf Social Media und auch in deinem gesamten Leben“. Das ist auch die Frage seines Buchs („Wie präsentiere ich mich erfolgreich bei Werbecastings, eCastings und Videocastings?“).
+
+Jeder neue Beitrag beantwortet ein Stück dieser Frage, an mindestens einem von drei Orten:
+1. Vor der Kamera: Casting, E-Casting, Set, Material (Bereiche 1 und 2 unter „Positionierung“).
+2. Auf Social Media: Profil, Bio, Feed, Webseite (Bereiche 3 und 4).
+3. Im Leben: Vorstellungsgespräch, Vortrag, erstes Date, Party, neue Kollegen. NEU.
+
+Die Brücke ins Leben steht in seinem Buch: Wer gelernt hat, sich vor der Kamera kurz und sympathisch vorzustellen, kann das auch im echten Leben abrufen, „bei einem Vorstellungsgespräch zum Beispiel. Beim ersten Date. Oder bei einem Vortrag“. Und: Wo es beim Vorstellen vor der Kamera klemmt, klemmt es oft auch sonst im Leben. „Nur der Überzeugte überzeugt.“
+
+So kommt der Faden rein:
+- Vor dem Bauen einen Satz für dich notieren: „Hier geht es darum, wie man sich … präsentiert.“ Geht der Satz nicht auf, das Thema drehen oder ein anderes nehmen.
+- Man muss den Faden an EINER Stelle lesen können: im Hook, auf einer Folie oder in einem Satz der Caption. Jedes Mal anders formuliert, kein fester Slogan, kein neues Label, keine neue Serie.
+- Das Leben (Ort 3) kommt in etwa jedem dritten Beitrag ausdrücklich vor, gern als trockene Pointe („Dein Sedcard-Foto ist von 2022? Beim ersten Date wär das auch blöd.“). In den Logs „Leben“ dazuschreiben, damit die anderen Formate mitzählen können.
+- Radar-Formate bleiben Nachrichten. Der Faden ist dort EIN Satz Einordnung: Was heißt die Meldung dafür, wie du rüberkommst? Casting Radar: Die Bewerbung ist schon der erste Auftritt.
+- Story-Reel, Unaware-Karussell, Frage-Story und Drehplan dürfen ganz im Leben spielen, müssen aber zur Kamera oder zum Profil zurückführen. Mindestens ein Skript pro Drehplan hat eine Szene aus dem Leben.
+- Echte Geschichten dafür aus dem Buch: jahrzehntelang um jede Kamera einen Bogen gemacht, so scheu war er; „begabter Abschreiber“; Firma mit Glück verkauft, nach zwei Jahren war das Geld weg; mit 36 neu angefangen. Nichts erfinden, auch keine Dates und keine Bewerbungsgespräche von Alex. Als Bild oder Frage an den Leser sind sie erlaubt.
+- Er bleibt Coach für den Auftritt. Kein Lebensberater-Ton, keine Kalendersprüche, keine Heilsversprechen, nichts zu Gesundheit oder Psyche.
+- Alles andere gilt weiter: höchstens ein Tipp, keine Anleitungen, Alex' Stimme, eine Zielgruppe im Hook, Verkaufs-Quote.
+- Fertige Beiträge und Sondertage: nur ändern, wenn Alexander die neue Fassung freigegeben hat. Dann steht der neue Medien-Commit in der Zeile des Sondertags.
 
 ## Positionierung: der komplette Auftritt (Alexander, 19.12.2026)
 Alex ist nicht nur Casting-Coach. Er macht Best Ager, Werbegesichter, UGC-Creator, Models und Actors fit für ihren KOMPLETTEN Auftritt und hilft ihnen, ihre Karriere selbst in die Hand zu nehmen. Die sechs Bereiche, immer aus Sicht der Zielgruppe erzählen:
