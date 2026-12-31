@@ -79,6 +79,7 @@ So verwenden:
 - Im radar-posting-log „Caster-Gedanke Nr. X“ dazuschreiben. Erst alle acht durchgehen, dann von vorn. Lief diese Woche schon einer, heute keinen.
 
 ### Mehr Social Media (Alexander, 24.12.2026: „immer mehr auch Social-Media-Tipps reinbringen und Infos“; 31.12.2026: noch mehr Social Media einbauen)
+- Immer die PERSON ansprechen, nie „deine Firma“, auch beim Social-Media-Angebot (Alexander, 31.12.2026). Keine schwachen eigenen Zahlen nennen („ein paar Hundert“), nur starke.
 - Ziel ab 04.01.2027: jede Woche mindestens DREI Feed-Posts mit Social-Media-Inhalt (Montags-Radar, KI & Acting Radar mit Social-Media-Hook oder mindestens zwei Social-Media-Folien, dazu Story-Reel oder Unaware-Karussell mit Social-Media-Thema). Fehlen diese Woche noch welche, nimmt das nächste passende Format einen Social-Media-Aufhänger.
 - Mo Social Media Radar: jede Woche genau ein Tipp auf einer Folie („Dein Move:“), die anderen Folien bleiben Infos mit Einordnung. Hier gilt die Pause nach zwei Tipp-Posts nicht.
 - Mi KI & Acting Radar: mindestens ZWEI der fünf Folien sind Social-Media-Infos (z. B. neue KI-Funktion bei Instagram, TikTok oder YouTube). Fällt das Montags-Radar in dieser Woche aus (Sondertag), sind es drei.
@@ -185,7 +186,7 @@ n = (Tage seit 2026-12-17) / 7, davon der Rest bei Teilung durch 3:
 - Rest 0 → Unaware-Karussell (Haupt-CTA Folgen)
 - Rest 1 → Veröffentlichungs-Radar (Haupt-CTA Folgen)
 - Rest 2 → Drehstart-Radar (Haupt-CTA Folgen)
-Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag Gagen-Check, Drehstart entfällt) · 07.01. (Sondertag Casting Radar, Unaware entfällt) · 14.01. Veröffentlichung · 21.01. Drehstart
+Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag Gagen-Check, Drehstart entfällt) · 07.01. (Sondertag Casting Radar, Unaware entfällt) · 14.01. (Sondertag Social Media, Veröffentlichung entfällt) · 21.01. Drehstart
 
 ## Test-Reels (Alexander, 16.12.2026)
 - Vorproduzierte Reels (Samstags-Warteschlange + Reel-Sondertage) laufen 3 Tage vorher als Test-Reel (nur Nicht-Follower). Am Posttag schaltet Alexander sie selbst in der App für Follower frei; KEIN zweiter Upload. Liste: plan/test-reels.md. Ausnahme 19.12. Casting-Flaute: normaler Post (neue Version).
@@ -236,11 +237,14 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Fr 08.01.2027 – Feedback-Reel Jarka Weisbach um 17:27 (statt Ergebnis-Freitag, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, @von_tempelhoff_fotografie im Reel markieren, posts/2027-01-08_feedback-jarka/, Medien-Commit b061453)
 - Sa 09.01.2027 – Karussell „Echt oder KI?“ um 17:19, Hook „Keiner will von KI-Models kaufen?“ (statt Casting Radar, das läuft am 07.01.; CTA: Folgen, posts/2026-12-30_echt-oder-ki/, Medien-Commit c344531, eigene Einmal-Aufgabe). PLATZHALTER: Kommt bis Do 07.01. ein neues Sprech-Video von Alex, läuft hier das Sprech-Reel und das Karussell rückt auf einen freien Tag. Das Bilder-Reel „Neues Jahr, neues Material“ ist auf Fr 15.01. verschoben.
 - So 10.01.2027 – Feedback-Reel Bernd Reichert um 10:07 (statt Casting Radar, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-15_feedback-bernd/, Medien-Commit b061453)
+- Mo 11.01.2027 – Karussell „Dein letzter Post ist von August?“ um 17:13 (statt Social Media Radar; Social-Media-Angebot, Alexander, 31.12.2026 freigegeben; CTA: Call, posts/2027-01-11_social-media-angebot/, Medien-Commit 5b30b7e, eigene Einmal-Aufgabe)
 - Di 12.01.2027 – Bilder-Reel „Januar-Start“ (statt Story-Reel, CTA: Call, posts/2027-01-12_januar-start-reel/)
+- Do 14.01.2027 – Karussell „Jeden Tag posten bringt dir keinen Job“ um 17:21 (statt Veröffentlichungs-Radar; Social Media, Alexander, 31.12.2026 freigegeben; CTA: Folgen, posts/2027-01-14_da-sein-reicht-nicht/, Medien-Commit 5b30b7e, eigene Einmal-Aufgabe)
 - Fr 15.01.2027 – Bilder-Reel „Neues Jahr, neues Material“ (statt Ergebnis-Freitag; Test-Reel am 12.01., Alex schaltet es am 15.01. selbst frei; CTA: Folgen, posts/2027-01-17_bilder-reel/). Kein zusätzliches Casting Radar, das nächste kommt normal am So 17.01.
 - Sa 16.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ um 12:30 (statt GVL-Reel, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell_neuer-look/, Medien-Commit c344531, eigene Einmal-Aufgabe)
 - Di 19.01.2027 – Reel Rollen-Mix (statt Story-Reel, vom 01.01. verschoben; Test-Reel am 31.12.2026, Alex schaltet es am 19.01. selbst frei)
 - Fr 22.01.2027 – Ergebnis-Freitag als Feedback-Reel Bettina Nengelken um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-22_feedback-bettina/, Medien-Commit b061453)
+- Do 28.01.2027 – Karussell „Du bist richtig gut. Auf Instagram sieht das keiner.“ um 17:21 (statt Unaware-Karussell; Social-Media-Angebot, Alexander, 31.12.2026 freigegeben; CTA: Call, posts/2027-01-28_social-media-person/, Medien-Commit 5b30b7e, eigene Einmal-Aufgabe)
 - Fr 29.01.2027 – Ergebnis-Freitag als Feedback-Reel Tobias Enge um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-29_feedback-tobias/, Medien-Commit b061453)
 
 ## Samstags-Warteschlange (vorproduziert)
