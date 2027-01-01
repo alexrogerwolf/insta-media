@@ -20,9 +20,12 @@
  },
  {
   "art": "foto",
-  "foto": "nahaufnahme-augen.jpg",
+  "foto": "business-telefon-koffer.jpg",
   "titel": "IN DER WERBUNG ZÄHLT DEIN *TYP.* NICHT DEIN ZEUGNIS.",
-  "label": "MEINE ERFAHRUNG"
+  "label": "MEINE ERFAHRUNG",
+  "zoom": 1.3,
+  "fx": 0.7,
+  "fy": 0.05
  },
  {
   "art": "foto",

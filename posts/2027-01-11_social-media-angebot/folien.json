@@ -40,16 +40,16 @@
  },
  {
   "art": "schluss",
-  "foto": "polo-blau-portrait.jpg",
-  "gesicht": [
-   0.5,
-   0.27,
-   0.75
-  ],
+  "foto": "brille-sakko.jpg",
   "label": "LASS UNS REDEN",
   "titel": "Wann war dein *letzter* Post?",
   "mitmach": "Schreib's ehrlich in die Kommentare. Ich lach auch nicht.",
   "cta": "call",
-  "zielgruppe": "Für Best Ager, Werbegesichter, UGC-Creator, Models und Actors: vor der Kamera, auf Social Media und im Leben."
+  "zielgruppe": "Für Best Ager, Werbegesichter, UGC-Creator, Models und Actors: vor der Kamera, auf Social Media und im Leben.",
+  "gesicht": [
+   0.5,
+   0.22,
+   0.72
+  ]
  }
 ]

@@ -1,10 +1,11 @@
 [
  {
   "art": "start",
-  "foto": "studio-schwarz-arme.jpg",
+  "foto": "sakko-blau-strasse.jpg",
   "label": "FÖRDERUNG 2027",
   "titel": "BIS ZU *960 €* FÜR DEIN KAMERA-JAHR.",
-  "text": "Ein großer Teil muss nicht von dir kommen."
+  "text": "Ein großer Teil muss nicht von dir kommen.",
+  "fx": 0.5
  },
  {
   "art": "text",
@@ -40,16 +41,16 @@
  },
  {
   "art": "schluss",
-  "foto": "schwarz-gruen-hand-kinn.jpg",
+  "foto": "brille-lacht.jpg",
   "label": "DEIN KAMERA-JAHR",
   "titel": "Willst du *gefördert* durchstarten?",
   "mitmach": "Speicher dir das und schick's an jemanden, der das Geld gut brauchen kann.",
   "cta": "call",
   "zielgruppe": "Für Best Ager, Werbegesichter, UGC-Creator, Models und Actors: vor der Kamera, auf Social Media und im Leben.",
   "gesicht": [
-   0.49,
-   0.23,
-   0.5
+   0.5,
+   0.42,
+   0.42
   ]
  }
 ]
