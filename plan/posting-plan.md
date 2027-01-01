@@ -19,11 +19,10 @@ Alexander: „mach es bitte immer so, dass die Reels mindestens jeden dritten Po
 
 | Offener Termin | Video hochladen bis | Vorgesehenes Skript (/mnt/project-files/drehplan/) | Läuft, solange kein Video da ist |
 |---|---|---|---|
-| Di 12.01.2027 | So 10.01. | „Echt oder KI? Eine KI hat kein Lampenfieber“ (Drehplan 27.12.) | Bilder-Reel Januar-Start |
 | Fr 15.01.2027 | Mi 13.01. | „Der Moment, in dem ich aufhören wollte“ (Drehplan 20.12.) | Bilder-Reel Neues Jahr, neues Material |
 | Mo 18.01.2027 | Sa 16.01. | „Da sein bringt nix“ (Drehplan 20.12.) | Social Media Radar |
 | Do 21.01.2027 | Di 19.01. | „Zwei Jahre später war das Geld weg“ (Drehplan 27.12., vom 09.01. verschoben) | Drehstart-Radar |
-| So 24.01.2027 | Fr 22.01. | neu, aus dem Drehplan vom 03.01. | Casting Radar |
+| So 24.01.2027 | Fr 22.01. | „Echt oder KI? Eine KI hat kein Lampenfieber“ (Drehplan 27.12., vom 12.01. verschoben) | Casting Radar |
 | Mi 27.01.2027 | Mo 25.01. | neu, aus dem Drehplan vom 10.01. | KI & Acting Radar |
 | Sa 30.01.2027 | Do 28.01. | neu, aus dem Drehplan vom 10.01. | Reel Collide |
 
@@ -244,12 +243,13 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Sa 09.01.2027 – Sprech-Reel „Licht mies? Dreh trotzdem!“ um 17:27 (statt Casting Radar, das läuft am 07.01.; Alexander, 01.01.2027; CTA: Masterclass/CAST, auf seinen Wunsch trotz Folgen-Samstag; normaler Post, kein Test-Reel, posts/2027-01-09_licht-mies/, Medien-Commit 71daea4, eigene Einmal-Aufgabe). Das Bilder-Reel „Neues Jahr, neues Material“ ist auf Fr 15.01. verschoben.
 - So 10.01.2027 – Feedback-Reel Bernd Reichert um 10:07 (statt Casting Radar, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-15_feedback-bernd/, Medien-Commit b061453)
 - Mo 11.01.2027 – Karussell „Dein letzter Post ist von August?“ um 17:13 (statt Social Media Radar; Social-Media-Angebot, Alexander, 31.12.2026 freigegeben; CTA: Call, posts/2027-01-11_social-media-angebot/, Medien-Commit bdb2e7a, eigene Einmal-Aufgabe)
-- Di 12.01.2027 – Bilder-Reel „Januar-Start“ (statt Story-Reel, CTA: Call, posts/2027-01-12_januar-start-reel/)
+- Di 12.01.2027 – Sprech-Reel „Vorher/Nachher: KI schneidet, ich geh spazieren“ um 17:27 (statt Story-Reel; Alexander, 01.01.2027 freigegeben; CTA: Nachricht schreiben für seinen Content-Service, einmalige Ausnahme, KEIN CAST; normaler Post, kein Test-Reel, posts/2027-01-12_vorher-nachher/, Medien-Commit 2fc90c3, eigene Einmal-Aufgabe). Das Bilder-Reel „Januar-Start“ ist auf Mo 25.01. verschoben.
 - Do 14.01.2027 – Karussell „Jeden Tag posten bringt dir keinen Job“ um 17:21 (statt Veröffentlichungs-Radar; Social Media, Alexander, 31.12.2026 freigegeben; CTA: Folgen, posts/2027-01-14_da-sein-reicht-nicht/, Medien-Commit bdb2e7a, eigene Einmal-Aufgabe)
 - Fr 15.01.2027 – Bilder-Reel „Neues Jahr, neues Material“ (statt Ergebnis-Freitag; Test-Reel am 12.01., Alex schaltet es am 15.01. selbst frei; CTA: Folgen, posts/2027-01-17_bilder-reel/). Kein zusätzliches Casting Radar, das nächste kommt normal am So 17.01.
 - Sa 16.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ um 12:30 (statt GVL-Reel, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell_neuer-look/, Medien-Commit bdb2e7a, eigene Einmal-Aufgabe)
 - Di 19.01.2027 – Reel Rollen-Mix (statt Story-Reel, vom 01.01. verschoben; Test-Reel am 31.12.2026, Alex schaltet es am 19.01. selbst frei)
 - Fr 22.01.2027 – Ergebnis-Freitag als Feedback-Reel Bettina Nengelken um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-22_feedback-bettina/, Medien-Commit b061453)
+- Mo 25.01.2027 – Bilder-Reel „Januar-Start“ (statt Social Media Radar, vom 12.01. verschoben; Test-Reel am 22.01., Alex schaltet es am 25.01. selbst frei; CTA: Call, posts/2027-01-12_januar-start-reel/)
 - Di 26.01.2027 – Karussell „Echt oder KI?“ um 17:19, Hook „Keiner will von KI-Models kaufen?“ (statt Story-Reel, vom 09.01. verschoben; CTA: Folgen, posts/2026-12-30_echt-oder-ki/, Medien-Commit c344531, eigene Einmal-Aufgabe)
 - Do 28.01.2027 – Karussell „Du bist richtig gut. Auf Instagram sieht das keiner.“ um 17:21 (statt Unaware-Karussell; Social-Media-Angebot, Alexander, 31.12.2026 freigegeben; CTA: Call, posts/2027-01-28_social-media-person/, Medien-Commit bdb2e7a, eigene Einmal-Aufgabe)
 - Fr 29.01.2027 – Ergebnis-Freitag als Feedback-Reel Tobias Enge um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-29_feedback-tobias/, Medien-Commit b061453)
