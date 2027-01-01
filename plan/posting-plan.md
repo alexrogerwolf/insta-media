@@ -101,6 +101,9 @@ Beide Abschnitte gelten für NEUE Beiträge. Fertige Posts (Sondertage, Samstags
 - Läuft die Vorlage technisch nicht, für diesen Beitrag ALT nehmen und das in der Meldung sagen.
 - Reels, Storys und fertige Beiträge sind nicht betroffen.
 
+### Nur echte Fotos (Alexander, 01.01.2027: keine KI-Bilder von ihm)
+- Für alle Beiträge, Reels und Storys nur echte Fotos von Alexander aus fotos/pool/. Keine KI-Bilder von ihm erzeugen oder nehmen, auch nicht aus fotos/nicht-verwenden_ki-bilder/.
+
 ### Startbilder im Wechsel (Alexander, 01.01.2027: nicht immer schwarzer Hintergrund mit gelber Schrift)
 - Im Raster wechseln sich drei Arten ab: SCHWARZ (Foto mit dunklem Verlauf, weiß-gelbe Schrift), FOTO (helles Bild, kaum Text; auch Reels mit Gesicht groß im Bild) und GELB (gelber Grund, schwarze Schrift). Nie zwei gleiche direkt hintereinander, soweit es geht. Nur mehrere Reels mit Gesicht dürfen aufeinander folgen.
 - In der folien.json bei der Startfolie `stil` setzen: schwarz, gelb oder foto (siehe README der Vorlage). Gilt für ALLE neu gebauten Karussells, auch die Radare. Gilt vor älteren Design-Angaben in Aufgaben.
@@ -235,23 +238,23 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 - Fr 01.01.2027 – Karussell „Neujahrswünsche“ um 12:30, Hook „Ich wünsch dir 2027 ein Casting, das schiefgeht“ (statt Ergebnis-Freitag und statt Reel Rollen-Mix; Alexander, 30.12.2026; CTA: Folgen, posts/2027-01-01_neujahrswuensche/, Medien-Commit d741ab0, eigene Einmal-Aufgabe)
 - Sa 02.01.2027 – Casting Radar um 10:07 (statt Bilder-Reel „2027 wird dein Kamera-Jahr“, weil am So 03.01. ein Sprech-Reel läuft; CTA: Masterclass/CAST, FERTIG GEBAUT mit Hook „Zu alt mit 60?“, nur 3 Folien, Liste per CAST, posts/2027-01-02_casting-radar/, Medien-Commit bdb2e7a, eigene Einmal-Aufgabe)
 - So 03.01.2027 – Sprech-Reel „300 Euro“ um 17:27 (statt Casting Radar, das läuft am 02.01.; CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-19_300-euro/, Medien-Commit d741ab0, eigene Einmal-Aufgabe)
-- Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr_neuer-look/, Medien-Commit c344531)
-- Di 05.01.2027 – Karussell „KI & Kamera“ um 17:19: Workbook „Finde den Star in dir mit KI“ + Onlinekurs „Creator Confidence“ (vom 29.12. verschoben, statt Story-Reel, CTA: „Kommentiere KI“, einmalige Ausnahme vom Stichwort CAST auf Wunsch von Alexander, 28.12.2026, posts/2026-12-29_ki-buch-kurs_codewort-ki/, Medien-Commit bdb2e7a, eigene Einmal-Aufgabe)
+- Mo 04.01.2027 – Karussell „Bis zu 960 € für dein Kamera-Jahr“ (statt Social Media Radar, CTA: Call, posts/2027-01-04_gvl-kamera-jahr_neuer-look/, Medien-Commit 2f20223)
+- Di 05.01.2027 – Karussell „KI & Kamera“ um 17:19: Workbook „Finde den Star in dir mit KI“ + Onlinekurs „Creator Confidence“ (vom 29.12. verschoben, statt Story-Reel, CTA: „Kommentiere KI“, einmalige Ausnahme vom Stichwort CAST auf Wunsch von Alexander, 28.12.2026, posts/2026-12-29_ki-buch-kurs_codewort-ki/, Medien-Commit 2f20223, eigene Einmal-Aufgabe)
 - Mi 06.01.2027 – Sprech-Reel „Null Euro Gage“ um 17:27 (statt KI & Acting Radar, das nächste kommt am Mi 13.01.; CTA: Folgen, normaler Post, kein Test-Reel, posts/2027-01-26_null-euro-gage/, Medien-Commit d741ab0, eigene Einmal-Aufgabe)
 - Do 07.01.2027 – Casting Radar um 17:21 (statt Unaware-Karussell, weil am Sa 09.01. ein Sprech-Reel vorgesehen ist und am So 10.01. das Feedback-Reel Bernd läuft; CTA: Masterclass/CAST, eigene Einmal-Aufgabe). Das Quereinsteiger-Karussell ist auf Sa 16.01. verschoben.
 - Fr 08.01.2027 – Feedback-Reel Jarka Weisbach um 17:27 (statt Ergebnis-Freitag, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, @von_tempelhoff_fotografie im Reel markieren, posts/2027-01-08_feedback-jarka/, Medien-Commit b061453)
 - Sa 09.01.2027 – Sprech-Reel „Licht mies? Dreh trotzdem!“ um 17:27 (statt Casting Radar, das läuft am 07.01.; Alexander, 01.01.2027; CTA: Masterclass/CAST, auf seinen Wunsch trotz Folgen-Samstag; normaler Post, kein Test-Reel, posts/2027-01-09_licht-mies/, Medien-Commit 71daea4, eigene Einmal-Aufgabe). Das Bilder-Reel „Neues Jahr, neues Material“ ist auf Fr 15.01. verschoben.
 - So 10.01.2027 – Feedback-Reel Bernd Reichert um 10:07 (statt Casting Radar, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-15_feedback-bernd/, Medien-Commit b061453)
-- Mo 11.01.2027 – Karussell „Dein letzter Post ist von August?“ um 17:13 (statt Social Media Radar; Social-Media-Angebot, Alexander, 31.12.2026 freigegeben; CTA: Call, posts/2027-01-11_social-media-angebot/, Medien-Commit bdb2e7a, eigene Einmal-Aufgabe)
+- Mo 11.01.2027 – Karussell „Dein letzter Post ist von August?“ um 17:13 (statt Social Media Radar; Social-Media-Angebot, Alexander, 31.12.2026 freigegeben; CTA: Call, posts/2027-01-11_social-media-angebot/, Medien-Commit 2f20223, eigene Einmal-Aufgabe)
 - Di 12.01.2027 – Sprech-Reel „Vorher/Nachher: KI schneidet, ich geh spazieren“ um 17:27 (statt Story-Reel; Alexander, 01.01.2027 freigegeben; CTA: Nachricht schreiben für seinen Content-Service, einmalige Ausnahme, KEIN CAST; normaler Post, kein Test-Reel, posts/2027-01-12_vorher-nachher/, Medien-Commit 2fc90c3, eigene Einmal-Aufgabe). Das Bilder-Reel „Januar-Start“ ist auf Mo 25.01. verschoben.
 - Do 14.01.2027 – Karussell „Jeden Tag posten bringt dir keinen Job“ um 17:21 (statt Veröffentlichungs-Radar; Social Media, Alexander, 31.12.2026 freigegeben; CTA: Folgen, posts/2027-01-14_da-sein-reicht-nicht/, Medien-Commit bdb2e7a, eigene Einmal-Aufgabe)
 - Fr 15.01.2027 – Bilder-Reel „Neues Jahr, neues Material“ (statt Ergebnis-Freitag; Test-Reel am 12.01., Alex schaltet es am 15.01. selbst frei; CTA: Folgen, posts/2027-01-17_bilder-reel/). Kein zusätzliches Casting Radar, das nächste kommt normal am So 17.01.
-- Sa 16.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ um 12:30 (statt GVL-Reel, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell_neuer-look/, Medien-Commit bdb2e7a, eigene Einmal-Aufgabe)
+- Sa 16.01.2027 – Karussell „Quereinsteiger ohne Schauspielstudium“ um 12:30 (statt GVL-Reel, CTA: Folgen, posts/2027-01-07_quereinsteiger-karussell_neuer-look/, Medien-Commit 2f20223, eigene Einmal-Aufgabe)
 - Di 19.01.2027 – Reel Rollen-Mix (statt Story-Reel, vom 01.01. verschoben; Test-Reel am 31.12.2026, Alex schaltet es am 19.01. selbst frei)
 - Fr 22.01.2027 – Ergebnis-Freitag als Feedback-Reel Bettina Nengelken um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-22_feedback-bettina/, Medien-Commit b061453)
 - Mo 25.01.2027 – Bilder-Reel „Januar-Start“ (statt Social Media Radar, vom 12.01. verschoben; Test-Reel am 22.01., Alex schaltet es am 25.01. selbst frei; CTA: Call, posts/2027-01-12_januar-start-reel/)
 - Di 26.01.2027 – Karussell „Echt oder KI?“ um 17:19, Hook „Keiner will von KI-Models kaufen?“ (statt Story-Reel, vom 09.01. verschoben; CTA: Folgen, posts/2026-12-30_echt-oder-ki/, Medien-Commit c344531, eigene Einmal-Aufgabe)
-- Do 28.01.2027 – Karussell „Du bist richtig gut. Auf Instagram sieht das keiner.“ um 17:21 (statt Unaware-Karussell; Social-Media-Angebot, Alexander, 31.12.2026 freigegeben; CTA: Call, posts/2027-01-28_social-media-person/, Medien-Commit bdb2e7a, eigene Einmal-Aufgabe)
+- Do 28.01.2027 – Karussell „Du bist richtig gut. Auf Instagram sieht das keiner.“ um 17:21 (statt Unaware-Karussell; Social-Media-Angebot, Alexander, 31.12.2026 freigegeben; CTA: Call, posts/2027-01-28_social-media-person/, Medien-Commit 2f20223, eigene Einmal-Aufgabe)
 - Fr 29.01.2027 – Ergebnis-Freitag als Feedback-Reel Tobias Enge um 17:27 (statt Ergebnis-Karussell, CTA: Masterclass/CAST, normaler Post, kein Test-Reel, posts/2027-01-29_feedback-tobias/, Medien-Commit b061453)
 
 ## Samstags-Warteschlange (vorproduziert)
@@ -262,9 +265,9 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 | 15.01.2027 (Fr, statt Sa 09.01.) | Bilder-Reel Neues Jahr, neues Material | posts/2027-01-17_bilder-reel/ |
 | 23.01.2027 | Bilder-Reel Dein Casting-Ziel 2027 | posts/2027-01-23_bilder-reel/ |
 | 30.01.2027 | Reel Collide | posts/2026-12-17_showreel-collide/ |
-| 06.02.2027 | Karussell Sätze | posts/2026-12-19_saetze_neuer-look/ (Medien-Commit 0f5a920) |
+| 06.02.2027 | Karussell Sätze | posts/2026-12-19_saetze_neuer-look/ (Medien-Commit 2f20223) |
 | 13.02.2027 | Reel Erwartungen | posts/2026-12-20_acting-erwartungen/ |
-| 20.02.2027 | GVL-Karussell | posts/2026-12-18_gvl-karussell_neuer-look/ (Medien-Commit 334bc09) |
+| 20.02.2027 | GVL-Karussell | posts/2026-12-18_gvl-karussell_neuer-look/ (Medien-Commit 2f20223) |
 | 27.02.2027 | Reel Hirschbiegel | posts/2026-12-28_showreel-hirschbiegel/ |
 | 06.03.2027 | Bilder-Reel Warum deine Agentur nicht anruft | posts/2026-12-27_bilder-reel/ |
 | 13.03.2027 | Reel George | posts/2026-12-25_showreel-george/ |
