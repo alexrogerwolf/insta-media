@@ -368,9 +368,52 @@ def folie_cta(s, song):
     return bild, WEISS
 
 
+def start_gelb(s):
+    """Startfolie Gelb: schwarze Schrift oben, darunter ein Foto von Alex."""
+    bild, d = flaeche(GELB)
+    titel = Titel(s["titel"], 112, 940, 220 if s.get("kasten") else 430)
+    y = label(d, s["label"], 140, 44, SCHWARZ, GELB) + 26
+    y = titel.zeichnen(d, y, SCHWARZ, SCHWARZ)
+    if s.get("text"):
+        y = fliesstext(d, s["text"], y + 14, 36, SCHWARZ, "SemiBold", 940)
+    oben = int(y + 34)
+    unten = UNTEN
+    if s.get("kasten"):  # [groß, klein]: schwarzer Kasten für den CTA
+        unten = UNTEN - 170 - 24
+        d.rectangle((70, UNTEN - 170, W - 70, UNTEN), fill=SCHWARZ)
+        d.text((W / 2, UNTEN - 104), s["kasten"][0], font=poppins("ExtraBold", 78), fill=GELB, anchor="mm")
+        d.text((W / 2, UNTEN - 39), s["kasten"][1], font=poppins("SemiBold", 36), fill=WEISS, anchor="mm")
+    b, h = W - 140, unten - oben
+    if h < 330:
+        raise ValueError(f"Gelbe Startfolie zu voll (Foto nur {h} px hoch), bitte kürzen: {s['titel']}")
+    foto = foto_laden(s["foto"])
+    f = max(b / foto.width, h / foto.height) * s.get("zoom", 1.0)
+    foto = foto.resize((round(foto.width * f), round(foto.height * f)), Image.LANCZOS)
+    x0 = int((foto.width - b) * s.get("fx", 0.5))
+    y0 = int((foto.height - h) * s.get("fy", 0.0))
+    bild.paste(foto.crop((x0, y0, x0 + b, y0 + h)), (70, oben))
+    return bild, SCHWARZ
+
+
+def start_bild(s):
+    """Startfolie Foto: helles Bild ohne dunklen Verlauf, kurzer Titel im gelben Streifen."""
+    bild = foto_voll(s, 1)
+    d = ImageDraw.Draw(bild)
+    titel = Titel(s["titel"], 76, 880, 290)
+    hoehe = titel.hoehe + 56
+    y = UNTEN - hoehe
+    d.rectangle((70, y, W - 70, UNTEN), fill=GELB)
+    titel.zeichnen(d, y + 20, SCHWARZ, SCHWARZ)
+    label(d, s["label"], y - 66, 38, SCHWARZ, GELB)
+    return bild, WEISS
+
+
+STARTS = {"schwarz": lambda s: folie_foto(s, True), "gelb": start_gelb, "foto": start_bild}
+
+
 def bauen(folie, n, gesamt, song):
     arten = {
-        "start": lambda s: folie_foto(s, True),
+        "start": lambda s: STARTS[s.get("stil", "schwarz")](s),
         "foto": folie_foto,
         "text": folie_text,
         "zahl": folie_zahl,

@@ -1,13 +1,14 @@
 [
  {
-  "art": "start",
+  "stil": "gelb",
   "foto": "business-telefon-koffer.jpg",
-  "fy": 0.0,
   "label": "DEIN SOCIAL MEDIA",
   "titel": "DEIN LETZTER POST IST VON *AUGUST?*",
   "text": "Schick mir dein Material. Den Rest mach ich.",
-  "zoom": 1.25,
-  "fx": 0.6
+  "fx": 0.7,
+  "fy": 0.165,
+  "zoom": 1.3,
+  "art": "start"
  },
  {
   "art": "text",

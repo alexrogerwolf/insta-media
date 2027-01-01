@@ -1,10 +1,12 @@
 [
  {
-  "art": "start",
+  "stil": "gelb",
   "foto": "lacht-navy-sakko.jpg",
   "label": "NUR MAL SO UNTER UNS",
   "titel": "DU BIST RICHTIG GUT. AUF INSTAGRAM SIEHT DAS *KEINER.*",
-  "text": "Keine Zeit zum Posten? Kein Problem."
+  "text": "Keine Zeit zum Posten? Kein Problem.",
+  "fy": 0.08,
+  "art": "start"
  },
  {
   "art": "text",

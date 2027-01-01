@@ -1,9 +1,11 @@
 [
  {
-  "art": "start",
+  "stil": "gelb",
   "foto": "sakko-zeigt.jpg",
   "label": "CASTING RADAR",
-  "titel": "ZU ALT MIT 60?|HIER GIBT'S *900 €*|*AM TAG* + BUYOUT."
+  "titel": "ZU ALT MIT 60?|HIER GIBT'S *900 €*|*AM TAG* + BUYOUT.",
+  "fy": 0.0,
+  "art": "start"
  },
  {
   "art": "text",

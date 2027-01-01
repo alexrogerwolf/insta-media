@@ -14,7 +14,7 @@ Liste mit 2 bis 10 Folien, siehe beispiel.json (die Texte dort sind nur Platzhal
 
 | art | Felder | wofür |
 |---|---|---|
-| start | foto, label, titel, text? | Startfolie: Foto vollflächig, Label = Name des Formats |
+| start | foto, label, titel, text?, stil?, kasten? | Startfolie, Label = Name des Formats. `stil`: schwarz (Standard, Foto mit dunklem Verlauf), gelb (gelber Grund, schwarze Schrift, Foto darunter) oder foto (helles Bild, kurzer Titel im gelben Streifen). `kasten` = [groß, klein], nur bei gelb |
 | foto | foto, titel, label?, text? | Aussage auf Foto |
 | text | titel, label?, text?, gelb? | Aussage auf Schwarz oder Gelb |
 | zahl | zahl, titel, text?, quelle?, gelb? | eine große Zahl mit Quelle |
@@ -25,7 +25,7 @@ Liste mit 2 bis 10 Folien, siehe beispiel.json (die Texte dort sind nur Platzhal
 Foto-Feineinstellung: `fx`, `fy` (0 bis 1, Ausschnitt), `zoom`; auf der Schlussfolie `gesicht` = [Mitte x, Mitte y, Größe], relativ zum Foto. Fotos liegen in fotos/pool/, Regeln in fotos/pool/README.md.
 
 ## Gestaltung
-- Startfolie immer mit Foto von Alex. Danach Schwarz, Gelb und Foto abwechseln, höchstens eine oder zwei gelbe Folien.
+- Startfolie immer mit Foto von Alex, `stil` im Wechsel laut Posting-Plan „Startbilder im Wechsel“. Danach Schwarz, Gelb und Foto abwechseln, höchstens eine oder zwei gelbe Folien.
 - Startfolie und Aussagen in GROSSBUCHSTABEN, Sätze auf Fotos und Info-Folien normal. Pro Titel ein Akzent.
 - Wenig Text. Meldet die Vorlage „zu voll“, Text kürzen.
 - Text nie über dem Gesicht, das in der Vorschau prüfen.

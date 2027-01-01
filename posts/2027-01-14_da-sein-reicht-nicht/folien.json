@@ -1,10 +1,12 @@
 [
  {
-  "art": "start",
+  "stil": "gelb",
   "foto": "tennis-schlag.jpg",
   "label": "SOCIAL MEDIA",
   "titel": "JEDEN TAG POSTEN BRINGT DIR *KEINEN JOB.*",
-  "text": "Und das sagt dir einer, der jeden Tag postet."
+  "text": "Und das sagt dir einer, der jeden Tag postet.",
+  "fy": 0.05,
+  "art": "start"
  },
  {
   "art": "text",
