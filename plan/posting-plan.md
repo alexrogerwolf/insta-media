@@ -106,6 +106,7 @@ Beide Abschnitte gelten für NEUE Beiträge. Fertige Posts (Sondertage, Samstags
 - Im Raster wechseln sich drei Arten ab: SCHWARZ (Foto mit dunklem Verlauf, weiß-gelbe Schrift), FOTO (helles Bild, kaum Text; auch Reels mit Gesicht groß im Bild) und GELB (gelber Grund, schwarze Schrift). Nie zwei gleiche direkt hintereinander, soweit es geht. Nur mehrere Reels mit Gesicht dürfen aufeinander folgen.
 - In der folien.json bei der Startfolie `stil` setzen: schwarz, gelb oder foto (siehe README der Vorlage). Gilt für ALLE neu gebauten Karussells, auch die Radare. Gilt vor älteren Design-Angaben in Aufgaben.
 - Im Januar so bauen: 07.01. schwarz · 13.01. foto · 17.01. gelb · 18.01. schwarz · 20.01. gelb · 21.01. schwarz · 24.01. gelb · 25.01. foto · 27.01. foto · 31.01. gelb.
+- Samstags ab Februar fertig im Wechsel: gelb 06.02., 06.03., 03.04., 01.05., 22.05., 12.06., 03.07. · schwarz 20.02., 20.03., 17.04., 15.05., 05.06., 26.06. · foto alle übrigen.
 - Danach und bei Verschiebungen: vor dem Bauen das Startbild des letzten und des nächsten Feed-Beitrags ansehen und eine andere Art nehmen. Fertige Beiträge haben Vorrang, der neu gebaute passt sich an.
 
 ## Roter Faden: Wie präsentiere ich mich erfolgreich? (Alexander, 31.12.2026)
@@ -261,7 +262,7 @@ Beispiele: 17.12. Unaware · 24.12. (Sondertag, entfällt) · 31.12. (Sondertag 
 | 15.01.2027 (Fr, statt Sa 09.01.) | Bilder-Reel Neues Jahr, neues Material | posts/2027-01-17_bilder-reel/ |
 | 23.01.2027 | Bilder-Reel Dein Casting-Ziel 2027 | posts/2027-01-23_bilder-reel/ |
 | 30.01.2027 | Reel Collide | posts/2026-12-17_showreel-collide/ |
-| 06.02.2027 | Karussell Sätze | posts/2026-12-19_saetze_neuer-look/ (Medien-Commit 334bc09) |
+| 06.02.2027 | Karussell Sätze | posts/2026-12-19_saetze_neuer-look/ (Medien-Commit 0f5a920) |
 | 13.02.2027 | Reel Erwartungen | posts/2026-12-20_acting-erwartungen/ |
 | 20.02.2027 | GVL-Karussell | posts/2026-12-18_gvl-karussell_neuer-look/ (Medien-Commit 334bc09) |
 | 27.02.2027 | Reel Hirschbiegel | posts/2026-12-28_showreel-hirschbiegel/ |

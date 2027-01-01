@@ -6,8 +6,8 @@ die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet
 
 - Test-Reel = Windsor create_video_post mit trial_params {"graduation_strategy": "MANUAL"}.
 - Aufgabe: täglich 12:23 (Europe/Berlin) postet fällige Test-Reels und schickt am Freischalt-Tag eine Erinnerung.
-- Dateien und Caption: Medien am Commit 334bc09 (Stand 31.12.2026, Captions mit rotem Faden, von Alexander freigegeben; Reels und Cover unverändert):
-  https://raw.githubusercontent.com/alexrogerwolf/insta-media/334bc09/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
+- Dateien und Caption: Medien am Commit 0f5a920 (Stand 01.01.2027, Captions mit rotem Faden vom 31.12.2026; ab März neun neue Startbilder in Gelb oder als Foto):
+  https://raw.githubusercontent.com/alexrogerwolf/insta-media/0f5a920/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
 - Das Test-Reel zählt NICHT als Feed-Post; erst das Freischalten macht es für Follower sichtbar.
 - Log: /channel_private/test-reel-log.md
 
