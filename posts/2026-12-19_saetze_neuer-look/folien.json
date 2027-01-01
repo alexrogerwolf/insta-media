@@ -1,8 +1,10 @@
 [
  {
   "art": "start",
+  "stil": "gelb",
   "foto": "sakko-zeigefinger.jpg",
-  "titel": "DU WIRST, WAS DU *SCROLLST.*"
+  "titel": "DU WIRST, WAS DU *SCROLLST.*",
+  "fy": 0.02
  },
  {
   "art": "text",

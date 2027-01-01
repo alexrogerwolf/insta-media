@@ -372,7 +372,7 @@ def start_gelb(s):
     """Startfolie Gelb: schwarze Schrift oben, darunter ein Foto von Alex."""
     bild, d = flaeche(GELB)
     titel = Titel(s["titel"], 112, 940, 220 if s.get("kasten") else 430)
-    y = label(d, s["label"], 140, 44, SCHWARZ, GELB) + 26
+    y = label(d, s["label"], 140, 44, SCHWARZ, GELB) + 26 if s.get("label") else 150
     y = titel.zeichnen(d, y, SCHWARZ, SCHWARZ)
     if s.get("text"):
         y = fliesstext(d, s["text"], y + 14, 36, SCHWARZ, "SemiBold", 940)
