@@ -4,7 +4,7 @@
   "foto": "sakko-arme-verschraenkt.jpg",
   "label": "FÖRDERUNG",
   "titel": "*BIS ZU 960 €* FÜR DEIN COACHING.",
-  "text": "Die GVL zahlt mit. Teilweise bekommst du meine Hilfe umsonst."
+  "text": "Vielleicht zahlt die GVL mit."
  },
  {
   "art": "text",
@@ -13,30 +13,30 @@
  },
  {
   "art": "text",
-  "titel": "DIE GVL *ZAHLT MIT.*",
+  "titel": "DIE GVL *KANN MITZAHLEN.*",
   "gelb": true,
   "label": "#1 DIE GVL",
-  "text": "Die GVL fördert die Weiterbildung von ausübenden Künstlern. Mein Coaching wird mit bis zu 960 € brutto gefördert."
+  "text": "Die GVL kann Weiterbildung von ausübenden Künstlern fördern.||Ob und wie viel du bekommst, entscheidet die GVL."
  },
  {
   "art": "text",
-  "titel": "MEINE HILFE, TEILWEISE *UMSONST.*",
+  "titel": "VIELLEICHT ZAHLST DU *WENIGER.*",
   "label": "#2 DEIN VORTEIL",
-  "text": "Je nach Coaching übernimmt die Förderung einen großen Teil der Kosten. Und was du dabei über deinen Auftritt lernst, nimmst du auch ins nächste Vorstellungsgespräch mit."
+  "text": "Klappt die Förderung, wird das Coaching für dich günstiger. Und was du dabei über deinen Auftritt lernst, nimmst du auch ins nächste Vorstellungsgespräch mit."
  },
  {
   "art": "text",
-  "titel": "FÜR DICH, WENN DU *VOR DIE KAMERA* WILLST.",
+  "titel": "FÜR DICH, WENN DU *SCHON GEDREHT* HAST.",
   "label": "#3 FÜR WEN",
-  "text": "Schauspieler, Models, Werbegesichter, Newcomer wie Best Ager. Ob du förderfähig bist, klären wir gemeinsam."
+  "text": "Zum Beispiel als Schauspieler oder Werbegesicht, gerne auch als Best Ager. Ob ein Antrag für dich Sinn macht, schauen wir vorher zusammen an. Entscheiden tut die GVL."
  },
  {
   "art": "foto",
   "foto": "sofa-tablet.jpg",
-  "titel": "Dein Kanal *bucht dir Jobs.*",
+  "titel": "Dein Kanal *zeigt, wer du bist.*",
   "fx": 0.5,
   "label": "#4 DEIN SOCIAL KANAL",
-  "text": "Ich mache eine komplette Social-Media-Analyse und baue deinen Kanal neu auf, so dass er für dich arbeitet. Und ich zeig dir, wie du damit Jobs buchst.",
+  "text": "Ich schau mir dein Social Media komplett an und baue deinen Kanal mit dir neu auf. Damit ein Caster leichter sieht, was du kannst.",
   "zoom": 1.35,
   "fy": 0.95
  },
@@ -55,22 +55,21 @@
  },
  {
   "art": "text",
-  "titel": "DIE BESTE AUSREDE IST *WEG.*",
+  "titel": "FRAGEN KOSTET *NIX.*",
   "gelb": true,
-  "label": "MERKSATZ",
-  "text": "„Zu teuer“ zählt nicht mehr. Jetzt zählt nur noch, ob du willst."
+  "label": "GANZ EINFACH",
+  "text": "Ob die GVL bei dir was dazugibt, schauen wir uns zusammen an."
  },
  {
   "art": "schluss",
   "foto": "brille-lacht.jpg",
   "label": "FÖRDERUNG",
-  "titel": "Willst du *gefördert* durchstarten?",
-  "mitmach": "Schreib mir CAST in die Kommentare oder per DM. Ich zeig dir, welches Coaching passt und ob die GVL-Förderung für dich gilt.",
+  "titel": "Willst du *erstmal reinschauen?*",
+  "mitmach": "Fang einfach mit meiner kostenlosen Masterclass an.",
   "cta_zeilen": [
-   "15 MIN. GRATIS MIT MIR",
-   "Kommentiere CAST, ich melde mich bei dir."
+   "KOMMENTIERE CAST",
+   "dann schick ich dir die Masterclass"
   ],
-  "zielgruppe": "Oder hol dir direkt deinen Termin: calendly.com/alexrogerwolf/30min",
   "gesicht": [
    0.5,
    0.42,

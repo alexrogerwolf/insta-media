@@ -4,7 +4,7 @@
   "foto": "sakko-blau-strasse.jpg",
   "label": "FÖRDERUNG 2027",
   "titel": "BIS ZU *960 €* FÜR DEIN KAMERA-JAHR.",
-  "text": "Ein großer Teil muss nicht von dir kommen.",
+  "text": "Vielleicht musst du das nicht allein bezahlen.",
   "fx": 0.5
  },
  {
@@ -15,10 +15,10 @@
  },
  {
   "art": "text",
-  "titel": "DIE GVL *ZAHLT MIT.*",
+  "titel": "DIE GVL *KANN MITZAHLEN.*",
   "gelb": true,
   "label": "#1 DIE GVL",
-  "text": "Die GVL fördert Einzelcoaching für ausübende Künstler:||12 Coaching-Stunden à 80 € innerhalb von 6 Monaten. Das sind bis zu 960 €."
+  "text": "Die GVL kann Einzelcoaching für ausübende Künstler fördern: bis zu 12 Stunden à 80 € innerhalb von 6 Monaten.||Ob und wie viel du bekommst, entscheidet die GVL."
  },
  {
   "art": "text",
@@ -30,7 +30,7 @@
   "art": "text",
   "titel": "FÜR DICH, WENN DU *SCHON GEDREHT* HAST.",
   "label": "#3 FÜR WEN",
-  "text": "Du bist bei der GVL gemeldet, zum Beispiel weil du schon vor der Kamera standst? Dann lohnt sich ein Blick.||Wichtig: Die Förderung wird vor dem Start beantragt. Ob du förderfähig bist, klären wir gemeinsam."
+  "text": "Du bist bei der GVL gemeldet, zum Beispiel weil du schon vor der Kamera standst? Dann lohnt sich ein Blick.||Wichtig: Die Förderung wird vor dem Start beantragt. Ob ein Antrag für dich Sinn macht, schauen wir zusammen an."
  },
  {
   "art": "foto",
