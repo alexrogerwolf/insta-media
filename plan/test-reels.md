@@ -6,8 +6,8 @@ die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet
 
 - Test-Reel = Windsor create_video_post mit trial_params {"graduation_strategy": "MANUAL"}.
 - Aufgabe: täglich 12:23 (Europe/Berlin) postet fällige Test-Reels und schickt am Freischalt-Tag eine Erinnerung.
-- Dateien und Caption: Medien am Commit 922d993 (Stand 02.01.2027, 16 Reels ohne „Fakt ist“, GVL nur als Möglichkeit, ein Ziel je Beitrag; Captions mit rotem Faden vom 31.12.2026; ab März neun neue Startbilder in Gelb oder als Foto):
-  https://raw.githubusercontent.com/alexrogerwolf/insta-media/922d993/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
+- Dateien und Caption: Medien am Commit aff47c5 (Stand 02.01.2027, 16 Reels ohne „Fakt ist“, GVL nur als Möglichkeit, ein Ziel je Beitrag; Captions mit rotem Faden vom 31.12.2026; ab März neun neue Startbilder in Gelb oder als Foto):
+  https://raw.githubusercontent.com/alexrogerwolf/insta-media/aff47c5/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
 - Das Test-Reel zählt NICHT als Feed-Post; erst das Freischalten macht es für Follower sichtbar.
 - Log: /channel_private/test-reel-log.md
 
@@ -19,9 +19,9 @@ die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet
 | 25.12.2026 | NICHT freischalten (Test schwach, Alexander 26.12.2026) | Reel Camera Catalyst (am 25.12. direkt aus dem Chat als Test-Reel gepostet) | 2026-12-29_camera-catalyst |
 | 31.12.2026 | 19.01.2027 | Reel Rollen-Mix | 2027-01-01_acting-rollenmix |
 | entfällt (Alexander, 29.12.2026: Song-Reel braucht Raum) | entfällt | Bilder-Reel 2027 wird dein Kamera-Jahr | 2027-01-02_bilder-reel |
-| 04.01.2027 | offen, erst am 09.01.2027 die drei Anfänge vergleichen | Reel Danke und tschüss, Fassung A (Werbespot-Set) | 2027-01-04_danke-tschuess-a |
-| 05.01.2027 | offen, erst am 09.01.2027 die drei Anfänge vergleichen | Reel Danke und tschüss, Fassung B (George) | 2027-01-05_danke-tschuess-b |
-| 06.01.2027 | offen, erst am 09.01.2027 die drei Anfänge vergleichen | Reel Danke und tschüss, Fassung C (Gut zu Vögln) | 2027-01-06_danke-tschuess-c |
+| 04.01.2027 | offen, erst am 09.01.2027 die drei Anfänge vergleichen | Reel Danke und tschüss, Fassung A (Foto mit Brille) | 2027-01-04_danke-tschuess-a |
+| 05.01.2027 | offen, erst am 09.01.2027 die drei Anfänge vergleichen | Reel Danke und tschüss, Fassung B (Foto Hand am Kinn) | 2027-01-05_danke-tschuess-b |
+| 06.01.2027 | offen, erst am 09.01.2027 die drei Anfänge vergleichen | Reel Danke und tschüss, Fassung C (Foto lachend) | 2027-01-06_danke-tschuess-c |
 | 12.01.2027 | 15.01.2027 | Bilder-Reel Neues Jahr, neues Material | 2027-01-17_bilder-reel |
 | 20.01.2027 | 23.01.2027 | Bilder-Reel Dein Casting-Ziel 2027 | 2027-01-23_bilder-reel |
 | 22.01.2027 | 25.01.2027 | Bilder-Reel Januar-Start | 2027-01-12_januar-start-reel |
