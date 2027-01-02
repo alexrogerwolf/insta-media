@@ -6,8 +6,8 @@ die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet
 
 - Test-Reel = Windsor create_video_post mit trial_params {"graduation_strategy": "MANUAL"}.
 - Aufgabe: täglich 12:23 (Europe/Berlin) postet fällige Test-Reels und schickt am Freischalt-Tag eine Erinnerung.
-- Dateien und Caption: Medien am Commit 2f20223 (Stand 01.01.2027, Captions mit rotem Faden vom 31.12.2026; ab März neun neue Startbilder in Gelb oder als Foto):
-  https://raw.githubusercontent.com/alexrogerwolf/insta-media/2f20223/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
+- Dateien und Caption: Medien am Commit a1a04bb (Stand 02.01.2027, 16 Reels ohne „Fakt ist“, GVL nur als Möglichkeit, ein Ziel je Beitrag; Captions mit rotem Faden vom 31.12.2026; ab März neun neue Startbilder in Gelb oder als Foto):
+  https://raw.githubusercontent.com/alexrogerwolf/insta-media/a1a04bb/posts/<Ordner>/ (reel.mp4, cover.jpg, caption.txt)
 - Das Test-Reel zählt NICHT als Feed-Post; erst das Freischalten macht es für Follower sichtbar.
 - Log: /channel_private/test-reel-log.md
 
@@ -42,6 +42,6 @@ die alten Einzel-Aufgaben für die normalen Posts dieser Reels sind abgeschaltet
 | 09.06.2027 | 12.06.2027 | Bilder-Reel Self-Tape in 10 Minuten | 2027-01-26_bilder-reel |
 | 16.06.2027 | 19.06.2027 | Bilder-Reel Subtext – zwei Takes | 2027-01-29_bilder-reel |
 | 23.06.2027 | 26.06.2027 | Bilder-Reel Präsenz-Übung 30 Sekunden | 2027-02-04_bilder-reel |
-| 30.06.2027 | 03.07.2027 | GVL-Reel | 2026-12-16_gvl |
+| entfällt (02.01.2027: verspricht im Bild feste Prozente) | entfällt | GVL-Reel | 2026-12-16_gvl |
 
 Neue Reels für die Samstags-Warteschlange: hier eine Zeile anhängen (Test-Reel 3 Tage vorher, meist Mittwoch, Freischalten am Posttag) statt einer eigenen Posting-Aufgabe.
