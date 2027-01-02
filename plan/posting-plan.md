@@ -1,4 +1,4 @@
-# Posting-Plan @alexrogerwolf (Stand 31.12.2026; neu: roter Faden „Wie präsentiere ich mich erfolgreich?“; davor: mindestens jeder dritte Feed-Post ist ein Sprech-Reel; davor: Themenquelle „Was Caster sich wünschen“, mehr Social Media, neuer Karussell-Look)
+# Posting-Plan @alexrogerwolf (Stand 02.01.2027; neu: Kreislauf mit zwei Prüfungen; davor: roter Faden „Wie präsentiere ich mich erfolgreich?“; davor: mindestens jeder dritte Feed-Post ist ein Sprech-Reel; davor: Themenquelle „Was Caster sich wünschen“, mehr Social Media, neuer Karussell-Look)
 
 Alle geplanten Aufgaben lesen diese Datei vor dem Posten:
 https://raw.githubusercontent.com/alexrogerwolf/insta-media/main/plan/posting-plan.md
@@ -8,6 +8,20 @@ Bei Widerspruch zu älteren Vorlagen (Radar-Ablauf.md, Bilder-Reel-Ablauf.md, ct
 - Genau 1 Feed-Post pro Tag (Karussell oder Reel). Storys zählen nicht.
 - Steht ein Datum unten unter „Sondertage“, postet das normale Format an diesem Tag NICHT.
 - Wenig Werbung im Feed: siehe „Verkaufs-Quote“.
+
+## Kreislauf: zwei Prüfungen vor jedem Post (Alexander, 02.01.2027: Ablauf nach Brian Mark auf alles anwenden)
+Gilt für JEDE Aufgabe, die etwas neu baut (Karussell, Reel, Story, Drehplan). Ausführlich: /mnt/project-files/kreislauf/Kreislauf.md. Was gerade zieht: /mnt/project-files/kreislauf/Richtung.md. Nicht erreichbar? Dann nach diesem Abschnitt arbeiten.
+1. RECHERCHE: Richtung.md lesen, dazu wie bisher aktuelle Quellen und Logs. Mindestens drei mögliche Themen oder Aufhänger notieren.
+2. TOR 1, vor dem Bauen: Jeden Aufhänger mit 0 bis 2 Punkten bewerten: Beleg da? Nur Alex kann das so sagen? Führt zu Followern oder Kunden aus der Zielgruppe? Kein Aufwand für Alex? Nichts Ähnliches in den letzten Wochen? Der beste gewinnt, unter 8 von 10 weitersuchen (höchstens zwei Anläufe, dann den besten nehmen). Startbild: ein Mensch in einer konkreten Lage schlägt jeden Themennamen.
+3. BAUEN nach diesem Plan.
+4. TOR 2, nach dem Bauen: Wer gebaut hat, prüft nicht selbst. Einen eigenen Helfer mit frischem Blick starten (Agent-Werkzeug, von Alexander am 02.01.2027 so gewünscht). Er bekommt die fertigen Bilder bzw. Standbilder, die Caption, diesen Plan und die Prüfliste „Tor 2“ aus Kreislauf.md, nicht die Begründung. Er nennt höchstens DREI Änderungen. Ändern, neu prüfen, höchstens drei Runden. Geht kein Helfer, selbst streng nach der Liste prüfen.
+   Hart, ein Nein stoppt den Post: Tatsachen belegt und nichts versprochen · Erlaubnis für Zitat, Foto, Name · nur echte Fotos von Alex · Technik sauber · genau ein Haupt-CTA (außer eingetragene Ausnahme).
+   Weich: hält der Anfang Fremde fest · klingt nach Alex · eine Gruppe, ein Gedanke, höchstens ein Tipp, roter Faden · anders als die letzten beiden Posts.
+   Nach drei Runden harter Punkt offen: NICHT posten, PushNotification mit dem Grund. Nur Weiches offen: beste Fassung posten.
+5. POSTEN und loggen wie bisher. Zusätzlich je Prüfung eine Zeile in /mnt/project-files/kreislauf/direktor-log.csv. Die Zahlen wertet der Lern-Loop am Montag aus und pflegt Richtung.md.
+Fertige Beiträge mit Medien-Commit gehen NICHT noch einmal durch Tor 1 und werden von der Posting-Aufgabe nicht umgebaut. Alle Freigaben von Alexander bleiben, wie sie sind. Start so rechtzeitig, dass die Uhrzeit im Plan nur wenig rutscht.
+
+## Feed-Regeln
 
 ### Mindestens jeder dritte Feed-Post ist ein Sprech-Reel (Alexander, 28.12.2026)
 Alexander: „mach es bitte immer so, dass die Reels mindestens jeden dritten Post kommen“, „also wo man mich sprechen sieht“.
